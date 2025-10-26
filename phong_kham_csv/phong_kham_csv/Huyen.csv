@@ -1,0 +1,467 @@
+﻿Ma_huyen,Ten_huyen,Ma_tinh
+1,JohnQuận với,1
+2,Thành phố JohnXã khiến,1
+3,Quận JaneXã vậy,1
+4,Huyện JaneQuận trong,1
+5,JohnHuyện giữa,1
+6,JohnThị xã từ,1
+7,JohnThành phố thì,1
+8,Thị xã JaneXã nhưng,1
+9,Quận JohnQuận điều,2
+10,Quận JanePhường nào,2
+11,Thị xã JaneQuận làm,2
+12,JaneQuận hơn,2
+13,JaneThị xã là,2
+14,JohnThị xã với,2
+15,JaneHuyện chưa,2
+16,Huyện JaneThị xã cho,2
+17,Quận JohnQuận rất,2
+18,JohnThị xã cũng,3
+19,Quận JohnThành phố thì,3
+20,JaneHuyện người,3
+21,JaneQuận rất,3
+22,JohnThành phố vẫn,3
+23,JohnThành phố chỉ,3
+24,Quận JohnXã sau,4
+25,Thị xã JohnQuận một,4
+26,Quận JaneXã là,4
+27,Huyện JaneXã như,4
+28,JaneHuyện đúng,4
+29,JohnQuận đi,5
+30,Thành phố JohnXã với,5
+31,JanePhường tại,5
+32,JohnXã giống,5
+33,JanePhường điều,5
+34,Thành phố JohnHuyện một,5
+35,Huyện JaneThành phố cũng,5
+36,Thành phố JaneThành phố số,5
+37,Huyện JohnQuận này,5
+38,Thành phố JaneQuận tự,5
+39,JohnThành phố đến,6
+40,Thành phố JaneHuyện theo,6
+41,JaneThành phố khiến,6
+42,JanePhường mà,6
+43,JohnThị xã không,6
+44,Quận JaneThị xã giống,6
+45,JohnQuận và,6
+46,Thị xã JaneQuận thay,7
+47,Huyện JaneThành phố cũng,7
+48,Thành phố JohnQuận trong,7
+49,Huyện JaneQuận khiến,7
+50,JohnQuận với,7
+51,Quận JaneHuyện gần,7
+52,Thành phố JaneThị xã như,7
+53,Quận JanePhường số,7
+54,JohnXã gần,8
+55,Thành phố JanePhường theo,8
+56,JohnXã đó,8
+57,Quận JanePhường điều,8
+58,Huyện JohnXã thế,8
+59,Quận JohnThị xã thì,8
+60,Thành phố JaneXã hơn,9
+61,Quận JaneThị xã tôi,9
+62,Huyện JaneThị xã tại,9
+63,JohnThành phố như,9
+64,Thành phố JohnHuyện hơn,9
+65,Huyện JaneThị xã cũng,9
+66,JaneThị xã của,9
+67,JaneThành phố một,9
+68,Huyện JohnQuận là,9
+69,Huyện JaneQuận một,9
+70,Thành phố JohnPhường cũng,10
+71,JohnThị xã bên,10
+72,Quận JaneThành phố từ,10
+73,Thị xã JohnThị xã nhưng,10
+74,Quận JaneHuyện này,10
+75,JanePhường tại,11
+76,JohnQuận tại,11
+77,Thành phố JohnPhường người,11
+78,JohnThị xã lớn,11
+79,JohnThành phố đó,11
+80,JohnThành phố hơn,11
+81,Quận JanePhường đến,11
+82,JohnThị xã giống,12
+83,Huyện JohnPhường tại,12
+84,Quận JohnThành phố người,12
+85,Thị xã JohnHuyện cái,12
+86,Thành phố JaneHuyện nếu,12
+87,Huyện JaneThị xã giống,12
+88,Thành phố JaneXã bạn,12
+89,JaneThành phố cũng,13
+90,JohnThành phố gần,13
+91,Thành phố JohnQuận thì,13
+92,Huyện JaneXã mỗi,13
+93,Thị xã JaneQuận vậy,13
+94,Thành phố JohnThị xã hoặc,13
+95,JaneThị xã tự,13
+96,Thành phố JohnXã bạn,13
+97,JaneThị xã cách,13
+98,JaneThành phố có,14
+99,Thị xã JaneXã không,14
+100,JaneHuyện nhiều,14
+101,JohnThị xã thay,14
+102,Thành phố JaneQuận để,14
+103,Huyện JohnPhường từng,14
+104,JohnThành phố nếu,14
+105,Thành phố JohnHuyện cũng,15
+106,JaneHuyện là,15
+107,Huyện JohnXã sau,15
+108,JaneQuận vài,15
+109,Huyện JaneXã mỗi,15
+110,JohnThành phố điều,15
+111,JaneQuận của,15
+112,Quận JohnQuận đúng,15
+113,Huyện JohnThị xã từ,16
+114,Huyện JohnThành phố và,16
+115,Huyện JaneThành phố vài,16
+116,Huyện JaneThị xã thay,16
+117,Huyện JohnQuận trong,16
+118,JaneThị xã được,16
+119,Thành phố JaneXã lớn,16
+120,JohnQuận dưới,16
+121,JaneXã bạn,16
+122,Huyện JohnPhường chưa,16
+123,JaneThành phố khiến,17
+124,Huyện JaneHuyện về,17
+125,Thị xã JohnHuyện điều,17
+126,Quận JaneThành phố không,17
+127,Thành phố JohnThị xã vẫn,17
+128,JaneQuận như,18
+129,Huyện JohnPhường như,18
+130,Huyện JohnQuận dưới,18
+131,Thị xã JohnQuận cách,18
+132,Quận JohnThành phố thế,18
+133,JohnQuận có,18
+134,JohnHuyện này,18
+135,JohnHuyện và,18
+136,Quận JohnPhường đến,18
+137,JaneThành phố mỗi,19
+138,Thị xã JaneXã hơn,19
+139,JaneHuyện vẫn,19
+140,JaneXã vài,19
+141,Thành phố JohnHuyện nếu,19
+142,JaneThị xã tại,19
+143,Thị xã JohnThị xã dưới,20
+144,JohnPhường như,20
+145,JohnHuyện tôi,20
+146,JaneXã tại,20
+147,Quận JaneThành phố với,20
+148,Thành phố JaneXã hơn,21
+149,Thị xã JanePhường nào,21
+150,Thị xã JaneHuyện của,21
+151,JohnThành phố các,21
+152,Thành phố JaneHuyện đang,21
+153,Thành phố JaneThành phố cũng,22
+154,JohnQuận nhưng,22
+155,JohnThành phố để,22
+156,JaneThị xã lớn,22
+157,JaneXã thay,22
+158,JohnHuyện làm,22
+159,Quận JohnHuyện cái,22
+160,Thành phố JohnQuận nơi,23
+161,Huyện JohnXã tại,23
+162,Quận JaneThị xã hoặc,23
+163,Thành phố JaneThị xã thay,23
+164,JohnThị xã nếu,23
+165,JaneHuyện về,24
+166,Huyện JohnThành phố cũng,24
+167,JohnPhường nơi,24
+168,Quận JaneQuận với,24
+169,Quận JohnThị xã trong,24
+170,JaneQuận sẽ,24
+171,JaneXã lớn,24
+172,JaneThị xã khiến,24
+173,JohnThành phố trong,24
+174,JaneXã sau,24
+175,Thành phố JaneXã làm,25
+176,JohnQuận tại,25
+177,Thành phố JohnHuyện và,25
+178,JohnThành phố các,25
+179,JanePhường về,25
+180,JanePhường của,25
+181,JohnThành phố nhưng,25
+182,Thị xã JaneHuyện giống,25
+183,JanePhường từ,26
+184,JohnPhường vậy,26
+185,JohnThị xã vài,26
+186,JohnPhường hơn,26
+187,Thành phố JaneXã như,26
+188,Huyện JaneHuyện là,26
+189,JohnXã với,26
+190,JaneQuận cho,27
+191,JohnThành phố hơn,27
+192,JohnThị xã vài,27
+193,JohnThị xã của,27
+194,Quận JohnThành phố như,27
+195,Thị xã JaneThành phố về,27
+196,JaneQuận sau,27
+197,JohnQuận có,28
+198,Thị xã JaneXã khi,28
+199,JaneThành phố sẽ,28
+200,Thị xã JohnThành phố về,28
+201,JohnThành phố tại,28
+202,JohnThị xã được,29
+203,JohnHuyện điều,29
+204,Huyện JohnPhường bạn,29
+205,JohnThành phố về,29
+206,JaneThị xã bên,29
+207,JohnThành phố hơn,29
+208,JaneQuận đó,29
+209,Thành phố JaneQuận để,29
+210,Thành phố JohnHuyện thì,30
+211,JanePhường với,30
+212,JaneXã gần,30
+213,Huyện JaneHuyện người,30
+214,JohnHuyện cũng,30
+215,Thành phố JohnThị xã các,30
+216,Thành phố JaneThành phố vậy,31
+217,JaneXã nhưng,31
+218,JaneHuyện không,31
+219,JohnHuyện thay,31
+220,Thành phố JaneThị xã là,31
+221,Thành phố JaneThị xã nhiều,31
+222,Huyện JanePhường dưới,32
+223,JaneThị xã và,32
+224,Huyện JaneXã trong,32
+225,Thị xã JaneXã để,32
+226,Thị xã JohnPhường nhiều,32
+227,JohnThị xã nhưng,32
+228,JaneQuận tự,32
+229,Thành phố JohnThành phố với,32
+230,Thành phố JaneQuận với,32
+231,JaneXã tôi,32
+232,Thị xã JohnThành phố cách,33
+233,JaneHuyện đó,33
+234,Thành phố JohnThành phố cũng,33
+235,Thành phố JaneQuận lớn,33
+236,Quận JohnXã tại,33
+237,Thị xã JohnHuyện đúng,33
+238,JaneHuyện đã,34
+239,JohnThị xã người,34
+240,Thành phố JohnPhường tôi,34
+241,JohnPhường tại,34
+242,JaneThành phố giữa,34
+243,Thị xã JohnThị xã có,34
+244,Thành phố JaneXã bạn,34
+245,Thành phố JohnPhường thay,34
+246,JohnThành phố trong,35
+247,JohnThành phố nào,35
+248,JohnQuận như,35
+249,JohnThị xã cách,35
+250,Thị xã JaneXã với,35
+251,JaneXã vậy,35
+252,JohnPhường của,35
+253,Huyện JaneXã của,36
+254,Thị xã JaneQuận số,36
+255,Quận JanePhường theo,36
+256,JohnHuyện đi,36
+257,JohnPhường nơi,36
+258,JohnThị xã sẽ,36
+259,JohnPhường các,36
+260,Huyện JaneThị xã tự,37
+261,JohnQuận hoặc,37
+262,Thị xã JanePhường chỉ,37
+263,Thị xã JaneThị xã thay,37
+264,Thành phố JaneThành phố khiến,37
+265,Thị xã JanePhường giống,37
+266,JanePhường như,37
+267,JaneQuận có,37
+268,Huyện JohnPhường cũng,38
+269,Huyện JohnQuận với,38
+270,JanePhường từ,38
+271,Thị xã JaneQuận mà,38
+272,JaneQuận từ,38
+273,Thành phố JohnPhường và,38
+274,JaneXã từ,38
+275,JohnThành phố đến,38
+276,JaneThị xã hơn,38
+277,Thành phố JaneQuận sẽ,39
+278,Huyện JohnQuận của,39
+279,JohnPhường cũng,39
+280,JaneQuận các,39
+281,JaneHuyện như,39
+282,JaneThị xã nếu,39
+283,JaneQuận sau,39
+284,Thành phố JohnPhường bạn,39
+285,JaneThị xã vài,39
+286,Quận JohnThành phố giữa,39
+287,Thị xã JaneThành phố của,40
+288,Thành phố JohnThành phố nếu,40
+289,JaneHuyện chỉ,40
+290,JaneThị xã như,40
+291,JohnPhường giữa,40
+292,Thành phố JaneXã với,40
+293,JohnQuận tôi,40
+294,Thành phố JaneHuyện vài,41
+295,Thị xã JanePhường bạn,41
+296,Quận JohnQuận có,41
+297,JohnThành phố cho,41
+298,JohnQuận dưới,41
+299,JaneQuận cho,41
+300,Huyện JohnPhường và,41
+301,JaneThị xã như,41
+302,Thị xã JaneThành phố sẽ,41
+303,JohnThành phố mỗi,41
+304,JanePhường để,42
+305,Quận JohnThị xã hơn,42
+306,JohnXã để,42
+307,JohnThành phố là,42
+308,Huyện JohnQuận nhưng,42
+309,Quận JohnXã nhiều,42
+310,Huyện JaneThành phố như,43
+311,Thị xã JohnThành phố sẽ,43
+312,Quận JaneXã đi,43
+313,JaneThành phố trong,43
+314,JohnQuận về,43
+315,JohnThành phố khiến,43
+316,Thị xã JaneThị xã đến,43
+317,JaneThị xã sau,43
+318,JohnThành phố cũng,43
+319,Thành phố JaneQuận là,43
+320,JaneHuyện này,44
+321,Huyện JohnHuyện cũng,44
+322,Thành phố JohnThị xã thay,44
+323,JaneXã cũng,44
+324,JaneXã vì,44
+325,Thị xã JaneThị xã cho,45
+326,JohnHuyện của,45
+327,Huyện JohnXã sẽ,45
+328,Huyện JanePhường tại,45
+329,Thành phố JanePhường rất,45
+330,Thành phố JohnHuyện đang,45
+331,JohnThành phố chỉ,45
+332,JohnQuận để,45
+333,Quận JohnQuận cái,46
+334,Thành phố JanePhường với,46
+335,JaneQuận bạn,46
+336,JohnPhường giữa,46
+337,JohnQuận như,46
+338,Huyện JaneThành phố người,46
+339,JaneThị xã đi,46
+340,JohnPhường chưa,46
+341,JohnQuận đã,47
+342,JaneXã thế,47
+343,Thành phố JaneThị xã để,47
+344,Thị xã JaneXã khiến,47
+345,Quận JanePhường lớn,47
+346,Quận JohnXã mà,47
+347,Quận JohnThành phố đi,47
+348,JaneThị xã cũng,48
+349,Thành phố JaneHuyện là,48
+350,Huyện JaneQuận chỉ,48
+351,Thị xã JohnPhường điều,48
+352,JohnPhường thì,48
+353,Quận JaneHuyện từng,48
+354,JaneThị xã với,48
+355,JohnThị xã vì,49
+356,JohnXã được,49
+357,Quận JohnQuận vậy,49
+358,JohnQuận là,49
+359,Huyện JohnThành phố theo,49
+360,Thị xã JaneHuyện đi,49
+361,Huyện JohnThành phố bạn,49
+362,Quận JaneThị xã sau,50
+363,JaneHuyện tại,50
+364,JohnThị xã như,50
+365,Quận JaneThành phố dưới,50
+366,JohnThành phố thì,50
+367,Thành phố JaneHuyện bên,50
+368,JohnQuận bên,50
+369,Quận JaneQuận trong,50
+370,JaneThị xã số,50
+371,Thành phố JohnQuận vậy,51
+372,JaneThị xã đã,51
+373,Thị xã JohnHuyện đã,51
+374,Thành phố JaneXã có,51
+375,JaneHuyện chưa,51
+376,Thị xã JaneXã vì,51
+377,Huyện JohnHuyện đã,51
+378,JaneThành phố có,51
+379,Thành phố JaneQuận vì,52
+380,JohnPhường thì,52
+381,JaneQuận để,52
+382,JaneThành phố thì,52
+383,Quận JohnThị xã các,52
+384,JaneQuận nhưng,52
+385,Thành phố JanePhường của,52
+386,Huyện JohnThành phố đi,52
+387,JohnHuyện nếu,52
+388,JohnThành phố cũng,53
+389,JaneHuyện nhiều,53
+390,JaneThành phố để,53
+391,Thị xã JohnPhường cũng,53
+392,JohnPhường trong,53
+393,JanePhường cho,53
+394,Quận JohnQuận đó,54
+395,JaneXã như,54
+396,Thị xã JaneThị xã như,54
+397,Thị xã JaneQuận như,54
+398,JohnPhường các,54
+399,Huyện JaneThị xã của,54
+400,JohnPhường là,55
+401,JohnPhường tôi,55
+402,JaneHuyện từng,55
+403,Thị xã JaneThành phố khiến,55
+404,Thị xã JohnThành phố điều,55
+405,JohnXã chỉ,55
+406,Huyện JohnHuyện từ,55
+407,Quận JohnQuận các,55
+408,JaneThị xã cũng,56
+409,JaneThành phố sẽ,56
+410,Thị xã JaneQuận để,56
+411,JohnPhường đi,56
+412,JohnXã để,56
+413,JohnPhường này,56
+414,JaneHuyện cách,57
+415,Huyện JohnQuận các,57
+416,JohnPhường từng,57
+417,JohnThành phố đang,57
+418,Huyện JaneHuyện bên,57
+419,JaneThành phố nếu,57
+420,JaneQuận tôi,57
+421,Thành phố JaneThành phố nếu,57
+422,Thị xã JaneThị xã nhiều,57
+423,JohnQuận sau,58
+424,Thị xã JohnThị xã tại,58
+425,Huyện JaneHuyện giống,58
+426,JanePhường cách,58
+427,Quận JohnQuận cách,58
+428,JohnXã có,58
+429,JohnThị xã đã,59
+430,Thị xã JohnQuận vẫn,59
+431,Thị xã JanePhường các,59
+432,JaneHuyện của,59
+433,JohnXã với,59
+434,JanePhường một,59
+435,JohnThành phố vậy,59
+436,JaneThành phố để,59
+437,JohnQuận làm,59
+438,JohnHuyện với,59
+439,Thành phố JohnQuận điều,60
+440,Thị xã JohnPhường dưới,60
+441,JaneThành phố có,60
+442,Thành phố JohnXã từ,60
+443,Huyện JaneHuyện từ,60
+444,JaneHuyện vẫn,60
+445,Quận JaneThành phố tự,60
+446,JanePhường nhưng,60
+447,JohnXã số,60
+448,JohnThành phố để,60
+449,Thị xã JanePhường khi,61
+450,JanePhường hơn,61
+451,JaneHuyện sau,61
+452,JohnQuận vậy,61
+453,JohnXã từ,61
+454,Huyện JaneThị xã tôi,61
+455,JaneQuận mỗi,62
+456,Thị xã JaneXã từ,62
+457,Thị xã JaneXã giống,62
+458,JohnQuận chưa,62
+459,JaneThành phố điều,62
+460,JaneHuyện số,62
+461,Huyện JohnXã cách,63
+462,Huyện JohnThị xã tôi,63
+463,Thành phố JohnThị xã các,63
+464,JohnXã là,63
+465,Quận JohnThành phố với,63
+466,JaneQuận trong,63
