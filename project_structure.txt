@@ -1,0 +1,158 @@
+clinic-management-backend/
+├── src/
+│   ├── modules/
+│   │   ├── auth/
+│   │   │   ├── auth.controller.ts
+│   │   │   ├── auth.service.ts
+│   │   │   ├── auth.module.ts
+│   │   │   ├── dto/
+│   │   │   │   ├── login.dto.ts
+│   │   │   │   ├── register.dto.ts
+│   │   │   │   └── refresh-token.dto.ts
+│   │   │   ├── guards/
+│   │   │   │   ├── jwt-auth.guard.ts
+│   │   │   │   └── roles.guard.ts
+│   │   │   ├── decorators/
+│   │   │   │   └── roles.decorator.ts
+│   │   │   └── strategies/
+│   │   │       ├── jwt.strategy.ts
+│   │   │       └── jwt-refresh.strategy.ts
+│   │   ├── users/
+│   │   │   ├── users.controller.ts
+│   │   │   ├── users.service.ts
+│   │   │   ├── users.module.ts
+│   │   │   ├── entities/
+│   │   │   │   └── user.entity.ts
+│   │   │   └── dto/
+│   │   │       ├── create-user.dto.ts
+│   │   │       └── update-user.dto.ts
+│   │   ├── patients/
+│   │   │   ├── patients.controller.ts
+│   │   │   ├── patients.service.ts
+│   │   │   ├── patients.module.ts
+│   │   │   ├── entities/
+│   │   │   │   └── patient.entity.ts
+│   │   │   └── dto/
+│   │   │       ├── create-patient.dto.ts
+│   │   │       └── update-patient.dto.ts
+│   │   ├── doctors/
+│   │   │   ├── doctors.controller.ts
+│   │   │   ├── doctors.service.ts
+│   │   │   ├── doctors.module.ts
+│   │   │   ├── entities/
+│   │   │   │   └── doctor.entity.ts
+│   │   │   └── dto/
+│   │   │       ├── create-doctor.dto.ts
+│   │   │       └── update-doctor.dto.ts
+│   │   ├── departments/
+│   │   │   ├── departments.controller.ts
+│   │   │   ├── departments.service.ts
+│   │   │   ├── departments.module.ts
+│   │   │   ├── entities/
+│   │   │   │   └── department.entity.ts
+│   │   │   └── dto/
+│   │   ├── appointments/
+│   │   │   ├── appointments.controller.ts
+│   │   │   ├── appointments.service.ts
+│   │   │   ├── appointments.module.ts
+│   │   │   ├── entities/
+│   │   │   │   └── appointment.entity.ts
+│   │   │   └── dto/
+│   │   │       ├── create-appointment.dto.ts
+│   │   │       └── update-appointment.dto.ts
+│   │   ├── medical-records/
+│   │   │   ├── medical-records.controller.ts
+│   │   │   ├── medical-records.service.ts
+│   │   │   ├── medical-records.module.ts
+│   │   │   ├── schemas/
+│   │   │   │   └── medical-record.schema.ts
+│   │   │   └── dto/
+│   │   │       ├── create-medical-record.dto.ts
+│   │   │       └── update-medical-record.dto.ts
+│   │   ├── prescriptions/
+│   │   │   ├── prescriptions.controller.ts
+│   │   │   ├── prescriptions.service.ts
+│   │   │   ├── prescriptions.module.ts
+│   │   │   ├── schemas/
+│   │   │   │   └── prescription.schema.ts
+│   │   │   └── dto/
+│   │   │       └── create-prescription.dto.ts
+│   │   ├── invoices/
+│   │   │   ├── invoices.controller.ts
+│   │   │   ├── invoices.service.ts
+│   │   │   ├── invoices.module.ts
+│   │   │   ├── entities/
+│   │   │   │   └── invoice.entity.ts
+│   │   │   └── dto/
+│   │   │       ├── create-invoice.dto.ts
+│   │   │       └── update-invoice.dto.ts
+│   │   └── dashboard/
+│   │       ├── dashboard.controller.ts
+│   │       ├── dashboard.service.ts
+│   │       └── dashboard.module.ts
+│   ├── common/
+│   │   ├── decorators/
+│   │   │   ├── current-user.decorator.ts
+│   │   │   └── public.decorator.ts
+│   │   ├── filters/
+│   │   │   └── http-exception.filter.ts
+│   │   ├── interceptors/
+│   │   │   ├── logging.interceptor.ts
+│   │   │   └── transform.interceptor.ts
+│   │   ├── guards/
+│   │   │   └── throttler.guard.ts
+│   │   ├── interfaces/
+│   │   │   └── response.interface.ts
+│   │   ├── enums/
+│   │   │   ├── role.enum.ts
+│   │   │   ├── appointment-status.enum.ts
+│   │   │   └── payment-status.enum.ts
+│   │   └── utils/
+│   │       ├── pagination.util.ts
+│   │       └── date.util.ts
+│   ├── database/
+│   │   ├── postgres/
+│   │   │   ├── postgres.module.ts
+│   │   │   └── postgres.config.ts
+│   │   ├── mongodb/
+│   │   │   ├── mongodb.module.ts
+│   │   │   └── mongodb.config.ts
+│   │   ├── seeds/
+│   │   │   ├── seed.ts
+│   │   │   ├── user.seed.ts
+│   │   │   ├── department.seed.ts
+│   │   │   ├── doctor.seed.ts
+│   │   │   ├── patient.seed.ts
+│   │   │   ├── appointment.seed.ts
+│   │   │   ├── invoice.seed.ts
+│   │   │   ├── medical-record.seed.ts
+│   │   │   └── prescription.seed.ts
+│   │   └── migrations/
+│   ├── config/
+│   │   ├── app.config.ts
+│   │   ├── jwt.config.ts
+│   │   ├── database.config.ts
+│   │   └── swagger.config.ts
+│   ├── app.module.ts
+│   └── main.ts
+├── test/
+│   ├── e2e/
+│   └── unit/
+├── docker/
+│   ├── Dockerfile
+│   ├── docker-compose.yml
+│   └── docker-compose.dev.yml
+├── docs/
+│   ├── API.md
+│   ├── DATABASE_SCHEMA.md
+│   └── DEPLOYMENT.md
+├── scripts/
+│   ├── seed.sh
+│   └── migrate.sh
+├── .env.example
+├── .gitignore
+├── .dockerignore
+├── package.json
+├── tsconfig.json
+├── nest-cli.json
+└── README.md
