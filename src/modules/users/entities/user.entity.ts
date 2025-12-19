@@ -4,14 +4,10 @@ import {
   PrimaryGeneratedColumn,
   CreateDateColumn,
   UpdateDateColumn,
-  DeleteDateColumn,
   Index,
-  OneToOne,
 } from 'typeorm';
 import { Role } from '../../../common/enums/role.enum';
 import { Exclude } from 'class-transformer';
-import { Doctor } from '../../doctors/entities/doctor.entity';
-import { Patient } from '../../patients/entities/patient.entity';
 
 @Entity('users')
 @Index(['email'], { unique: true })
@@ -61,14 +57,4 @@ export class User {
 
   @UpdateDateColumn({ name: 'updated_at' })
   updatedAt: Date;
-
-  @DeleteDateColumn({ name: 'deleted_at' })
-  deletedAt: Date;
-
-  // Relations
-  @OneToOne(() => Doctor, (doctor) => doctor.user)
-  doctor: Doctor;
-
-  @OneToOne(() => Patient, (patient) => patient.user)
-  patient: Patient;
 }

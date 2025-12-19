@@ -2,13 +2,23 @@ import { NestFactory } from '@nestjs/core';
 import { ValidationPipe, VersioningType } from '@nestjs/common';
 import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger';
 import { ConfigService } from '@nestjs/config';
-import * as compression from 'compression';
+import compression from 'compression';
 import helmet from 'helmet';
 import { AppModule } from './app.module';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
   const configService = app.get(ConfigService);
+
+  // Handle uncaught exceptions
+  process.on('uncaughtException', (error) => {
+    console.error('❌ Uncaught Exception:', error);
+    process.exit(1);
+  });
+
+  process.on('unhandledRejection', (reason, promise) => {
+    console.error('❌ Unhandled Rejection at:', promise, 'reason:', reason);
+  });
 
   // Security
   app.use(helmet());
@@ -80,4 +90,7 @@ async function bootstrap() {
   console.log(`🍃 MongoDB: ${configService.get('MONGODB_URI')?.split('@')[1]?.split('/')[0] || 'localhost:27017'}`);
 }
 
-bootstrap();
+bootstrap().catch(err => {
+  console.error('❌ Application failed to start:', err);
+  process.exit(1);
+});
