@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Khám tổng quát",
+    "description": "Loại hình khám: Khám tổng quát"
+  },
+  {
+    "id": 2,
+    "name": "Khám chuyên khoa",
+    "description": "Loại hình khám: Khám chuyên khoa"
+  },
+  {
+    "id": 3,
+    "name": "Khám cắp cứu",
+    "description": "Loại hình khám: Khám cắp cứu"
+  },
+  {
+    "id": 4,
+    "name": "Khám sức khỏe định kỳ",
+    "description": "Loại hình khám: Khám sức khỏe định kỳ"
+  },
+  {
+    "id": 5,
+    "name": "Khám theo yêu cầu",
+    "description": "Loại hình khám: Khám theo yêu cầu"
+  }
+]

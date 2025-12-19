@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "tinhId": 1,
+    "name": "Huyện 1 - Hà Nội",
+    "code": "HY0002"
+  },
+  {
+    "id": 2,
+    "tinhId": 1,
+    "name": "Huyện 2 - Hà Nội",
+    "code": "HY0003"
+  },
+  {
+    "id": 3,
+    "tinhId": 1,
+    "name": "Huyện 3 - Hà Nội",
+    "code": "HY0004"
+  },
+  {
+    "id": 4,
+    "tinhId": 1,
+    "name": "Huyện 4 - Hà Nội",
+    "code": "HY0005"
+  },
+  {
+    "id": 5,
+    "tinhId": 1,
+    "name": "Huyện 5 - Hà Nội",
+    "code": "HY0006"
+  },
+  {
+    "id": 6,
+    "tinhId": 2,
+    "name": "Huyện 1 - TP Hồ Chí Minh",
+    "code": "HY0007"
+  },
+  {
+    "id": 7,
+    "tinhId": 2,
+    "name": "Huyện 2 - TP Hồ Chí Minh",
+    "code": "HY0008"
+  },
+  {
+    "id": 8,
+    "tinhId": 2,
+    "name": "Huyện 3 - TP Hồ Chí Minh",
+    "code": "HY0009"
+  },
+  {
+    "id": 9,
+    "tinhId": 2,
+    "name": "Huyện 4 - TP Hồ Chí Minh",
+    "code": "HY0010"
+  },
+  {
+    "id": 10,
+    "tinhId": 2,
+    "name": "Huyện 5 - TP Hồ Chí Minh",
+    "code": "HY0011"
+  },
+  {
+    "id": 11,
+    "tinhId": 3,
+    "name": "Huyện 1 - Đà Nẵng",
+    "code": "HY0012"
+  },
+  {
+    "id": 12,
+    "tinhId": 3,
+    "name": "Huyện 2 - Đà Nẵng",
+    "code": "HY0013"
+  },
+  {
+    "id": 13,
+    "tinhId": 3,
+    "name": "Huyện 3 - Đà Nẵng",
+    "code": "HY0014"
+  },
+  {
+    "id": 14,
+    "tinhId": 3,
+    "name": "Huyện 4 - Đà Nẵng",
+    "code": "HY0015"
+  },
+  {
+    "id": 15,
+    "tinhId": 3,
+    "name": "Huyện 5 - Đà Nẵng",
+    "code": "HY0016"
+  },
+  {
+    "id": 16,
+    "tinhId": 4,
+    "name": "Huyện 1 - Hải Phòng",
+    "code": "HY0017"
+  },
+  {
+    "id": 17,
+    "tinhId": 4,
+    "name": "Huyện 2 - Hải Phòng",
+    "code": "HY0018"
+  },
+  {
+    "id": 18,
+    "tinhId": 4,
+    "name": "Huyện 3 - Hải Phòng",
+    "code": "HY0019"
+  },
+  {
+    "id": 19,
+    "tinhId": 4,
+    "name": "Huyện 4 - Hải Phòng",
+    "code": "HY0020"
+  },
+  {
+    "id": 20,
+    "tinhId": 4,
+    "name": "Huyện 5 - Hải Phòng",
+    "code": "HY0021"
+  },
+  {
+    "id": 21,
+    "tinhId": 5,
+    "name": "Huyện 1 - Cần Thơ",
+    "code": "HY0022"
+  },
+  {
+    "id": 22,
+    "tinhId": 5,
+    "name": "Huyện 2 - Cần Thơ",
+    "code": "HY0023"
+  },
+  {
+    "id": 23,
+    "tinhId": 5,
+    "name": "Huyện 3 - Cần Thơ",
+    "code": "HY0024"
+  },
+  {
+    "id": 24,
+    "tinhId": 5,
+    "name": "Huyện 4 - Cần Thơ",
+    "code": "HY0025"
+  },
+  {
+    "id": 25,
+    "tinhId": 5,
+    "name": "Huyện 5 - Cần Thơ",
+    "code": "HY0026"
+  },
+  {
+    "id": 26,
+    "tinhId": 6,
+    "name": "Huyện 1 - Huế",
+    "code": "HY0027"
+  },
+  {
+    "id": 27,
+    "tinhId": 6,
+    "name": "Huyện 2 - Huế",
+    "code": "HY0028"
+  },
+  {
+    "id": 28,
+    "tinhId": 6,
+    "name": "Huyện 3 - Huế",
+    "code": "HY0029"
+  },
+  {
+    "id": 29,
+    "tinhId": 6,
+    "name": "Huyện 4 - Huế",
+    "code": "HY0030"
+  },
+  {
+    "id": 30,
+    "tinhId": 6,
+    "name": "Huyện 5 - Huế",
+    "code": "HY0031"
+  },
+  {
+    "id": 31,
+    "tinhId": 7,
+    "name": "Huyện 1 - Nha Trang",
+    "code": "HY0032"
+  },
+  {
+    "id": 32,
+    "tinhId": 7,
+    "name": "Huyện 2 - Nha Trang",
+    "code": "HY0033"
+  },
+  {
+    "id": 33,
+    "tinhId": 7,
+    "name": "Huyện 3 - Nha Trang",
+    "code": "HY0034"
+  },
+  {
+    "id": 34,
+    "tinhId": 7,
+    "name": "Huyện 4 - Nha Trang",
+    "code": "HY0035"
+  },
+  {
+    "id": 35,
+    "tinhId": 7,
+    "name": "Huyện 5 - Nha Trang",
+    "code": "HY0036"
+  },
+  {
+    "id": 36,
+    "tinhId": 8,
+    "name": "Huyện 1 - Vũng Tàu",
+    "code": "HY0037"
+  },
+  {
+    "id": 37,
+    "tinhId": 8,
+    "name": "Huyện 2 - Vũng Tàu",
+    "code": "HY0038"
+  },
+  {
+    "id": 38,
+    "tinhId": 8,
+    "name": "Huyện 3 - Vũng Tàu",
+    "code": "HY0039"
+  },
+  {
+    "id": 39,
+    "tinhId": 8,
+    "name": "Huyện 4 - Vũng Tàu",
+    "code": "HY0040"
+  },
+  {
+    "id": 40,
+    "tinhId": 8,
+    "name": "Huyện 5 - Vũng Tàu",
+    "code": "HY0041"
+  },
+  {
+    "id": 41,
+    "tinhId": 9,
+    "name": "Huyện 1 - Cà Mau",
+    "code": "HY0042"
+  },
+  {
+    "id": 42,
+    "tinhId": 9,
+    "name": "Huyện 2 - Cà Mau",
+    "code": "HY0043"
+  },
+  {
+    "id": 43,
+    "tinhId": 9,
+    "name": "Huyện 3 - Cà Mau",
+    "code": "HY0044"
+  },
+  {
+    "id": 44,
+    "tinhId": 9,
+    "name": "Huyện 4 - Cà Mau",
+    "code": "HY0045"
+  },
+  {
+    "id": 45,
+    "tinhId": 9,
+    "name": "Huyện 5 - Cà Mau",
+    "code": "HY0046"
+  },
+  {
+    "id": 46,
+    "tinhId": 10,
+    "name": "Huyện 1 - Hạ Long",
+    "code": "HY0047"
+  },
+  {
+    "id": 47,
+    "tinhId": 10,
+    "name": "Huyện 2 - Hạ Long",
+    "code": "HY0048"
+  },
+  {
+    "id": 48,
+    "tinhId": 10,
+    "name": "Huyện 3 - Hạ Long",
+    "code": "HY0049"
+  },
+  {
+    "id": 49,
+    "tinhId": 10,
+    "name": "Huyện 4 - Hạ Long",
+    "code": "HY0050"
+  },
+  {
+    "id": 50,
+    "tinhId": 10,
+    "name": "Huyện 5 - Hạ Long",
+    "code": "HY0051"
+  },
+  {
+    "id": 51,
+    "tinhId": 11,
+    "name": "Huyện 1 - Thái Nguyên",
+    "code": "HY0052"
+  },
+  {
+    "id": 52,
+    "tinhId": 11,
+    "name": "Huyện 2 - Thái Nguyên",
+    "code": "HY0053"
+  },
+  {
+    "id": 53,
+    "tinhId": 11,
+    "name": "Huyện 3 - Thái Nguyên",
+    "code": "HY0054"
+  },
+  {
+    "id": 54,
+    "tinhId": 11,
+    "name": "Huyện 4 - Thái Nguyên",
+    "code": "HY0055"
+  },
+  {
+    "id": 55,
+    "tinhId": 11,
+    "name": "Huyện 5 - Thái Nguyên",
+    "code": "HY0056"
+  },
+  {
+    "id": 56,
+    "tinhId": 12,
+    "name": "Huyện 1 - Vinh",
+    "code": "HY0057"
+  },
+  {
+    "id": 57,
+    "tinhId": 12,
+    "name": "Huyện 2 - Vinh",
+    "code": "HY0058"
+  },
+  {
+    "id": 58,
+    "tinhId": 12,
+    "name": "Huyện 3 - Vinh",
+    "code": "HY0059"
+  },
+  {
+    "id": 59,
+    "tinhId": 12,
+    "name": "Huyện 4 - Vinh",
+    "code": "HY0060"
+  },
+  {
+    "id": 60,
+    "tinhId": 12,
+    "name": "Huyện 5 - Vinh",
+    "code": "HY0061"
+  },
+  {
+    "id": 61,
+    "tinhId": 13,
+    "name": "Huyện 1 - Hải Dương",
+    "code": "HY0062"
+  },
+  {
+    "id": 62,
+    "tinhId": 13,
+    "name": "Huyện 2 - Hải Dương",
+    "code": "HY0063"
+  },
+  {
+    "id": 63,
+    "tinhId": 13,
+    "name": "Huyện 3 - Hải Dương",
+    "code": "HY0064"
+  },
+  {
+    "id": 64,
+    "tinhId": 13,
+    "name": "Huyện 4 - Hải Dương",
+    "code": "HY0065"
+  },
+  {
+    "id": 65,
+    "tinhId": 13,
+    "name": "Huyện 5 - Hải Dương",
+    "code": "HY0066"
+  },
+  {
+    "id": 66,
+    "tinhId": 14,
+    "name": "Huyện 1 - Quảng Ninh",
+    "code": "HY0067"
+  },
+  {
+    "id": 67,
+    "tinhId": 14,
+    "name": "Huyện 2 - Quảng Ninh",
+    "code": "HY0068"
+  },
+  {
+    "id": 68,
+    "tinhId": 14,
+    "name": "Huyện 3 - Quảng Ninh",
+    "code": "HY0069"
+  },
+  {
+    "id": 69,
+    "tinhId": 14,
+    "name": "Huyện 4 - Quảng Ninh",
+    "code": "HY0070"
+  },
+  {
+    "id": 70,
+    "tinhId": 14,
+    "name": "Huyện 5 - Quảng Ninh",
+    "code": "HY0071"
+  },
+  {
+    "id": 71,
+    "tinhId": 15,
+    "name": "Huyện 1 - Hà Giang",
+    "code": "HY0072"
+  },
+  {
+    "id": 72,
+    "tinhId": 15,
+    "name": "Huyện 2 - Hà Giang",
+    "code": "HY0073"
+  },
+  {
+    "id": 73,
+    "tinhId": 15,
+    "name": "Huyện 3 - Hà Giang",
+    "code": "HY0074"
+  },
+  {
+    "id": 74,
+    "tinhId": 15,
+    "name": "Huyện 4 - Hà Giang",
+    "code": "HY0075"
+  },
+  {
+    "id": 75,
+    "tinhId": 15,
+    "name": "Huyện 5 - Hà Giang",
+    "code": "HY0076"
+  },
+  {
+    "id": 76,
+    "tinhId": 16,
+    "name": "Huyện 1 - Cao Bằng",
+    "code": "HY0077"
+  },
+  {
+    "id": 77,
+    "tinhId": 16,
+    "name": "Huyện 2 - Cao Bằng",
+    "code": "HY0078"
+  },
+  {
+    "id": 78,
+    "tinhId": 16,
+    "name": "Huyện 3 - Cao Bằng",
+    "code": "HY0079"
+  },
+  {
+    "id": 79,
+    "tinhId": 16,
+    "name": "Huyện 4 - Cao Bằng",
+    "code": "HY0080"
+  },
+  {
+    "id": 80,
+    "tinhId": 16,
+    "name": "Huyện 5 - Cao Bằng",
+    "code": "HY0081"
+  },
+  {
+    "id": 81,
+    "tinhId": 17,
+    "name": "Huyện 1 - Bắc Kạn",
+    "code": "HY0082"
+  },
+  {
+    "id": 82,
+    "tinhId": 17,
+    "name": "Huyện 2 - Bắc Kạn",
+    "code": "HY0083"
+  },
+  {
+    "id": 83,
+    "tinhId": 17,
+    "name": "Huyện 3 - Bắc Kạn",
+    "code": "HY0084"
+  },
+  {
+    "id": 84,
+    "tinhId": 17,
+    "name": "Huyện 4 - Bắc Kạn",
+    "code": "HY0085"
+  },
+  {
+    "id": 85,
+    "tinhId": 17,
+    "name": "Huyện 5 - Bắc Kạn",
+    "code": "HY0086"
+  },
+  {
+    "id": 86,
+    "tinhId": 18,
+    "name": "Huyện 1 - Tuyên Quang",
+    "code": "HY0087"
+  },
+  {
+    "id": 87,
+    "tinhId": 18,
+    "name": "Huyện 2 - Tuyên Quang",
+    "code": "HY0088"
+  },
+  {
+    "id": 88,
+    "tinhId": 18,
+    "name": "Huyện 3 - Tuyên Quang",
+    "code": "HY0089"
+  },
+  {
+    "id": 89,
+    "tinhId": 18,
+    "name": "Huyện 4 - Tuyên Quang",
+    "code": "HY0090"
+  },
+  {
+    "id": 90,
+    "tinhId": 18,
+    "name": "Huyện 5 - Tuyên Quang",
+    "code": "HY0091"
+  }
+]

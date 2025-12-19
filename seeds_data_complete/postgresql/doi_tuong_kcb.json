@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Bảo hiểm xã hội",
+    "description": "Đối tượng khám chữa bệnh: Bảo hiểm xã hội"
+  },
+  {
+    "id": 2,
+    "name": "Người nước ngoài",
+    "description": "Đối tượng khám chữa bệnh: Người nước ngoài"
+  },
+  {
+    "id": 3,
+    "name": "Người dân tộc thiểu số",
+    "description": "Đối tượng khám chữa bệnh: Người dân tộc thiểu số"
+  },
+  {
+    "id": 4,
+    "name": "Đối tượng ưu tiên",
+    "description": "Đối tượng khám chữa bệnh: Đối tượng ưu tiên"
+  },
+  {
+    "id": 5,
+    "name": "Bình thường",
+    "description": "Đối tượng khám chữa bệnh: Bình thường"
+  }
+]

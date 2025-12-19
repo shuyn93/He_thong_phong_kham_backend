@@ -1,0 +1,5002 @@
+[
+  {
+    "id": 1,
+    "thongTinKhamId": 1,
+    "thuThuatId": 1,
+    "ketQua": "Kết quả 0: Bình thường",
+    "giaTri": 515,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-15T00:58:00.000Z"
+  },
+  {
+    "id": 2,
+    "thongTinKhamId": 2,
+    "thuThuatId": 2,
+    "ketQua": "Kết quả 1: Nguy hiểm",
+    "giaTri": 379,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-14T21:22:00.000Z"
+  },
+  {
+    "id": 3,
+    "thongTinKhamId": 3,
+    "thuThuatId": 3,
+    "ketQua": "Kết quả 2: Bất thường",
+    "giaTri": 330,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-19T23:09:00.000Z"
+  },
+  {
+    "id": 4,
+    "thongTinKhamId": 4,
+    "thuThuatId": 4,
+    "ketQua": "Kết quả 3: Bất thường",
+    "giaTri": 209,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-01T09:33:00.000Z"
+  },
+  {
+    "id": 5,
+    "thongTinKhamId": 5,
+    "thuThuatId": 5,
+    "ketQua": "Kết quả 4: Nguy hiểm",
+    "giaTri": 572,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-24T18:14:00.000Z"
+  },
+  {
+    "id": 6,
+    "thongTinKhamId": 6,
+    "thuThuatId": 6,
+    "ketQua": "Kết quả 5: Bình thường",
+    "giaTri": 561,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T04:20:00.000Z"
+  },
+  {
+    "id": 7,
+    "thongTinKhamId": 7,
+    "thuThuatId": 7,
+    "ketQua": "Kết quả 6: Bất thường",
+    "giaTri": 662,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-30T22:10:00.000Z"
+  },
+  {
+    "id": 8,
+    "thongTinKhamId": 8,
+    "thuThuatId": 8,
+    "ketQua": "Kết quả 7: Bình thường",
+    "giaTri": 230,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-26T13:59:00.000Z"
+  },
+  {
+    "id": 9,
+    "thongTinKhamId": 9,
+    "thuThuatId": 9,
+    "ketQua": "Kết quả 8: Bất thường",
+    "giaTri": 854,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-10T11:17:00.000Z"
+  },
+  {
+    "id": 10,
+    "thongTinKhamId": 10,
+    "thuThuatId": 10,
+    "ketQua": "Kết quả 9: Bình thường",
+    "giaTri": 586,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-28T06:11:00.000Z"
+  },
+  {
+    "id": 11,
+    "thongTinKhamId": 11,
+    "thuThuatId": 11,
+    "ketQua": "Kết quả 10: Bất thường",
+    "giaTri": 954,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-21T06:19:00.000Z"
+  },
+  {
+    "id": 12,
+    "thongTinKhamId": 12,
+    "thuThuatId": 12,
+    "ketQua": "Kết quả 11: Bất thường",
+    "giaTri": 513,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-12T13:04:00.000Z"
+  },
+  {
+    "id": 13,
+    "thongTinKhamId": 13,
+    "thuThuatId": 13,
+    "ketQua": "Kết quả 12: Bình thường",
+    "giaTri": 347,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-17T16:04:00.000Z"
+  },
+  {
+    "id": 14,
+    "thongTinKhamId": 14,
+    "thuThuatId": 14,
+    "ketQua": "Kết quả 13: Bình thường",
+    "giaTri": 618,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-11T07:16:00.000Z"
+  },
+  {
+    "id": 15,
+    "thongTinKhamId": 15,
+    "thuThuatId": 15,
+    "ketQua": "Kết quả 14: Bình thường",
+    "giaTri": 124,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-23T15:37:00.000Z"
+  },
+  {
+    "id": 16,
+    "thongTinKhamId": 16,
+    "thuThuatId": 16,
+    "ketQua": "Kết quả 15: Bình thường",
+    "giaTri": 131,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-01T19:33:00.000Z"
+  },
+  {
+    "id": 17,
+    "thongTinKhamId": 17,
+    "thuThuatId": 17,
+    "ketQua": "Kết quả 16: Nguy hiểm",
+    "giaTri": 643,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-27T08:55:00.000Z"
+  },
+  {
+    "id": 18,
+    "thongTinKhamId": 18,
+    "thuThuatId": 18,
+    "ketQua": "Kết quả 17: Bất thường",
+    "giaTri": 161,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-26T06:09:00.000Z"
+  },
+  {
+    "id": 19,
+    "thongTinKhamId": 19,
+    "thuThuatId": 19,
+    "ketQua": "Kết quả 18: Nguy hiểm",
+    "giaTri": 783,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-20T23:04:00.000Z"
+  },
+  {
+    "id": 20,
+    "thongTinKhamId": 20,
+    "thuThuatId": 20,
+    "ketQua": "Kết quả 19: Bình thường",
+    "giaTri": 327,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-24T23:36:00.000Z"
+  },
+  {
+    "id": 21,
+    "thongTinKhamId": 21,
+    "thuThuatId": 21,
+    "ketQua": "Kết quả 20: Nguy hiểm",
+    "giaTri": 408,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-12T11:46:00.000Z"
+  },
+  {
+    "id": 22,
+    "thongTinKhamId": 22,
+    "thuThuatId": 22,
+    "ketQua": "Kết quả 21: Nguy hiểm",
+    "giaTri": 609,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-08T15:02:00.000Z"
+  },
+  {
+    "id": 23,
+    "thongTinKhamId": 23,
+    "thuThuatId": 23,
+    "ketQua": "Kết quả 22: Bình thường",
+    "giaTri": 40,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-24T18:38:00.000Z"
+  },
+  {
+    "id": 24,
+    "thongTinKhamId": 24,
+    "thuThuatId": 24,
+    "ketQua": "Kết quả 23: Bất thường",
+    "giaTri": 902,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-13T22:56:00.000Z"
+  },
+  {
+    "id": 25,
+    "thongTinKhamId": 25,
+    "thuThuatId": 25,
+    "ketQua": "Kết quả 24: Bình thường",
+    "giaTri": 700,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-11T09:12:00.000Z"
+  },
+  {
+    "id": 26,
+    "thongTinKhamId": 26,
+    "thuThuatId": 26,
+    "ketQua": "Kết quả 25: Nguy hiểm",
+    "giaTri": 633,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-07T03:58:00.000Z"
+  },
+  {
+    "id": 27,
+    "thongTinKhamId": 27,
+    "thuThuatId": 27,
+    "ketQua": "Kết quả 26: Bình thường",
+    "giaTri": 562,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-28T01:41:00.000Z"
+  },
+  {
+    "id": 28,
+    "thongTinKhamId": 28,
+    "thuThuatId": 28,
+    "ketQua": "Kết quả 27: Bất thường",
+    "giaTri": 828,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-26T09:09:00.000Z"
+  },
+  {
+    "id": 29,
+    "thongTinKhamId": 29,
+    "thuThuatId": 29,
+    "ketQua": "Kết quả 28: Bình thường",
+    "giaTri": 41,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-07T15:05:00.000Z"
+  },
+  {
+    "id": 30,
+    "thongTinKhamId": 30,
+    "thuThuatId": 30,
+    "ketQua": "Kết quả 29: Bất thường",
+    "giaTri": 829,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-16T17:40:00.000Z"
+  },
+  {
+    "id": 31,
+    "thongTinKhamId": 31,
+    "thuThuatId": 31,
+    "ketQua": "Kết quả 30: Nguy hiểm",
+    "giaTri": 50,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-29T11:07:00.000Z"
+  },
+  {
+    "id": 32,
+    "thongTinKhamId": 32,
+    "thuThuatId": 32,
+    "ketQua": "Kết quả 31: Bất thường",
+    "giaTri": 97,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-15T10:41:00.000Z"
+  },
+  {
+    "id": 33,
+    "thongTinKhamId": 33,
+    "thuThuatId": 33,
+    "ketQua": "Kết quả 32: Bình thường",
+    "giaTri": 125,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-02T02:04:00.000Z"
+  },
+  {
+    "id": 34,
+    "thongTinKhamId": 34,
+    "thuThuatId": 34,
+    "ketQua": "Kết quả 33: Bất thường",
+    "giaTri": 825,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-29T13:50:00.000Z"
+  },
+  {
+    "id": 35,
+    "thongTinKhamId": 35,
+    "thuThuatId": 35,
+    "ketQua": "Kết quả 34: Bình thường",
+    "giaTri": 391,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-05T20:24:00.000Z"
+  },
+  {
+    "id": 36,
+    "thongTinKhamId": 36,
+    "thuThuatId": 36,
+    "ketQua": "Kết quả 35: Nguy hiểm",
+    "giaTri": 459,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-14T05:50:00.000Z"
+  },
+  {
+    "id": 37,
+    "thongTinKhamId": 37,
+    "thuThuatId": 37,
+    "ketQua": "Kết quả 36: Nguy hiểm",
+    "giaTri": 384,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-13T06:49:00.000Z"
+  },
+  {
+    "id": 38,
+    "thongTinKhamId": 38,
+    "thuThuatId": 38,
+    "ketQua": "Kết quả 37: Bình thường",
+    "giaTri": 138,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-04T01:56:00.000Z"
+  },
+  {
+    "id": 39,
+    "thongTinKhamId": 39,
+    "thuThuatId": 39,
+    "ketQua": "Kết quả 38: Bình thường",
+    "giaTri": 901,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-22T17:20:00.000Z"
+  },
+  {
+    "id": 40,
+    "thongTinKhamId": 40,
+    "thuThuatId": 40,
+    "ketQua": "Kết quả 39: Nguy hiểm",
+    "giaTri": 392,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-24T04:09:00.000Z"
+  },
+  {
+    "id": 41,
+    "thongTinKhamId": 41,
+    "thuThuatId": 41,
+    "ketQua": "Kết quả 40: Nguy hiểm",
+    "giaTri": 826,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-14T04:47:00.000Z"
+  },
+  {
+    "id": 42,
+    "thongTinKhamId": 42,
+    "thuThuatId": 42,
+    "ketQua": "Kết quả 41: Nguy hiểm",
+    "giaTri": 713,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-01T18:51:00.000Z"
+  },
+  {
+    "id": 43,
+    "thongTinKhamId": 43,
+    "thuThuatId": 43,
+    "ketQua": "Kết quả 42: Nguy hiểm",
+    "giaTri": 346,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T21:27:00.000Z"
+  },
+  {
+    "id": 44,
+    "thongTinKhamId": 44,
+    "thuThuatId": 44,
+    "ketQua": "Kết quả 43: Nguy hiểm",
+    "giaTri": 963,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-14T20:00:00.000Z"
+  },
+  {
+    "id": 45,
+    "thongTinKhamId": 45,
+    "thuThuatId": 45,
+    "ketQua": "Kết quả 44: Bình thường",
+    "giaTri": 221,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-26T20:35:00.000Z"
+  },
+  {
+    "id": 46,
+    "thongTinKhamId": 46,
+    "thuThuatId": 46,
+    "ketQua": "Kết quả 45: Nguy hiểm",
+    "giaTri": 786,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-20T04:51:00.000Z"
+  },
+  {
+    "id": 47,
+    "thongTinKhamId": 47,
+    "thuThuatId": 47,
+    "ketQua": "Kết quả 46: Bình thường",
+    "giaTri": 223,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-15T15:31:00.000Z"
+  },
+  {
+    "id": 48,
+    "thongTinKhamId": 48,
+    "thuThuatId": 48,
+    "ketQua": "Kết quả 47: Bình thường",
+    "giaTri": 582,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T20:17:00.000Z"
+  },
+  {
+    "id": 49,
+    "thongTinKhamId": 49,
+    "thuThuatId": 49,
+    "ketQua": "Kết quả 48: Nguy hiểm",
+    "giaTri": 186,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-20T22:08:00.000Z"
+  },
+  {
+    "id": 50,
+    "thongTinKhamId": 50,
+    "thuThuatId": 50,
+    "ketQua": "Kết quả 49: Nguy hiểm",
+    "giaTri": 964,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-29T18:42:00.000Z"
+  },
+  {
+    "id": 51,
+    "thongTinKhamId": 51,
+    "thuThuatId": 51,
+    "ketQua": "Kết quả 50: Bất thường",
+    "giaTri": 288,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T00:25:00.000Z"
+  },
+  {
+    "id": 52,
+    "thongTinKhamId": 52,
+    "thuThuatId": 52,
+    "ketQua": "Kết quả 51: Nguy hiểm",
+    "giaTri": 35,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-20T13:59:00.000Z"
+  },
+  {
+    "id": 53,
+    "thongTinKhamId": 53,
+    "thuThuatId": 53,
+    "ketQua": "Kết quả 52: Nguy hiểm",
+    "giaTri": 496,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-09T16:56:00.000Z"
+  },
+  {
+    "id": 54,
+    "thongTinKhamId": 54,
+    "thuThuatId": 54,
+    "ketQua": "Kết quả 53: Bình thường",
+    "giaTri": 446,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-04T22:19:00.000Z"
+  },
+  {
+    "id": 55,
+    "thongTinKhamId": 55,
+    "thuThuatId": 55,
+    "ketQua": "Kết quả 54: Nguy hiểm",
+    "giaTri": 783,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-06T05:32:00.000Z"
+  },
+  {
+    "id": 56,
+    "thongTinKhamId": 56,
+    "thuThuatId": 56,
+    "ketQua": "Kết quả 55: Bất thường",
+    "giaTri": 885,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-21T17:21:00.000Z"
+  },
+  {
+    "id": 57,
+    "thongTinKhamId": 57,
+    "thuThuatId": 57,
+    "ketQua": "Kết quả 56: Bất thường",
+    "giaTri": 567,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-29T09:18:00.000Z"
+  },
+  {
+    "id": 58,
+    "thongTinKhamId": 58,
+    "thuThuatId": 58,
+    "ketQua": "Kết quả 57: Bất thường",
+    "giaTri": 702,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-13T03:30:00.000Z"
+  },
+  {
+    "id": 59,
+    "thongTinKhamId": 59,
+    "thuThuatId": 59,
+    "ketQua": "Kết quả 58: Bất thường",
+    "giaTri": 576,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-21T07:33:00.000Z"
+  },
+  {
+    "id": 60,
+    "thongTinKhamId": 60,
+    "thuThuatId": 60,
+    "ketQua": "Kết quả 59: Bất thường",
+    "giaTri": 593,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-04T21:41:00.000Z"
+  },
+  {
+    "id": 61,
+    "thongTinKhamId": 61,
+    "thuThuatId": 61,
+    "ketQua": "Kết quả 60: Bình thường",
+    "giaTri": 113,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-07T06:01:00.000Z"
+  },
+  {
+    "id": 62,
+    "thongTinKhamId": 62,
+    "thuThuatId": 62,
+    "ketQua": "Kết quả 61: Bất thường",
+    "giaTri": 802,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-03T07:01:00.000Z"
+  },
+  {
+    "id": 63,
+    "thongTinKhamId": 63,
+    "thuThuatId": 63,
+    "ketQua": "Kết quả 62: Nguy hiểm",
+    "giaTri": 382,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-27T17:37:00.000Z"
+  },
+  {
+    "id": 64,
+    "thongTinKhamId": 64,
+    "thuThuatId": 64,
+    "ketQua": "Kết quả 63: Nguy hiểm",
+    "giaTri": 375,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-10T13:32:00.000Z"
+  },
+  {
+    "id": 65,
+    "thongTinKhamId": 65,
+    "thuThuatId": 65,
+    "ketQua": "Kết quả 64: Bình thường",
+    "giaTri": 859,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-03T15:29:00.000Z"
+  },
+  {
+    "id": 66,
+    "thongTinKhamId": 66,
+    "thuThuatId": 66,
+    "ketQua": "Kết quả 65: Bất thường",
+    "giaTri": 443,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-22T12:13:00.000Z"
+  },
+  {
+    "id": 67,
+    "thongTinKhamId": 67,
+    "thuThuatId": 67,
+    "ketQua": "Kết quả 66: Nguy hiểm",
+    "giaTri": 42,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-25T13:42:00.000Z"
+  },
+  {
+    "id": 68,
+    "thongTinKhamId": 68,
+    "thuThuatId": 68,
+    "ketQua": "Kết quả 67: Nguy hiểm",
+    "giaTri": 212,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-29T20:21:00.000Z"
+  },
+  {
+    "id": 69,
+    "thongTinKhamId": 69,
+    "thuThuatId": 69,
+    "ketQua": "Kết quả 68: Nguy hiểm",
+    "giaTri": 655,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-24T11:15:00.000Z"
+  },
+  {
+    "id": 70,
+    "thongTinKhamId": 70,
+    "thuThuatId": 70,
+    "ketQua": "Kết quả 69: Bất thường",
+    "giaTri": 95,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-05T04:28:00.000Z"
+  },
+  {
+    "id": 71,
+    "thongTinKhamId": 71,
+    "thuThuatId": 71,
+    "ketQua": "Kết quả 70: Bình thường",
+    "giaTri": 149,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-12T14:59:00.000Z"
+  },
+  {
+    "id": 72,
+    "thongTinKhamId": 72,
+    "thuThuatId": 72,
+    "ketQua": "Kết quả 71: Nguy hiểm",
+    "giaTri": 754,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-02T05:21:00.000Z"
+  },
+  {
+    "id": 73,
+    "thongTinKhamId": 73,
+    "thuThuatId": 73,
+    "ketQua": "Kết quả 72: Nguy hiểm",
+    "giaTri": 602,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-19T03:12:00.000Z"
+  },
+  {
+    "id": 74,
+    "thongTinKhamId": 74,
+    "thuThuatId": 74,
+    "ketQua": "Kết quả 73: Bình thường",
+    "giaTri": 457,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-16T04:12:00.000Z"
+  },
+  {
+    "id": 75,
+    "thongTinKhamId": 75,
+    "thuThuatId": 75,
+    "ketQua": "Kết quả 74: Bất thường",
+    "giaTri": 947,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-24T13:30:00.000Z"
+  },
+  {
+    "id": 76,
+    "thongTinKhamId": 76,
+    "thuThuatId": 76,
+    "ketQua": "Kết quả 75: Nguy hiểm",
+    "giaTri": 648,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-03T06:50:00.000Z"
+  },
+  {
+    "id": 77,
+    "thongTinKhamId": 77,
+    "thuThuatId": 77,
+    "ketQua": "Kết quả 76: Bình thường",
+    "giaTri": 175,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-21T15:41:00.000Z"
+  },
+  {
+    "id": 78,
+    "thongTinKhamId": 78,
+    "thuThuatId": 78,
+    "ketQua": "Kết quả 77: Bất thường",
+    "giaTri": 162,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-04T13:45:00.000Z"
+  },
+  {
+    "id": 79,
+    "thongTinKhamId": 79,
+    "thuThuatId": 79,
+    "ketQua": "Kết quả 78: Bất thường",
+    "giaTri": 620,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-21T06:12:00.000Z"
+  },
+  {
+    "id": 80,
+    "thongTinKhamId": 80,
+    "thuThuatId": 80,
+    "ketQua": "Kết quả 79: Nguy hiểm",
+    "giaTri": 131,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-20T07:54:00.000Z"
+  },
+  {
+    "id": 81,
+    "thongTinKhamId": 81,
+    "thuThuatId": 81,
+    "ketQua": "Kết quả 80: Bình thường",
+    "giaTri": 499,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-30T08:45:00.000Z"
+  },
+  {
+    "id": 82,
+    "thongTinKhamId": 82,
+    "thuThuatId": 82,
+    "ketQua": "Kết quả 81: Nguy hiểm",
+    "giaTri": 229,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-11T13:09:00.000Z"
+  },
+  {
+    "id": 83,
+    "thongTinKhamId": 83,
+    "thuThuatId": 83,
+    "ketQua": "Kết quả 82: Nguy hiểm",
+    "giaTri": 601,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-16T12:37:00.000Z"
+  },
+  {
+    "id": 84,
+    "thongTinKhamId": 84,
+    "thuThuatId": 84,
+    "ketQua": "Kết quả 83: Bình thường",
+    "giaTri": 964,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-09T04:31:00.000Z"
+  },
+  {
+    "id": 85,
+    "thongTinKhamId": 85,
+    "thuThuatId": 85,
+    "ketQua": "Kết quả 84: Bình thường",
+    "giaTri": 992,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-09T09:54:00.000Z"
+  },
+  {
+    "id": 86,
+    "thongTinKhamId": 86,
+    "thuThuatId": 86,
+    "ketQua": "Kết quả 85: Bất thường",
+    "giaTri": 114,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-04T00:40:00.000Z"
+  },
+  {
+    "id": 87,
+    "thongTinKhamId": 87,
+    "thuThuatId": 87,
+    "ketQua": "Kết quả 86: Bất thường",
+    "giaTri": 874,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-25T06:52:00.000Z"
+  },
+  {
+    "id": 88,
+    "thongTinKhamId": 88,
+    "thuThuatId": 88,
+    "ketQua": "Kết quả 87: Bình thường",
+    "giaTri": 795,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-20T09:23:00.000Z"
+  },
+  {
+    "id": 89,
+    "thongTinKhamId": 89,
+    "thuThuatId": 89,
+    "ketQua": "Kết quả 88: Nguy hiểm",
+    "giaTri": 338,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-15T06:02:00.000Z"
+  },
+  {
+    "id": 90,
+    "thongTinKhamId": 90,
+    "thuThuatId": 90,
+    "ketQua": "Kết quả 89: Bất thường",
+    "giaTri": 745,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-29T19:39:00.000Z"
+  },
+  {
+    "id": 91,
+    "thongTinKhamId": 91,
+    "thuThuatId": 91,
+    "ketQua": "Kết quả 90: Bất thường",
+    "giaTri": 536,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-24T00:12:00.000Z"
+  },
+  {
+    "id": 92,
+    "thongTinKhamId": 92,
+    "thuThuatId": 92,
+    "ketQua": "Kết quả 91: Bất thường",
+    "giaTri": 366,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T11:14:00.000Z"
+  },
+  {
+    "id": 93,
+    "thongTinKhamId": 93,
+    "thuThuatId": 93,
+    "ketQua": "Kết quả 92: Bất thường",
+    "giaTri": 592,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-15T07:13:00.000Z"
+  },
+  {
+    "id": 94,
+    "thongTinKhamId": 94,
+    "thuThuatId": 94,
+    "ketQua": "Kết quả 93: Bất thường",
+    "giaTri": 860,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-19T12:26:00.000Z"
+  },
+  {
+    "id": 95,
+    "thongTinKhamId": 95,
+    "thuThuatId": 95,
+    "ketQua": "Kết quả 94: Nguy hiểm",
+    "giaTri": 245,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-07T23:51:00.000Z"
+  },
+  {
+    "id": 96,
+    "thongTinKhamId": 96,
+    "thuThuatId": 96,
+    "ketQua": "Kết quả 95: Bất thường",
+    "giaTri": 716,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-25T16:50:00.000Z"
+  },
+  {
+    "id": 97,
+    "thongTinKhamId": 97,
+    "thuThuatId": 97,
+    "ketQua": "Kết quả 96: Bình thường",
+    "giaTri": 112,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-13T17:22:00.000Z"
+  },
+  {
+    "id": 98,
+    "thongTinKhamId": 98,
+    "thuThuatId": 98,
+    "ketQua": "Kết quả 97: Bất thường",
+    "giaTri": 291,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-12T02:48:00.000Z"
+  },
+  {
+    "id": 99,
+    "thongTinKhamId": 99,
+    "thuThuatId": 99,
+    "ketQua": "Kết quả 98: Nguy hiểm",
+    "giaTri": 862,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-23T12:42:00.000Z"
+  },
+  {
+    "id": 100,
+    "thongTinKhamId": 100,
+    "thuThuatId": 100,
+    "ketQua": "Kết quả 99: Nguy hiểm",
+    "giaTri": 214,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-10T14:10:00.000Z"
+  },
+  {
+    "id": 101,
+    "thongTinKhamId": 101,
+    "thuThuatId": 1,
+    "ketQua": "Kết quả 100: Nguy hiểm",
+    "giaTri": 123,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-21T21:09:00.000Z"
+  },
+  {
+    "id": 102,
+    "thongTinKhamId": 102,
+    "thuThuatId": 2,
+    "ketQua": "Kết quả 101: Nguy hiểm",
+    "giaTri": 260,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-28T10:50:00.000Z"
+  },
+  {
+    "id": 103,
+    "thongTinKhamId": 103,
+    "thuThuatId": 3,
+    "ketQua": "Kết quả 102: Bất thường",
+    "giaTri": 310,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T09:26:00.000Z"
+  },
+  {
+    "id": 104,
+    "thongTinKhamId": 104,
+    "thuThuatId": 4,
+    "ketQua": "Kết quả 103: Bất thường",
+    "giaTri": 322,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-08T06:14:00.000Z"
+  },
+  {
+    "id": 105,
+    "thongTinKhamId": 105,
+    "thuThuatId": 5,
+    "ketQua": "Kết quả 104: Bất thường",
+    "giaTri": 699,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-12T14:48:00.000Z"
+  },
+  {
+    "id": 106,
+    "thongTinKhamId": 106,
+    "thuThuatId": 6,
+    "ketQua": "Kết quả 105: Bất thường",
+    "giaTri": 488,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-03T18:15:00.000Z"
+  },
+  {
+    "id": 107,
+    "thongTinKhamId": 107,
+    "thuThuatId": 7,
+    "ketQua": "Kết quả 106: Bất thường",
+    "giaTri": 755,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-28T08:02:00.000Z"
+  },
+  {
+    "id": 108,
+    "thongTinKhamId": 108,
+    "thuThuatId": 8,
+    "ketQua": "Kết quả 107: Bình thường",
+    "giaTri": 170,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T21:51:00.000Z"
+  },
+  {
+    "id": 109,
+    "thongTinKhamId": 109,
+    "thuThuatId": 9,
+    "ketQua": "Kết quả 108: Bất thường",
+    "giaTri": 992,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-13T21:40:00.000Z"
+  },
+  {
+    "id": 110,
+    "thongTinKhamId": 110,
+    "thuThuatId": 10,
+    "ketQua": "Kết quả 109: Nguy hiểm",
+    "giaTri": 635,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-02T21:13:00.000Z"
+  },
+  {
+    "id": 111,
+    "thongTinKhamId": 111,
+    "thuThuatId": 11,
+    "ketQua": "Kết quả 110: Bình thường",
+    "giaTri": 583,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-26T02:34:00.000Z"
+  },
+  {
+    "id": 112,
+    "thongTinKhamId": 112,
+    "thuThuatId": 12,
+    "ketQua": "Kết quả 111: Bất thường",
+    "giaTri": 863,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-30T08:28:00.000Z"
+  },
+  {
+    "id": 113,
+    "thongTinKhamId": 113,
+    "thuThuatId": 13,
+    "ketQua": "Kết quả 112: Bất thường",
+    "giaTri": 8,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-15T14:58:00.000Z"
+  },
+  {
+    "id": 114,
+    "thongTinKhamId": 114,
+    "thuThuatId": 14,
+    "ketQua": "Kết quả 113: Nguy hiểm",
+    "giaTri": 604,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-04T06:54:00.000Z"
+  },
+  {
+    "id": 115,
+    "thongTinKhamId": 115,
+    "thuThuatId": 15,
+    "ketQua": "Kết quả 114: Bất thường",
+    "giaTri": 942,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-18T04:32:00.000Z"
+  },
+  {
+    "id": 116,
+    "thongTinKhamId": 116,
+    "thuThuatId": 16,
+    "ketQua": "Kết quả 115: Bất thường",
+    "giaTri": 418,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-01T06:38:00.000Z"
+  },
+  {
+    "id": 117,
+    "thongTinKhamId": 117,
+    "thuThuatId": 17,
+    "ketQua": "Kết quả 116: Bình thường",
+    "giaTri": 611,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-30T00:58:00.000Z"
+  },
+  {
+    "id": 118,
+    "thongTinKhamId": 118,
+    "thuThuatId": 18,
+    "ketQua": "Kết quả 117: Nguy hiểm",
+    "giaTri": 191,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-24T23:50:00.000Z"
+  },
+  {
+    "id": 119,
+    "thongTinKhamId": 119,
+    "thuThuatId": 19,
+    "ketQua": "Kết quả 118: Bình thường",
+    "giaTri": 480,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-06T02:41:00.000Z"
+  },
+  {
+    "id": 120,
+    "thongTinKhamId": 120,
+    "thuThuatId": 20,
+    "ketQua": "Kết quả 119: Bình thường",
+    "giaTri": 755,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-12T08:06:00.000Z"
+  },
+  {
+    "id": 121,
+    "thongTinKhamId": 121,
+    "thuThuatId": 21,
+    "ketQua": "Kết quả 120: Bất thường",
+    "giaTri": 588,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-11T03:57:00.000Z"
+  },
+  {
+    "id": 122,
+    "thongTinKhamId": 122,
+    "thuThuatId": 22,
+    "ketQua": "Kết quả 121: Bất thường",
+    "giaTri": 12,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-22T17:07:00.000Z"
+  },
+  {
+    "id": 123,
+    "thongTinKhamId": 123,
+    "thuThuatId": 23,
+    "ketQua": "Kết quả 122: Nguy hiểm",
+    "giaTri": 902,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-07T10:31:00.000Z"
+  },
+  {
+    "id": 124,
+    "thongTinKhamId": 124,
+    "thuThuatId": 24,
+    "ketQua": "Kết quả 123: Bất thường",
+    "giaTri": 479,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-11T13:45:00.000Z"
+  },
+  {
+    "id": 125,
+    "thongTinKhamId": 125,
+    "thuThuatId": 25,
+    "ketQua": "Kết quả 124: Bất thường",
+    "giaTri": 778,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-11T07:50:00.000Z"
+  },
+  {
+    "id": 126,
+    "thongTinKhamId": 126,
+    "thuThuatId": 26,
+    "ketQua": "Kết quả 125: Bình thường",
+    "giaTri": 479,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-05T15:53:00.000Z"
+  },
+  {
+    "id": 127,
+    "thongTinKhamId": 127,
+    "thuThuatId": 27,
+    "ketQua": "Kết quả 126: Bình thường",
+    "giaTri": 70,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-13T09:29:00.000Z"
+  },
+  {
+    "id": 128,
+    "thongTinKhamId": 128,
+    "thuThuatId": 28,
+    "ketQua": "Kết quả 127: Bất thường",
+    "giaTri": 737,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-26T09:58:00.000Z"
+  },
+  {
+    "id": 129,
+    "thongTinKhamId": 129,
+    "thuThuatId": 29,
+    "ketQua": "Kết quả 128: Nguy hiểm",
+    "giaTri": 704,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-27T02:31:00.000Z"
+  },
+  {
+    "id": 130,
+    "thongTinKhamId": 130,
+    "thuThuatId": 30,
+    "ketQua": "Kết quả 129: Bình thường",
+    "giaTri": 988,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-07T03:53:00.000Z"
+  },
+  {
+    "id": 131,
+    "thongTinKhamId": 131,
+    "thuThuatId": 31,
+    "ketQua": "Kết quả 130: Bất thường",
+    "giaTri": 803,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T11:21:00.000Z"
+  },
+  {
+    "id": 132,
+    "thongTinKhamId": 132,
+    "thuThuatId": 32,
+    "ketQua": "Kết quả 131: Bình thường",
+    "giaTri": 216,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-01T21:45:00.000Z"
+  },
+  {
+    "id": 133,
+    "thongTinKhamId": 133,
+    "thuThuatId": 33,
+    "ketQua": "Kết quả 132: Nguy hiểm",
+    "giaTri": 133,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-16T23:43:00.000Z"
+  },
+  {
+    "id": 134,
+    "thongTinKhamId": 134,
+    "thuThuatId": 34,
+    "ketQua": "Kết quả 133: Nguy hiểm",
+    "giaTri": 601,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-14T16:35:00.000Z"
+  },
+  {
+    "id": 135,
+    "thongTinKhamId": 135,
+    "thuThuatId": 35,
+    "ketQua": "Kết quả 134: Bình thường",
+    "giaTri": 72,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T11:00:00.000Z"
+  },
+  {
+    "id": 136,
+    "thongTinKhamId": 136,
+    "thuThuatId": 36,
+    "ketQua": "Kết quả 135: Bất thường",
+    "giaTri": 311,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-08T02:29:00.000Z"
+  },
+  {
+    "id": 137,
+    "thongTinKhamId": 137,
+    "thuThuatId": 37,
+    "ketQua": "Kết quả 136: Nguy hiểm",
+    "giaTri": 5,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-25T11:54:00.000Z"
+  },
+  {
+    "id": 138,
+    "thongTinKhamId": 138,
+    "thuThuatId": 38,
+    "ketQua": "Kết quả 137: Bình thường",
+    "giaTri": 164,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-14T03:36:00.000Z"
+  },
+  {
+    "id": 139,
+    "thongTinKhamId": 139,
+    "thuThuatId": 39,
+    "ketQua": "Kết quả 138: Bình thường",
+    "giaTri": 307,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-05T23:36:00.000Z"
+  },
+  {
+    "id": 140,
+    "thongTinKhamId": 140,
+    "thuThuatId": 40,
+    "ketQua": "Kết quả 139: Bình thường",
+    "giaTri": 893,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-22T16:06:00.000Z"
+  },
+  {
+    "id": 141,
+    "thongTinKhamId": 141,
+    "thuThuatId": 41,
+    "ketQua": "Kết quả 140: Bất thường",
+    "giaTri": 984,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-28T16:37:00.000Z"
+  },
+  {
+    "id": 142,
+    "thongTinKhamId": 142,
+    "thuThuatId": 42,
+    "ketQua": "Kết quả 141: Bất thường",
+    "giaTri": 736,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-20T00:11:00.000Z"
+  },
+  {
+    "id": 143,
+    "thongTinKhamId": 143,
+    "thuThuatId": 43,
+    "ketQua": "Kết quả 142: Bất thường",
+    "giaTri": 162,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-16T02:12:00.000Z"
+  },
+  {
+    "id": 144,
+    "thongTinKhamId": 144,
+    "thuThuatId": 44,
+    "ketQua": "Kết quả 143: Bình thường",
+    "giaTri": 286,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-28T02:52:00.000Z"
+  },
+  {
+    "id": 145,
+    "thongTinKhamId": 145,
+    "thuThuatId": 45,
+    "ketQua": "Kết quả 144: Nguy hiểm",
+    "giaTri": 884,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-18T13:52:00.000Z"
+  },
+  {
+    "id": 146,
+    "thongTinKhamId": 146,
+    "thuThuatId": 46,
+    "ketQua": "Kết quả 145: Bình thường",
+    "giaTri": 840,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-02T00:14:00.000Z"
+  },
+  {
+    "id": 147,
+    "thongTinKhamId": 147,
+    "thuThuatId": 47,
+    "ketQua": "Kết quả 146: Bình thường",
+    "giaTri": 630,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-24T21:07:00.000Z"
+  },
+  {
+    "id": 148,
+    "thongTinKhamId": 148,
+    "thuThuatId": 48,
+    "ketQua": "Kết quả 147: Bình thường",
+    "giaTri": 965,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-24T02:27:00.000Z"
+  },
+  {
+    "id": 149,
+    "thongTinKhamId": 149,
+    "thuThuatId": 49,
+    "ketQua": "Kết quả 148: Bình thường",
+    "giaTri": 109,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-09T18:52:00.000Z"
+  },
+  {
+    "id": 150,
+    "thongTinKhamId": 150,
+    "thuThuatId": 50,
+    "ketQua": "Kết quả 149: Bình thường",
+    "giaTri": 203,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-31T04:07:00.000Z"
+  },
+  {
+    "id": 151,
+    "thongTinKhamId": 151,
+    "thuThuatId": 51,
+    "ketQua": "Kết quả 150: Nguy hiểm",
+    "giaTri": 144,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-15T01:02:00.000Z"
+  },
+  {
+    "id": 152,
+    "thongTinKhamId": 152,
+    "thuThuatId": 52,
+    "ketQua": "Kết quả 151: Bất thường",
+    "giaTri": 535,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T04:24:00.000Z"
+  },
+  {
+    "id": 153,
+    "thongTinKhamId": 153,
+    "thuThuatId": 53,
+    "ketQua": "Kết quả 152: Bình thường",
+    "giaTri": 676,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-18T07:06:00.000Z"
+  },
+  {
+    "id": 154,
+    "thongTinKhamId": 154,
+    "thuThuatId": 54,
+    "ketQua": "Kết quả 153: Nguy hiểm",
+    "giaTri": 790,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-26T05:04:00.000Z"
+  },
+  {
+    "id": 155,
+    "thongTinKhamId": 155,
+    "thuThuatId": 55,
+    "ketQua": "Kết quả 154: Nguy hiểm",
+    "giaTri": 951,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-27T15:07:00.000Z"
+  },
+  {
+    "id": 156,
+    "thongTinKhamId": 156,
+    "thuThuatId": 56,
+    "ketQua": "Kết quả 155: Nguy hiểm",
+    "giaTri": 390,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-14T20:06:00.000Z"
+  },
+  {
+    "id": 157,
+    "thongTinKhamId": 157,
+    "thuThuatId": 57,
+    "ketQua": "Kết quả 156: Bình thường",
+    "giaTri": 60,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-03T08:42:00.000Z"
+  },
+  {
+    "id": 158,
+    "thongTinKhamId": 158,
+    "thuThuatId": 58,
+    "ketQua": "Kết quả 157: Nguy hiểm",
+    "giaTri": 611,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-12T20:33:00.000Z"
+  },
+  {
+    "id": 159,
+    "thongTinKhamId": 159,
+    "thuThuatId": 59,
+    "ketQua": "Kết quả 158: Bất thường",
+    "giaTri": 662,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-21T08:49:00.000Z"
+  },
+  {
+    "id": 160,
+    "thongTinKhamId": 160,
+    "thuThuatId": 60,
+    "ketQua": "Kết quả 159: Bình thường",
+    "giaTri": 697,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-11T01:09:00.000Z"
+  },
+  {
+    "id": 161,
+    "thongTinKhamId": 161,
+    "thuThuatId": 61,
+    "ketQua": "Kết quả 160: Nguy hiểm",
+    "giaTri": 86,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-29T06:20:00.000Z"
+  },
+  {
+    "id": 162,
+    "thongTinKhamId": 162,
+    "thuThuatId": 62,
+    "ketQua": "Kết quả 161: Bất thường",
+    "giaTri": 963,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-13T04:41:00.000Z"
+  },
+  {
+    "id": 163,
+    "thongTinKhamId": 163,
+    "thuThuatId": 63,
+    "ketQua": "Kết quả 162: Bất thường",
+    "giaTri": 694,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-23T09:44:00.000Z"
+  },
+  {
+    "id": 164,
+    "thongTinKhamId": 164,
+    "thuThuatId": 64,
+    "ketQua": "Kết quả 163: Nguy hiểm",
+    "giaTri": 244,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-06T05:02:00.000Z"
+  },
+  {
+    "id": 165,
+    "thongTinKhamId": 165,
+    "thuThuatId": 65,
+    "ketQua": "Kết quả 164: Bình thường",
+    "giaTri": 697,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-29T11:57:00.000Z"
+  },
+  {
+    "id": 166,
+    "thongTinKhamId": 166,
+    "thuThuatId": 66,
+    "ketQua": "Kết quả 165: Bình thường",
+    "giaTri": 181,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-15T11:45:00.000Z"
+  },
+  {
+    "id": 167,
+    "thongTinKhamId": 167,
+    "thuThuatId": 67,
+    "ketQua": "Kết quả 166: Bình thường",
+    "giaTri": 931,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T02:32:00.000Z"
+  },
+  {
+    "id": 168,
+    "thongTinKhamId": 168,
+    "thuThuatId": 68,
+    "ketQua": "Kết quả 167: Bất thường",
+    "giaTri": 453,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-26T23:01:00.000Z"
+  },
+  {
+    "id": 169,
+    "thongTinKhamId": 169,
+    "thuThuatId": 69,
+    "ketQua": "Kết quả 168: Bất thường",
+    "giaTri": 867,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-05T04:45:00.000Z"
+  },
+  {
+    "id": 170,
+    "thongTinKhamId": 170,
+    "thuThuatId": 70,
+    "ketQua": "Kết quả 169: Bất thường",
+    "giaTri": 135,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-15T16:03:00.000Z"
+  },
+  {
+    "id": 171,
+    "thongTinKhamId": 171,
+    "thuThuatId": 71,
+    "ketQua": "Kết quả 170: Nguy hiểm",
+    "giaTri": 878,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-17T11:21:00.000Z"
+  },
+  {
+    "id": 172,
+    "thongTinKhamId": 172,
+    "thuThuatId": 72,
+    "ketQua": "Kết quả 171: Bất thường",
+    "giaTri": 242,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-26T17:53:00.000Z"
+  },
+  {
+    "id": 173,
+    "thongTinKhamId": 173,
+    "thuThuatId": 73,
+    "ketQua": "Kết quả 172: Bất thường",
+    "giaTri": 275,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-18T18:29:00.000Z"
+  },
+  {
+    "id": 174,
+    "thongTinKhamId": 174,
+    "thuThuatId": 74,
+    "ketQua": "Kết quả 173: Bình thường",
+    "giaTri": 715,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-22T13:31:00.000Z"
+  },
+  {
+    "id": 175,
+    "thongTinKhamId": 175,
+    "thuThuatId": 75,
+    "ketQua": "Kết quả 174: Nguy hiểm",
+    "giaTri": 44,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-26T07:03:00.000Z"
+  },
+  {
+    "id": 176,
+    "thongTinKhamId": 176,
+    "thuThuatId": 76,
+    "ketQua": "Kết quả 175: Bình thường",
+    "giaTri": 234,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-07T16:48:00.000Z"
+  },
+  {
+    "id": 177,
+    "thongTinKhamId": 177,
+    "thuThuatId": 77,
+    "ketQua": "Kết quả 176: Bất thường",
+    "giaTri": 647,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-17T19:42:00.000Z"
+  },
+  {
+    "id": 178,
+    "thongTinKhamId": 178,
+    "thuThuatId": 78,
+    "ketQua": "Kết quả 177: Bất thường",
+    "giaTri": 680,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-09T11:22:00.000Z"
+  },
+  {
+    "id": 179,
+    "thongTinKhamId": 179,
+    "thuThuatId": 79,
+    "ketQua": "Kết quả 178: Nguy hiểm",
+    "giaTri": 527,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-22T11:09:00.000Z"
+  },
+  {
+    "id": 180,
+    "thongTinKhamId": 180,
+    "thuThuatId": 80,
+    "ketQua": "Kết quả 179: Bất thường",
+    "giaTri": 456,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-09T18:13:00.000Z"
+  },
+  {
+    "id": 181,
+    "thongTinKhamId": 181,
+    "thuThuatId": 81,
+    "ketQua": "Kết quả 180: Bất thường",
+    "giaTri": 778,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-03T06:46:00.000Z"
+  },
+  {
+    "id": 182,
+    "thongTinKhamId": 182,
+    "thuThuatId": 82,
+    "ketQua": "Kết quả 181: Bình thường",
+    "giaTri": 475,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-06T09:22:00.000Z"
+  },
+  {
+    "id": 183,
+    "thongTinKhamId": 183,
+    "thuThuatId": 83,
+    "ketQua": "Kết quả 182: Bất thường",
+    "giaTri": 412,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-07T05:28:00.000Z"
+  },
+  {
+    "id": 184,
+    "thongTinKhamId": 184,
+    "thuThuatId": 84,
+    "ketQua": "Kết quả 183: Bất thường",
+    "giaTri": 649,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-16T17:09:00.000Z"
+  },
+  {
+    "id": 185,
+    "thongTinKhamId": 185,
+    "thuThuatId": 85,
+    "ketQua": "Kết quả 184: Nguy hiểm",
+    "giaTri": 371,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-08T19:19:00.000Z"
+  },
+  {
+    "id": 186,
+    "thongTinKhamId": 186,
+    "thuThuatId": 86,
+    "ketQua": "Kết quả 185: Bình thường",
+    "giaTri": 496,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-04T04:20:00.000Z"
+  },
+  {
+    "id": 187,
+    "thongTinKhamId": 187,
+    "thuThuatId": 87,
+    "ketQua": "Kết quả 186: Bình thường",
+    "giaTri": 558,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-15T02:53:00.000Z"
+  },
+  {
+    "id": 188,
+    "thongTinKhamId": 188,
+    "thuThuatId": 88,
+    "ketQua": "Kết quả 187: Nguy hiểm",
+    "giaTri": 974,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-03T22:25:00.000Z"
+  },
+  {
+    "id": 189,
+    "thongTinKhamId": 189,
+    "thuThuatId": 89,
+    "ketQua": "Kết quả 188: Nguy hiểm",
+    "giaTri": 986,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-24T15:57:00.000Z"
+  },
+  {
+    "id": 190,
+    "thongTinKhamId": 190,
+    "thuThuatId": 90,
+    "ketQua": "Kết quả 189: Bất thường",
+    "giaTri": 321,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-22T19:49:00.000Z"
+  },
+  {
+    "id": 191,
+    "thongTinKhamId": 191,
+    "thuThuatId": 91,
+    "ketQua": "Kết quả 190: Nguy hiểm",
+    "giaTri": 283,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-26T20:17:00.000Z"
+  },
+  {
+    "id": 192,
+    "thongTinKhamId": 192,
+    "thuThuatId": 92,
+    "ketQua": "Kết quả 191: Nguy hiểm",
+    "giaTri": 439,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-09T17:21:00.000Z"
+  },
+  {
+    "id": 193,
+    "thongTinKhamId": 193,
+    "thuThuatId": 93,
+    "ketQua": "Kết quả 192: Bình thường",
+    "giaTri": 579,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-27T09:38:00.000Z"
+  },
+  {
+    "id": 194,
+    "thongTinKhamId": 194,
+    "thuThuatId": 94,
+    "ketQua": "Kết quả 193: Nguy hiểm",
+    "giaTri": 46,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-03T04:14:00.000Z"
+  },
+  {
+    "id": 195,
+    "thongTinKhamId": 195,
+    "thuThuatId": 95,
+    "ketQua": "Kết quả 194: Bất thường",
+    "giaTri": 552,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-26T00:15:00.000Z"
+  },
+  {
+    "id": 196,
+    "thongTinKhamId": 196,
+    "thuThuatId": 96,
+    "ketQua": "Kết quả 195: Bất thường",
+    "giaTri": 731,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-29T11:12:00.000Z"
+  },
+  {
+    "id": 197,
+    "thongTinKhamId": 197,
+    "thuThuatId": 97,
+    "ketQua": "Kết quả 196: Nguy hiểm",
+    "giaTri": 544,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-11T10:01:00.000Z"
+  },
+  {
+    "id": 198,
+    "thongTinKhamId": 198,
+    "thuThuatId": 98,
+    "ketQua": "Kết quả 197: Bất thường",
+    "giaTri": 398,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-07T21:45:00.000Z"
+  },
+  {
+    "id": 199,
+    "thongTinKhamId": 199,
+    "thuThuatId": 99,
+    "ketQua": "Kết quả 198: Bình thường",
+    "giaTri": 665,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-13T14:00:00.000Z"
+  },
+  {
+    "id": 200,
+    "thongTinKhamId": 200,
+    "thuThuatId": 100,
+    "ketQua": "Kết quả 199: Bất thường",
+    "giaTri": 620,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-06T09:14:00.000Z"
+  },
+  {
+    "id": 201,
+    "thongTinKhamId": 201,
+    "thuThuatId": 1,
+    "ketQua": "Kết quả 200: Bất thường",
+    "giaTri": 489,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-13T09:26:00.000Z"
+  },
+  {
+    "id": 202,
+    "thongTinKhamId": 202,
+    "thuThuatId": 2,
+    "ketQua": "Kết quả 201: Bình thường",
+    "giaTri": 502,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-21T02:29:00.000Z"
+  },
+  {
+    "id": 203,
+    "thongTinKhamId": 203,
+    "thuThuatId": 3,
+    "ketQua": "Kết quả 202: Bất thường",
+    "giaTri": 308,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-16T08:53:00.000Z"
+  },
+  {
+    "id": 204,
+    "thongTinKhamId": 204,
+    "thuThuatId": 4,
+    "ketQua": "Kết quả 203: Nguy hiểm",
+    "giaTri": 22,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-06T06:06:00.000Z"
+  },
+  {
+    "id": 205,
+    "thongTinKhamId": 205,
+    "thuThuatId": 5,
+    "ketQua": "Kết quả 204: Nguy hiểm",
+    "giaTri": 928,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-02T00:41:00.000Z"
+  },
+  {
+    "id": 206,
+    "thongTinKhamId": 206,
+    "thuThuatId": 6,
+    "ketQua": "Kết quả 205: Bất thường",
+    "giaTri": 274,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-20T22:12:00.000Z"
+  },
+  {
+    "id": 207,
+    "thongTinKhamId": 207,
+    "thuThuatId": 7,
+    "ketQua": "Kết quả 206: Nguy hiểm",
+    "giaTri": 974,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-07T17:57:00.000Z"
+  },
+  {
+    "id": 208,
+    "thongTinKhamId": 208,
+    "thuThuatId": 8,
+    "ketQua": "Kết quả 207: Bình thường",
+    "giaTri": 303,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-14T07:18:00.000Z"
+  },
+  {
+    "id": 209,
+    "thongTinKhamId": 209,
+    "thuThuatId": 9,
+    "ketQua": "Kết quả 208: Nguy hiểm",
+    "giaTri": 191,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-09T13:45:00.000Z"
+  },
+  {
+    "id": 210,
+    "thongTinKhamId": 210,
+    "thuThuatId": 10,
+    "ketQua": "Kết quả 209: Bình thường",
+    "giaTri": 482,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-02T02:56:00.000Z"
+  },
+  {
+    "id": 211,
+    "thongTinKhamId": 211,
+    "thuThuatId": 11,
+    "ketQua": "Kết quả 210: Bình thường",
+    "giaTri": 963,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-03T06:09:00.000Z"
+  },
+  {
+    "id": 212,
+    "thongTinKhamId": 212,
+    "thuThuatId": 12,
+    "ketQua": "Kết quả 211: Bình thường",
+    "giaTri": 441,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-02T14:14:00.000Z"
+  },
+  {
+    "id": 213,
+    "thongTinKhamId": 213,
+    "thuThuatId": 13,
+    "ketQua": "Kết quả 212: Bất thường",
+    "giaTri": 141,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-30T23:40:00.000Z"
+  },
+  {
+    "id": 214,
+    "thongTinKhamId": 214,
+    "thuThuatId": 14,
+    "ketQua": "Kết quả 213: Bất thường",
+    "giaTri": 137,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-07T02:14:00.000Z"
+  },
+  {
+    "id": 215,
+    "thongTinKhamId": 215,
+    "thuThuatId": 15,
+    "ketQua": "Kết quả 214: Nguy hiểm",
+    "giaTri": 112,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-07T19:55:00.000Z"
+  },
+  {
+    "id": 216,
+    "thongTinKhamId": 216,
+    "thuThuatId": 16,
+    "ketQua": "Kết quả 215: Nguy hiểm",
+    "giaTri": 330,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T18:54:00.000Z"
+  },
+  {
+    "id": 217,
+    "thongTinKhamId": 217,
+    "thuThuatId": 17,
+    "ketQua": "Kết quả 216: Bất thường",
+    "giaTri": 84,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-22T01:52:00.000Z"
+  },
+  {
+    "id": 218,
+    "thongTinKhamId": 218,
+    "thuThuatId": 18,
+    "ketQua": "Kết quả 217: Bình thường",
+    "giaTri": 526,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-28T10:52:00.000Z"
+  },
+  {
+    "id": 219,
+    "thongTinKhamId": 219,
+    "thuThuatId": 19,
+    "ketQua": "Kết quả 218: Bất thường",
+    "giaTri": 669,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-04T17:04:00.000Z"
+  },
+  {
+    "id": 220,
+    "thongTinKhamId": 220,
+    "thuThuatId": 20,
+    "ketQua": "Kết quả 219: Nguy hiểm",
+    "giaTri": 695,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-07T03:39:00.000Z"
+  },
+  {
+    "id": 221,
+    "thongTinKhamId": 221,
+    "thuThuatId": 21,
+    "ketQua": "Kết quả 220: Nguy hiểm",
+    "giaTri": 536,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-05T22:26:00.000Z"
+  },
+  {
+    "id": 222,
+    "thongTinKhamId": 222,
+    "thuThuatId": 22,
+    "ketQua": "Kết quả 221: Nguy hiểm",
+    "giaTri": 951,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T19:47:00.000Z"
+  },
+  {
+    "id": 223,
+    "thongTinKhamId": 223,
+    "thuThuatId": 23,
+    "ketQua": "Kết quả 222: Bình thường",
+    "giaTri": 620,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-01T20:27:00.000Z"
+  },
+  {
+    "id": 224,
+    "thongTinKhamId": 224,
+    "thuThuatId": 24,
+    "ketQua": "Kết quả 223: Bình thường",
+    "giaTri": 481,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T00:11:00.000Z"
+  },
+  {
+    "id": 225,
+    "thongTinKhamId": 225,
+    "thuThuatId": 25,
+    "ketQua": "Kết quả 224: Bình thường",
+    "giaTri": 178,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-11T22:54:00.000Z"
+  },
+  {
+    "id": 226,
+    "thongTinKhamId": 226,
+    "thuThuatId": 26,
+    "ketQua": "Kết quả 225: Bình thường",
+    "giaTri": 308,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-27T22:53:00.000Z"
+  },
+  {
+    "id": 227,
+    "thongTinKhamId": 227,
+    "thuThuatId": 27,
+    "ketQua": "Kết quả 226: Bình thường",
+    "giaTri": 253,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-18T06:27:00.000Z"
+  },
+  {
+    "id": 228,
+    "thongTinKhamId": 228,
+    "thuThuatId": 28,
+    "ketQua": "Kết quả 227: Bất thường",
+    "giaTri": 858,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-27T05:51:00.000Z"
+  },
+  {
+    "id": 229,
+    "thongTinKhamId": 229,
+    "thuThuatId": 29,
+    "ketQua": "Kết quả 228: Bất thường",
+    "giaTri": 43,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-13T01:12:00.000Z"
+  },
+  {
+    "id": 230,
+    "thongTinKhamId": 230,
+    "thuThuatId": 30,
+    "ketQua": "Kết quả 229: Nguy hiểm",
+    "giaTri": 825,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-10T08:41:00.000Z"
+  },
+  {
+    "id": 231,
+    "thongTinKhamId": 231,
+    "thuThuatId": 31,
+    "ketQua": "Kết quả 230: Bất thường",
+    "giaTri": 238,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-05T07:24:00.000Z"
+  },
+  {
+    "id": 232,
+    "thongTinKhamId": 232,
+    "thuThuatId": 32,
+    "ketQua": "Kết quả 231: Bình thường",
+    "giaTri": 860,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-27T23:47:00.000Z"
+  },
+  {
+    "id": 233,
+    "thongTinKhamId": 233,
+    "thuThuatId": 33,
+    "ketQua": "Kết quả 232: Nguy hiểm",
+    "giaTri": 958,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-27T16:48:00.000Z"
+  },
+  {
+    "id": 234,
+    "thongTinKhamId": 234,
+    "thuThuatId": 34,
+    "ketQua": "Kết quả 233: Nguy hiểm",
+    "giaTri": 817,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-30T21:41:00.000Z"
+  },
+  {
+    "id": 235,
+    "thongTinKhamId": 235,
+    "thuThuatId": 35,
+    "ketQua": "Kết quả 234: Nguy hiểm",
+    "giaTri": 311,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-24T00:46:00.000Z"
+  },
+  {
+    "id": 236,
+    "thongTinKhamId": 236,
+    "thuThuatId": 36,
+    "ketQua": "Kết quả 235: Bình thường",
+    "giaTri": 153,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-09T07:43:00.000Z"
+  },
+  {
+    "id": 237,
+    "thongTinKhamId": 237,
+    "thuThuatId": 37,
+    "ketQua": "Kết quả 236: Bình thường",
+    "giaTri": 766,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-12T07:04:00.000Z"
+  },
+  {
+    "id": 238,
+    "thongTinKhamId": 238,
+    "thuThuatId": 38,
+    "ketQua": "Kết quả 237: Bình thường",
+    "giaTri": 806,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-16T15:00:00.000Z"
+  },
+  {
+    "id": 239,
+    "thongTinKhamId": 239,
+    "thuThuatId": 39,
+    "ketQua": "Kết quả 238: Bất thường",
+    "giaTri": 474,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-15T19:17:00.000Z"
+  },
+  {
+    "id": 240,
+    "thongTinKhamId": 240,
+    "thuThuatId": 40,
+    "ketQua": "Kết quả 239: Nguy hiểm",
+    "giaTri": 274,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-05T10:30:00.000Z"
+  },
+  {
+    "id": 241,
+    "thongTinKhamId": 241,
+    "thuThuatId": 41,
+    "ketQua": "Kết quả 240: Bình thường",
+    "giaTri": 394,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-24T13:42:00.000Z"
+  },
+  {
+    "id": 242,
+    "thongTinKhamId": 242,
+    "thuThuatId": 42,
+    "ketQua": "Kết quả 241: Bình thường",
+    "giaTri": 925,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-29T12:14:00.000Z"
+  },
+  {
+    "id": 243,
+    "thongTinKhamId": 243,
+    "thuThuatId": 43,
+    "ketQua": "Kết quả 242: Bất thường",
+    "giaTri": 881,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-10T12:46:00.000Z"
+  },
+  {
+    "id": 244,
+    "thongTinKhamId": 244,
+    "thuThuatId": 44,
+    "ketQua": "Kết quả 243: Nguy hiểm",
+    "giaTri": 22,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-20T03:04:00.000Z"
+  },
+  {
+    "id": 245,
+    "thongTinKhamId": 245,
+    "thuThuatId": 45,
+    "ketQua": "Kết quả 244: Nguy hiểm",
+    "giaTri": 325,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-14T05:15:00.000Z"
+  },
+  {
+    "id": 246,
+    "thongTinKhamId": 246,
+    "thuThuatId": 46,
+    "ketQua": "Kết quả 245: Nguy hiểm",
+    "giaTri": 187,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-27T17:59:00.000Z"
+  },
+  {
+    "id": 247,
+    "thongTinKhamId": 247,
+    "thuThuatId": 47,
+    "ketQua": "Kết quả 246: Nguy hiểm",
+    "giaTri": 863,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-09T13:51:00.000Z"
+  },
+  {
+    "id": 248,
+    "thongTinKhamId": 248,
+    "thuThuatId": 48,
+    "ketQua": "Kết quả 247: Nguy hiểm",
+    "giaTri": 331,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-12T13:46:00.000Z"
+  },
+  {
+    "id": 249,
+    "thongTinKhamId": 249,
+    "thuThuatId": 49,
+    "ketQua": "Kết quả 248: Bình thường",
+    "giaTri": 405,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-15T02:02:00.000Z"
+  },
+  {
+    "id": 250,
+    "thongTinKhamId": 250,
+    "thuThuatId": 50,
+    "ketQua": "Kết quả 249: Nguy hiểm",
+    "giaTri": 666,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T06:01:00.000Z"
+  },
+  {
+    "id": 251,
+    "thongTinKhamId": 251,
+    "thuThuatId": 51,
+    "ketQua": "Kết quả 250: Bình thường",
+    "giaTri": 205,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-22T12:08:00.000Z"
+  },
+  {
+    "id": 252,
+    "thongTinKhamId": 252,
+    "thuThuatId": 52,
+    "ketQua": "Kết quả 251: Nguy hiểm",
+    "giaTri": 754,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-03T20:02:00.000Z"
+  },
+  {
+    "id": 253,
+    "thongTinKhamId": 253,
+    "thuThuatId": 53,
+    "ketQua": "Kết quả 252: Bất thường",
+    "giaTri": 212,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-19T08:23:00.000Z"
+  },
+  {
+    "id": 254,
+    "thongTinKhamId": 254,
+    "thuThuatId": 54,
+    "ketQua": "Kết quả 253: Bất thường",
+    "giaTri": 939,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-22T16:24:00.000Z"
+  },
+  {
+    "id": 255,
+    "thongTinKhamId": 255,
+    "thuThuatId": 55,
+    "ketQua": "Kết quả 254: Bình thường",
+    "giaTri": 68,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-06T13:40:00.000Z"
+  },
+  {
+    "id": 256,
+    "thongTinKhamId": 256,
+    "thuThuatId": 56,
+    "ketQua": "Kết quả 255: Bất thường",
+    "giaTri": 607,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-07T09:15:00.000Z"
+  },
+  {
+    "id": 257,
+    "thongTinKhamId": 257,
+    "thuThuatId": 57,
+    "ketQua": "Kết quả 256: Nguy hiểm",
+    "giaTri": 64,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-16T00:04:00.000Z"
+  },
+  {
+    "id": 258,
+    "thongTinKhamId": 258,
+    "thuThuatId": 58,
+    "ketQua": "Kết quả 257: Nguy hiểm",
+    "giaTri": 721,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-17T06:11:00.000Z"
+  },
+  {
+    "id": 259,
+    "thongTinKhamId": 259,
+    "thuThuatId": 59,
+    "ketQua": "Kết quả 258: Bình thường",
+    "giaTri": 136,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-02T19:12:00.000Z"
+  },
+  {
+    "id": 260,
+    "thongTinKhamId": 260,
+    "thuThuatId": 60,
+    "ketQua": "Kết quả 259: Bình thường",
+    "giaTri": 581,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-31T11:04:00.000Z"
+  },
+  {
+    "id": 261,
+    "thongTinKhamId": 261,
+    "thuThuatId": 61,
+    "ketQua": "Kết quả 260: Bình thường",
+    "giaTri": 690,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T07:08:00.000Z"
+  },
+  {
+    "id": 262,
+    "thongTinKhamId": 262,
+    "thuThuatId": 62,
+    "ketQua": "Kết quả 261: Nguy hiểm",
+    "giaTri": 61,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-18T07:51:00.000Z"
+  },
+  {
+    "id": 263,
+    "thongTinKhamId": 263,
+    "thuThuatId": 63,
+    "ketQua": "Kết quả 262: Bình thường",
+    "giaTri": 89,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-14T20:18:00.000Z"
+  },
+  {
+    "id": 264,
+    "thongTinKhamId": 264,
+    "thuThuatId": 64,
+    "ketQua": "Kết quả 263: Bất thường",
+    "giaTri": 69,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-17T22:32:00.000Z"
+  },
+  {
+    "id": 265,
+    "thongTinKhamId": 265,
+    "thuThuatId": 65,
+    "ketQua": "Kết quả 264: Nguy hiểm",
+    "giaTri": 816,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-10T13:49:00.000Z"
+  },
+  {
+    "id": 266,
+    "thongTinKhamId": 266,
+    "thuThuatId": 66,
+    "ketQua": "Kết quả 265: Nguy hiểm",
+    "giaTri": 153,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-29T12:45:00.000Z"
+  },
+  {
+    "id": 267,
+    "thongTinKhamId": 267,
+    "thuThuatId": 67,
+    "ketQua": "Kết quả 266: Bất thường",
+    "giaTri": 569,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-30T08:29:00.000Z"
+  },
+  {
+    "id": 268,
+    "thongTinKhamId": 268,
+    "thuThuatId": 68,
+    "ketQua": "Kết quả 267: Nguy hiểm",
+    "giaTri": 105,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-01T07:59:00.000Z"
+  },
+  {
+    "id": 269,
+    "thongTinKhamId": 269,
+    "thuThuatId": 69,
+    "ketQua": "Kết quả 268: Nguy hiểm",
+    "giaTri": 800,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-14T04:34:00.000Z"
+  },
+  {
+    "id": 270,
+    "thongTinKhamId": 270,
+    "thuThuatId": 70,
+    "ketQua": "Kết quả 269: Bình thường",
+    "giaTri": 710,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-15T07:15:00.000Z"
+  },
+  {
+    "id": 271,
+    "thongTinKhamId": 271,
+    "thuThuatId": 71,
+    "ketQua": "Kết quả 270: Bình thường",
+    "giaTri": 150,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-22T14:26:00.000Z"
+  },
+  {
+    "id": 272,
+    "thongTinKhamId": 272,
+    "thuThuatId": 72,
+    "ketQua": "Kết quả 271: Bất thường",
+    "giaTri": 325,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-06T01:25:00.000Z"
+  },
+  {
+    "id": 273,
+    "thongTinKhamId": 273,
+    "thuThuatId": 73,
+    "ketQua": "Kết quả 272: Bình thường",
+    "giaTri": 244,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T14:19:00.000Z"
+  },
+  {
+    "id": 274,
+    "thongTinKhamId": 274,
+    "thuThuatId": 74,
+    "ketQua": "Kết quả 273: Bất thường",
+    "giaTri": 804,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-13T06:27:00.000Z"
+  },
+  {
+    "id": 275,
+    "thongTinKhamId": 275,
+    "thuThuatId": 75,
+    "ketQua": "Kết quả 274: Bất thường",
+    "giaTri": 493,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-23T23:36:00.000Z"
+  },
+  {
+    "id": 276,
+    "thongTinKhamId": 276,
+    "thuThuatId": 76,
+    "ketQua": "Kết quả 275: Nguy hiểm",
+    "giaTri": 2,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-29T08:38:00.000Z"
+  },
+  {
+    "id": 277,
+    "thongTinKhamId": 277,
+    "thuThuatId": 77,
+    "ketQua": "Kết quả 276: Bất thường",
+    "giaTri": 407,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-17T12:55:00.000Z"
+  },
+  {
+    "id": 278,
+    "thongTinKhamId": 278,
+    "thuThuatId": 78,
+    "ketQua": "Kết quả 277: Bình thường",
+    "giaTri": 412,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T06:10:00.000Z"
+  },
+  {
+    "id": 279,
+    "thongTinKhamId": 279,
+    "thuThuatId": 79,
+    "ketQua": "Kết quả 278: Bất thường",
+    "giaTri": 988,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-14T00:34:00.000Z"
+  },
+  {
+    "id": 280,
+    "thongTinKhamId": 280,
+    "thuThuatId": 80,
+    "ketQua": "Kết quả 279: Bất thường",
+    "giaTri": 677,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-04T02:16:00.000Z"
+  },
+  {
+    "id": 281,
+    "thongTinKhamId": 281,
+    "thuThuatId": 81,
+    "ketQua": "Kết quả 280: Bình thường",
+    "giaTri": 432,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-09T10:03:00.000Z"
+  },
+  {
+    "id": 282,
+    "thongTinKhamId": 282,
+    "thuThuatId": 82,
+    "ketQua": "Kết quả 281: Bình thường",
+    "giaTri": 7,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-17T15:43:00.000Z"
+  },
+  {
+    "id": 283,
+    "thongTinKhamId": 283,
+    "thuThuatId": 83,
+    "ketQua": "Kết quả 282: Bình thường",
+    "giaTri": 166,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-07T04:20:00.000Z"
+  },
+  {
+    "id": 284,
+    "thongTinKhamId": 284,
+    "thuThuatId": 84,
+    "ketQua": "Kết quả 283: Bất thường",
+    "giaTri": 310,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-30T07:40:00.000Z"
+  },
+  {
+    "id": 285,
+    "thongTinKhamId": 285,
+    "thuThuatId": 85,
+    "ketQua": "Kết quả 284: Bình thường",
+    "giaTri": 790,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-10T20:25:00.000Z"
+  },
+  {
+    "id": 286,
+    "thongTinKhamId": 286,
+    "thuThuatId": 86,
+    "ketQua": "Kết quả 285: Nguy hiểm",
+    "giaTri": 102,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-27T13:46:00.000Z"
+  },
+  {
+    "id": 287,
+    "thongTinKhamId": 287,
+    "thuThuatId": 87,
+    "ketQua": "Kết quả 286: Bất thường",
+    "giaTri": 43,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-07T06:29:00.000Z"
+  },
+  {
+    "id": 288,
+    "thongTinKhamId": 288,
+    "thuThuatId": 88,
+    "ketQua": "Kết quả 287: Bất thường",
+    "giaTri": 359,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-03T12:49:00.000Z"
+  },
+  {
+    "id": 289,
+    "thongTinKhamId": 289,
+    "thuThuatId": 89,
+    "ketQua": "Kết quả 288: Bình thường",
+    "giaTri": 885,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-14T00:27:00.000Z"
+  },
+  {
+    "id": 290,
+    "thongTinKhamId": 290,
+    "thuThuatId": 90,
+    "ketQua": "Kết quả 289: Bất thường",
+    "giaTri": 382,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-26T08:05:00.000Z"
+  },
+  {
+    "id": 291,
+    "thongTinKhamId": 291,
+    "thuThuatId": 91,
+    "ketQua": "Kết quả 290: Bất thường",
+    "giaTri": 402,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-07T13:50:00.000Z"
+  },
+  {
+    "id": 292,
+    "thongTinKhamId": 292,
+    "thuThuatId": 92,
+    "ketQua": "Kết quả 291: Bất thường",
+    "giaTri": 385,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-01T05:34:00.000Z"
+  },
+  {
+    "id": 293,
+    "thongTinKhamId": 293,
+    "thuThuatId": 93,
+    "ketQua": "Kết quả 292: Bất thường",
+    "giaTri": 452,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-12T10:00:00.000Z"
+  },
+  {
+    "id": 294,
+    "thongTinKhamId": 294,
+    "thuThuatId": 94,
+    "ketQua": "Kết quả 293: Bất thường",
+    "giaTri": 333,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-26T19:51:00.000Z"
+  },
+  {
+    "id": 295,
+    "thongTinKhamId": 295,
+    "thuThuatId": 95,
+    "ketQua": "Kết quả 294: Nguy hiểm",
+    "giaTri": 179,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-16T10:59:00.000Z"
+  },
+  {
+    "id": 296,
+    "thongTinKhamId": 296,
+    "thuThuatId": 96,
+    "ketQua": "Kết quả 295: Bình thường",
+    "giaTri": 749,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-29T16:36:00.000Z"
+  },
+  {
+    "id": 297,
+    "thongTinKhamId": 297,
+    "thuThuatId": 97,
+    "ketQua": "Kết quả 296: Bất thường",
+    "giaTri": 598,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-15T01:29:00.000Z"
+  },
+  {
+    "id": 298,
+    "thongTinKhamId": 298,
+    "thuThuatId": 98,
+    "ketQua": "Kết quả 297: Bình thường",
+    "giaTri": 695,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-15T14:39:00.000Z"
+  },
+  {
+    "id": 299,
+    "thongTinKhamId": 299,
+    "thuThuatId": 99,
+    "ketQua": "Kết quả 298: Bất thường",
+    "giaTri": 58,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-20T13:06:00.000Z"
+  },
+  {
+    "id": 300,
+    "thongTinKhamId": 300,
+    "thuThuatId": 100,
+    "ketQua": "Kết quả 299: Nguy hiểm",
+    "giaTri": 539,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T17:56:00.000Z"
+  },
+  {
+    "id": 301,
+    "thongTinKhamId": 301,
+    "thuThuatId": 1,
+    "ketQua": "Kết quả 300: Bình thường",
+    "giaTri": 893,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-15T10:41:00.000Z"
+  },
+  {
+    "id": 302,
+    "thongTinKhamId": 302,
+    "thuThuatId": 2,
+    "ketQua": "Kết quả 301: Nguy hiểm",
+    "giaTri": 93,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-27T09:43:00.000Z"
+  },
+  {
+    "id": 303,
+    "thongTinKhamId": 303,
+    "thuThuatId": 3,
+    "ketQua": "Kết quả 302: Nguy hiểm",
+    "giaTri": 241,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-02T09:17:00.000Z"
+  },
+  {
+    "id": 304,
+    "thongTinKhamId": 304,
+    "thuThuatId": 4,
+    "ketQua": "Kết quả 303: Bất thường",
+    "giaTri": 493,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-07T15:17:00.000Z"
+  },
+  {
+    "id": 305,
+    "thongTinKhamId": 305,
+    "thuThuatId": 5,
+    "ketQua": "Kết quả 304: Nguy hiểm",
+    "giaTri": 861,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-20T12:51:00.000Z"
+  },
+  {
+    "id": 306,
+    "thongTinKhamId": 306,
+    "thuThuatId": 6,
+    "ketQua": "Kết quả 305: Bình thường",
+    "giaTri": 304,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-30T13:27:00.000Z"
+  },
+  {
+    "id": 307,
+    "thongTinKhamId": 307,
+    "thuThuatId": 7,
+    "ketQua": "Kết quả 306: Nguy hiểm",
+    "giaTri": 776,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-15T03:42:00.000Z"
+  },
+  {
+    "id": 308,
+    "thongTinKhamId": 308,
+    "thuThuatId": 8,
+    "ketQua": "Kết quả 307: Bất thường",
+    "giaTri": 783,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-13T09:09:00.000Z"
+  },
+  {
+    "id": 309,
+    "thongTinKhamId": 309,
+    "thuThuatId": 9,
+    "ketQua": "Kết quả 308: Nguy hiểm",
+    "giaTri": 695,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-03T20:32:00.000Z"
+  },
+  {
+    "id": 310,
+    "thongTinKhamId": 310,
+    "thuThuatId": 10,
+    "ketQua": "Kết quả 309: Bình thường",
+    "giaTri": 235,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-13T06:36:00.000Z"
+  },
+  {
+    "id": 311,
+    "thongTinKhamId": 311,
+    "thuThuatId": 11,
+    "ketQua": "Kết quả 310: Nguy hiểm",
+    "giaTri": 178,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-21T00:58:00.000Z"
+  },
+  {
+    "id": 312,
+    "thongTinKhamId": 312,
+    "thuThuatId": 12,
+    "ketQua": "Kết quả 311: Bất thường",
+    "giaTri": 314,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-13T15:47:00.000Z"
+  },
+  {
+    "id": 313,
+    "thongTinKhamId": 313,
+    "thuThuatId": 13,
+    "ketQua": "Kết quả 312: Bình thường",
+    "giaTri": 424,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-15T10:03:00.000Z"
+  },
+  {
+    "id": 314,
+    "thongTinKhamId": 314,
+    "thuThuatId": 14,
+    "ketQua": "Kết quả 313: Bình thường",
+    "giaTri": 106,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-31T16:59:00.000Z"
+  },
+  {
+    "id": 315,
+    "thongTinKhamId": 315,
+    "thuThuatId": 15,
+    "ketQua": "Kết quả 314: Bình thường",
+    "giaTri": 360,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-28T20:29:00.000Z"
+  },
+  {
+    "id": 316,
+    "thongTinKhamId": 316,
+    "thuThuatId": 16,
+    "ketQua": "Kết quả 315: Nguy hiểm",
+    "giaTri": 965,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-24T02:58:00.000Z"
+  },
+  {
+    "id": 317,
+    "thongTinKhamId": 317,
+    "thuThuatId": 17,
+    "ketQua": "Kết quả 316: Bất thường",
+    "giaTri": 559,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T15:35:00.000Z"
+  },
+  {
+    "id": 318,
+    "thongTinKhamId": 318,
+    "thuThuatId": 18,
+    "ketQua": "Kết quả 317: Bất thường",
+    "giaTri": 467,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-04T12:47:00.000Z"
+  },
+  {
+    "id": 319,
+    "thongTinKhamId": 319,
+    "thuThuatId": 19,
+    "ketQua": "Kết quả 318: Bình thường",
+    "giaTri": 133,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-18T10:42:00.000Z"
+  },
+  {
+    "id": 320,
+    "thongTinKhamId": 320,
+    "thuThuatId": 20,
+    "ketQua": "Kết quả 319: Nguy hiểm",
+    "giaTri": 438,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-04T13:18:00.000Z"
+  },
+  {
+    "id": 321,
+    "thongTinKhamId": 321,
+    "thuThuatId": 21,
+    "ketQua": "Kết quả 320: Bình thường",
+    "giaTri": 64,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-30T02:50:00.000Z"
+  },
+  {
+    "id": 322,
+    "thongTinKhamId": 322,
+    "thuThuatId": 22,
+    "ketQua": "Kết quả 321: Bình thường",
+    "giaTri": 761,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-25T05:13:00.000Z"
+  },
+  {
+    "id": 323,
+    "thongTinKhamId": 323,
+    "thuThuatId": 23,
+    "ketQua": "Kết quả 322: Bình thường",
+    "giaTri": 829,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-25T20:41:00.000Z"
+  },
+  {
+    "id": 324,
+    "thongTinKhamId": 324,
+    "thuThuatId": 24,
+    "ketQua": "Kết quả 323: Bình thường",
+    "giaTri": 393,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-21T21:42:00.000Z"
+  },
+  {
+    "id": 325,
+    "thongTinKhamId": 325,
+    "thuThuatId": 25,
+    "ketQua": "Kết quả 324: Bình thường",
+    "giaTri": 349,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-18T14:53:00.000Z"
+  },
+  {
+    "id": 326,
+    "thongTinKhamId": 326,
+    "thuThuatId": 26,
+    "ketQua": "Kết quả 325: Bình thường",
+    "giaTri": 630,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-22T22:50:00.000Z"
+  },
+  {
+    "id": 327,
+    "thongTinKhamId": 327,
+    "thuThuatId": 27,
+    "ketQua": "Kết quả 326: Bất thường",
+    "giaTri": 81,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-13T21:33:00.000Z"
+  },
+  {
+    "id": 328,
+    "thongTinKhamId": 328,
+    "thuThuatId": 28,
+    "ketQua": "Kết quả 327: Bất thường",
+    "giaTri": 921,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-17T17:08:00.000Z"
+  },
+  {
+    "id": 329,
+    "thongTinKhamId": 329,
+    "thuThuatId": 29,
+    "ketQua": "Kết quả 328: Bình thường",
+    "giaTri": 238,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-05T01:45:00.000Z"
+  },
+  {
+    "id": 330,
+    "thongTinKhamId": 330,
+    "thuThuatId": 30,
+    "ketQua": "Kết quả 329: Bình thường",
+    "giaTri": 782,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-03T12:55:00.000Z"
+  },
+  {
+    "id": 331,
+    "thongTinKhamId": 331,
+    "thuThuatId": 31,
+    "ketQua": "Kết quả 330: Bình thường",
+    "giaTri": 75,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-07T20:38:00.000Z"
+  },
+  {
+    "id": 332,
+    "thongTinKhamId": 332,
+    "thuThuatId": 32,
+    "ketQua": "Kết quả 331: Nguy hiểm",
+    "giaTri": 493,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-26T16:37:00.000Z"
+  },
+  {
+    "id": 333,
+    "thongTinKhamId": 333,
+    "thuThuatId": 33,
+    "ketQua": "Kết quả 332: Nguy hiểm",
+    "giaTri": 44,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-22T12:48:00.000Z"
+  },
+  {
+    "id": 334,
+    "thongTinKhamId": 334,
+    "thuThuatId": 34,
+    "ketQua": "Kết quả 333: Bình thường",
+    "giaTri": 499,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-18T10:20:00.000Z"
+  },
+  {
+    "id": 335,
+    "thongTinKhamId": 335,
+    "thuThuatId": 35,
+    "ketQua": "Kết quả 334: Nguy hiểm",
+    "giaTri": 22,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-24T17:30:00.000Z"
+  },
+  {
+    "id": 336,
+    "thongTinKhamId": 336,
+    "thuThuatId": 36,
+    "ketQua": "Kết quả 335: Bình thường",
+    "giaTri": 734,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-14T08:08:00.000Z"
+  },
+  {
+    "id": 337,
+    "thongTinKhamId": 337,
+    "thuThuatId": 37,
+    "ketQua": "Kết quả 336: Bình thường",
+    "giaTri": 742,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-16T05:17:00.000Z"
+  },
+  {
+    "id": 338,
+    "thongTinKhamId": 338,
+    "thuThuatId": 38,
+    "ketQua": "Kết quả 337: Bất thường",
+    "giaTri": 759,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-10T18:41:00.000Z"
+  },
+  {
+    "id": 339,
+    "thongTinKhamId": 339,
+    "thuThuatId": 39,
+    "ketQua": "Kết quả 338: Nguy hiểm",
+    "giaTri": 615,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-17T01:30:00.000Z"
+  },
+  {
+    "id": 340,
+    "thongTinKhamId": 340,
+    "thuThuatId": 40,
+    "ketQua": "Kết quả 339: Nguy hiểm",
+    "giaTri": 747,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-14T12:47:00.000Z"
+  },
+  {
+    "id": 341,
+    "thongTinKhamId": 341,
+    "thuThuatId": 41,
+    "ketQua": "Kết quả 340: Bình thường",
+    "giaTri": 771,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-22T10:34:00.000Z"
+  },
+  {
+    "id": 342,
+    "thongTinKhamId": 342,
+    "thuThuatId": 42,
+    "ketQua": "Kết quả 341: Bất thường",
+    "giaTri": 119,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-06T00:12:00.000Z"
+  },
+  {
+    "id": 343,
+    "thongTinKhamId": 343,
+    "thuThuatId": 43,
+    "ketQua": "Kết quả 342: Bình thường",
+    "giaTri": 132,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-01T09:06:00.000Z"
+  },
+  {
+    "id": 344,
+    "thongTinKhamId": 344,
+    "thuThuatId": 44,
+    "ketQua": "Kết quả 343: Bình thường",
+    "giaTri": 169,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-03T07:30:00.000Z"
+  },
+  {
+    "id": 345,
+    "thongTinKhamId": 345,
+    "thuThuatId": 45,
+    "ketQua": "Kết quả 344: Nguy hiểm",
+    "giaTri": 778,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-03T01:48:00.000Z"
+  },
+  {
+    "id": 346,
+    "thongTinKhamId": 346,
+    "thuThuatId": 46,
+    "ketQua": "Kết quả 345: Bất thường",
+    "giaTri": 788,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-26T20:07:00.000Z"
+  },
+  {
+    "id": 347,
+    "thongTinKhamId": 347,
+    "thuThuatId": 47,
+    "ketQua": "Kết quả 346: Nguy hiểm",
+    "giaTri": 848,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-21T02:09:00.000Z"
+  },
+  {
+    "id": 348,
+    "thongTinKhamId": 348,
+    "thuThuatId": 48,
+    "ketQua": "Kết quả 347: Bất thường",
+    "giaTri": 419,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-05T20:35:00.000Z"
+  },
+  {
+    "id": 349,
+    "thongTinKhamId": 349,
+    "thuThuatId": 49,
+    "ketQua": "Kết quả 348: Bất thường",
+    "giaTri": 120,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-21T06:55:00.000Z"
+  },
+  {
+    "id": 350,
+    "thongTinKhamId": 350,
+    "thuThuatId": 50,
+    "ketQua": "Kết quả 349: Bất thường",
+    "giaTri": 586,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-14T02:29:00.000Z"
+  },
+  {
+    "id": 351,
+    "thongTinKhamId": 351,
+    "thuThuatId": 51,
+    "ketQua": "Kết quả 350: Nguy hiểm",
+    "giaTri": 714,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-12T12:49:00.000Z"
+  },
+  {
+    "id": 352,
+    "thongTinKhamId": 352,
+    "thuThuatId": 52,
+    "ketQua": "Kết quả 351: Bình thường",
+    "giaTri": 748,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-14T13:18:00.000Z"
+  },
+  {
+    "id": 353,
+    "thongTinKhamId": 353,
+    "thuThuatId": 53,
+    "ketQua": "Kết quả 352: Bất thường",
+    "giaTri": 866,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-09T18:13:00.000Z"
+  },
+  {
+    "id": 354,
+    "thongTinKhamId": 354,
+    "thuThuatId": 54,
+    "ketQua": "Kết quả 353: Nguy hiểm",
+    "giaTri": 977,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-02T10:59:00.000Z"
+  },
+  {
+    "id": 355,
+    "thongTinKhamId": 355,
+    "thuThuatId": 55,
+    "ketQua": "Kết quả 354: Bất thường",
+    "giaTri": 738,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-30T22:04:00.000Z"
+  },
+  {
+    "id": 356,
+    "thongTinKhamId": 356,
+    "thuThuatId": 56,
+    "ketQua": "Kết quả 355: Nguy hiểm",
+    "giaTri": 294,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T10:21:00.000Z"
+  },
+  {
+    "id": 357,
+    "thongTinKhamId": 357,
+    "thuThuatId": 57,
+    "ketQua": "Kết quả 356: Nguy hiểm",
+    "giaTri": 0,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-21T08:26:00.000Z"
+  },
+  {
+    "id": 358,
+    "thongTinKhamId": 358,
+    "thuThuatId": 58,
+    "ketQua": "Kết quả 357: Bất thường",
+    "giaTri": 912,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-10T22:51:00.000Z"
+  },
+  {
+    "id": 359,
+    "thongTinKhamId": 359,
+    "thuThuatId": 59,
+    "ketQua": "Kết quả 358: Bình thường",
+    "giaTri": 840,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-02T06:55:00.000Z"
+  },
+  {
+    "id": 360,
+    "thongTinKhamId": 360,
+    "thuThuatId": 60,
+    "ketQua": "Kết quả 359: Bất thường",
+    "giaTri": 673,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-20T13:58:00.000Z"
+  },
+  {
+    "id": 361,
+    "thongTinKhamId": 361,
+    "thuThuatId": 61,
+    "ketQua": "Kết quả 360: Bất thường",
+    "giaTri": 329,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T02:06:00.000Z"
+  },
+  {
+    "id": 362,
+    "thongTinKhamId": 362,
+    "thuThuatId": 62,
+    "ketQua": "Kết quả 361: Bất thường",
+    "giaTri": 766,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-27T00:28:00.000Z"
+  },
+  {
+    "id": 363,
+    "thongTinKhamId": 363,
+    "thuThuatId": 63,
+    "ketQua": "Kết quả 362: Nguy hiểm",
+    "giaTri": 480,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-02T04:31:00.000Z"
+  },
+  {
+    "id": 364,
+    "thongTinKhamId": 364,
+    "thuThuatId": 64,
+    "ketQua": "Kết quả 363: Bất thường",
+    "giaTri": 96,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-22T16:02:00.000Z"
+  },
+  {
+    "id": 365,
+    "thongTinKhamId": 365,
+    "thuThuatId": 65,
+    "ketQua": "Kết quả 364: Nguy hiểm",
+    "giaTri": 367,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-25T17:24:00.000Z"
+  },
+  {
+    "id": 366,
+    "thongTinKhamId": 366,
+    "thuThuatId": 66,
+    "ketQua": "Kết quả 365: Bình thường",
+    "giaTri": 512,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-10T23:51:00.000Z"
+  },
+  {
+    "id": 367,
+    "thongTinKhamId": 367,
+    "thuThuatId": 67,
+    "ketQua": "Kết quả 366: Bình thường",
+    "giaTri": 329,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-24T17:03:00.000Z"
+  },
+  {
+    "id": 368,
+    "thongTinKhamId": 368,
+    "thuThuatId": 68,
+    "ketQua": "Kết quả 367: Nguy hiểm",
+    "giaTri": 474,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-21T01:30:00.000Z"
+  },
+  {
+    "id": 369,
+    "thongTinKhamId": 369,
+    "thuThuatId": 69,
+    "ketQua": "Kết quả 368: Bất thường",
+    "giaTri": 433,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-06T22:54:00.000Z"
+  },
+  {
+    "id": 370,
+    "thongTinKhamId": 370,
+    "thuThuatId": 70,
+    "ketQua": "Kết quả 369: Nguy hiểm",
+    "giaTri": 639,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-05T05:25:00.000Z"
+  },
+  {
+    "id": 371,
+    "thongTinKhamId": 371,
+    "thuThuatId": 71,
+    "ketQua": "Kết quả 370: Bất thường",
+    "giaTri": 716,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-21T06:34:00.000Z"
+  },
+  {
+    "id": 372,
+    "thongTinKhamId": 372,
+    "thuThuatId": 72,
+    "ketQua": "Kết quả 371: Bình thường",
+    "giaTri": 905,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-22T14:16:00.000Z"
+  },
+  {
+    "id": 373,
+    "thongTinKhamId": 373,
+    "thuThuatId": 73,
+    "ketQua": "Kết quả 372: Bất thường",
+    "giaTri": 384,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T11:31:00.000Z"
+  },
+  {
+    "id": 374,
+    "thongTinKhamId": 374,
+    "thuThuatId": 74,
+    "ketQua": "Kết quả 373: Bình thường",
+    "giaTri": 700,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-07T03:20:00.000Z"
+  },
+  {
+    "id": 375,
+    "thongTinKhamId": 375,
+    "thuThuatId": 75,
+    "ketQua": "Kết quả 374: Nguy hiểm",
+    "giaTri": 353,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-29T15:47:00.000Z"
+  },
+  {
+    "id": 376,
+    "thongTinKhamId": 376,
+    "thuThuatId": 76,
+    "ketQua": "Kết quả 375: Nguy hiểm",
+    "giaTri": 384,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-11T16:50:00.000Z"
+  },
+  {
+    "id": 377,
+    "thongTinKhamId": 377,
+    "thuThuatId": 77,
+    "ketQua": "Kết quả 376: Bình thường",
+    "giaTri": 613,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-25T09:12:00.000Z"
+  },
+  {
+    "id": 378,
+    "thongTinKhamId": 378,
+    "thuThuatId": 78,
+    "ketQua": "Kết quả 377: Bình thường",
+    "giaTri": 701,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T20:27:00.000Z"
+  },
+  {
+    "id": 379,
+    "thongTinKhamId": 379,
+    "thuThuatId": 79,
+    "ketQua": "Kết quả 378: Bất thường",
+    "giaTri": 910,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-05T00:19:00.000Z"
+  },
+  {
+    "id": 380,
+    "thongTinKhamId": 380,
+    "thuThuatId": 80,
+    "ketQua": "Kết quả 379: Nguy hiểm",
+    "giaTri": 941,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-24T06:03:00.000Z"
+  },
+  {
+    "id": 381,
+    "thongTinKhamId": 381,
+    "thuThuatId": 81,
+    "ketQua": "Kết quả 380: Nguy hiểm",
+    "giaTri": 713,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-28T20:35:00.000Z"
+  },
+  {
+    "id": 382,
+    "thongTinKhamId": 382,
+    "thuThuatId": 82,
+    "ketQua": "Kết quả 381: Bất thường",
+    "giaTri": 710,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-06T18:12:00.000Z"
+  },
+  {
+    "id": 383,
+    "thongTinKhamId": 383,
+    "thuThuatId": 83,
+    "ketQua": "Kết quả 382: Nguy hiểm",
+    "giaTri": 9,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-29T19:28:00.000Z"
+  },
+  {
+    "id": 384,
+    "thongTinKhamId": 384,
+    "thuThuatId": 84,
+    "ketQua": "Kết quả 383: Bất thường",
+    "giaTri": 985,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-28T11:35:00.000Z"
+  },
+  {
+    "id": 385,
+    "thongTinKhamId": 385,
+    "thuThuatId": 85,
+    "ketQua": "Kết quả 384: Bình thường",
+    "giaTri": 447,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-11T23:29:00.000Z"
+  },
+  {
+    "id": 386,
+    "thongTinKhamId": 386,
+    "thuThuatId": 86,
+    "ketQua": "Kết quả 385: Bình thường",
+    "giaTri": 84,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-10T22:14:00.000Z"
+  },
+  {
+    "id": 387,
+    "thongTinKhamId": 387,
+    "thuThuatId": 87,
+    "ketQua": "Kết quả 386: Nguy hiểm",
+    "giaTri": 11,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-26T23:50:00.000Z"
+  },
+  {
+    "id": 388,
+    "thongTinKhamId": 388,
+    "thuThuatId": 88,
+    "ketQua": "Kết quả 387: Bình thường",
+    "giaTri": 46,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-13T05:49:00.000Z"
+  },
+  {
+    "id": 389,
+    "thongTinKhamId": 389,
+    "thuThuatId": 89,
+    "ketQua": "Kết quả 388: Nguy hiểm",
+    "giaTri": 102,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-16T02:17:00.000Z"
+  },
+  {
+    "id": 390,
+    "thongTinKhamId": 390,
+    "thuThuatId": 90,
+    "ketQua": "Kết quả 389: Nguy hiểm",
+    "giaTri": 622,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-27T02:24:00.000Z"
+  },
+  {
+    "id": 391,
+    "thongTinKhamId": 391,
+    "thuThuatId": 91,
+    "ketQua": "Kết quả 390: Nguy hiểm",
+    "giaTri": 350,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-19T06:41:00.000Z"
+  },
+  {
+    "id": 392,
+    "thongTinKhamId": 392,
+    "thuThuatId": 92,
+    "ketQua": "Kết quả 391: Bình thường",
+    "giaTri": 56,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-13T05:10:00.000Z"
+  },
+  {
+    "id": 393,
+    "thongTinKhamId": 393,
+    "thuThuatId": 93,
+    "ketQua": "Kết quả 392: Nguy hiểm",
+    "giaTri": 537,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-19T20:26:00.000Z"
+  },
+  {
+    "id": 394,
+    "thongTinKhamId": 394,
+    "thuThuatId": 94,
+    "ketQua": "Kết quả 393: Nguy hiểm",
+    "giaTri": 41,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T18:40:00.000Z"
+  },
+  {
+    "id": 395,
+    "thongTinKhamId": 395,
+    "thuThuatId": 95,
+    "ketQua": "Kết quả 394: Nguy hiểm",
+    "giaTri": 168,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-20T16:02:00.000Z"
+  },
+  {
+    "id": 396,
+    "thongTinKhamId": 396,
+    "thuThuatId": 96,
+    "ketQua": "Kết quả 395: Bất thường",
+    "giaTri": 637,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-23T23:23:00.000Z"
+  },
+  {
+    "id": 397,
+    "thongTinKhamId": 397,
+    "thuThuatId": 97,
+    "ketQua": "Kết quả 396: Nguy hiểm",
+    "giaTri": 809,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-31T07:41:00.000Z"
+  },
+  {
+    "id": 398,
+    "thongTinKhamId": 398,
+    "thuThuatId": 98,
+    "ketQua": "Kết quả 397: Bình thường",
+    "giaTri": 942,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-26T10:40:00.000Z"
+  },
+  {
+    "id": 399,
+    "thongTinKhamId": 399,
+    "thuThuatId": 99,
+    "ketQua": "Kết quả 398: Bất thường",
+    "giaTri": 501,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-13T12:37:00.000Z"
+  },
+  {
+    "id": 400,
+    "thongTinKhamId": 400,
+    "thuThuatId": 100,
+    "ketQua": "Kết quả 399: Nguy hiểm",
+    "giaTri": 558,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-27T13:54:00.000Z"
+  },
+  {
+    "id": 401,
+    "thongTinKhamId": 401,
+    "thuThuatId": 1,
+    "ketQua": "Kết quả 400: Bình thường",
+    "giaTri": 246,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-09T18:38:00.000Z"
+  },
+  {
+    "id": 402,
+    "thongTinKhamId": 402,
+    "thuThuatId": 2,
+    "ketQua": "Kết quả 401: Nguy hiểm",
+    "giaTri": 760,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-23T09:48:00.000Z"
+  },
+  {
+    "id": 403,
+    "thongTinKhamId": 403,
+    "thuThuatId": 3,
+    "ketQua": "Kết quả 402: Bình thường",
+    "giaTri": 265,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-26T06:29:00.000Z"
+  },
+  {
+    "id": 404,
+    "thongTinKhamId": 404,
+    "thuThuatId": 4,
+    "ketQua": "Kết quả 403: Bình thường",
+    "giaTri": 330,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-19T03:01:00.000Z"
+  },
+  {
+    "id": 405,
+    "thongTinKhamId": 405,
+    "thuThuatId": 5,
+    "ketQua": "Kết quả 404: Nguy hiểm",
+    "giaTri": 175,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-29T21:30:00.000Z"
+  },
+  {
+    "id": 406,
+    "thongTinKhamId": 406,
+    "thuThuatId": 6,
+    "ketQua": "Kết quả 405: Bất thường",
+    "giaTri": 510,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T08:59:00.000Z"
+  },
+  {
+    "id": 407,
+    "thongTinKhamId": 407,
+    "thuThuatId": 7,
+    "ketQua": "Kết quả 406: Bình thường",
+    "giaTri": 502,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-01T02:32:00.000Z"
+  },
+  {
+    "id": 408,
+    "thongTinKhamId": 408,
+    "thuThuatId": 8,
+    "ketQua": "Kết quả 407: Bình thường",
+    "giaTri": 904,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-25T03:51:00.000Z"
+  },
+  {
+    "id": 409,
+    "thongTinKhamId": 409,
+    "thuThuatId": 9,
+    "ketQua": "Kết quả 408: Bất thường",
+    "giaTri": 803,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-22T00:08:00.000Z"
+  },
+  {
+    "id": 410,
+    "thongTinKhamId": 410,
+    "thuThuatId": 10,
+    "ketQua": "Kết quả 409: Nguy hiểm",
+    "giaTri": 25,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-10T10:19:00.000Z"
+  },
+  {
+    "id": 411,
+    "thongTinKhamId": 411,
+    "thuThuatId": 11,
+    "ketQua": "Kết quả 410: Bất thường",
+    "giaTri": 463,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-04T02:19:00.000Z"
+  },
+  {
+    "id": 412,
+    "thongTinKhamId": 412,
+    "thuThuatId": 12,
+    "ketQua": "Kết quả 411: Bất thường",
+    "giaTri": 399,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-24T15:45:00.000Z"
+  },
+  {
+    "id": 413,
+    "thongTinKhamId": 413,
+    "thuThuatId": 13,
+    "ketQua": "Kết quả 412: Nguy hiểm",
+    "giaTri": 641,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-19T12:39:00.000Z"
+  },
+  {
+    "id": 414,
+    "thongTinKhamId": 414,
+    "thuThuatId": 14,
+    "ketQua": "Kết quả 413: Bình thường",
+    "giaTri": 779,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-12T01:22:00.000Z"
+  },
+  {
+    "id": 415,
+    "thongTinKhamId": 415,
+    "thuThuatId": 15,
+    "ketQua": "Kết quả 414: Bất thường",
+    "giaTri": 664,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-04T01:18:00.000Z"
+  },
+  {
+    "id": 416,
+    "thongTinKhamId": 416,
+    "thuThuatId": 16,
+    "ketQua": "Kết quả 415: Nguy hiểm",
+    "giaTri": 716,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-04T23:50:00.000Z"
+  },
+  {
+    "id": 417,
+    "thongTinKhamId": 417,
+    "thuThuatId": 17,
+    "ketQua": "Kết quả 416: Bình thường",
+    "giaTri": 789,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-20T04:28:00.000Z"
+  },
+  {
+    "id": 418,
+    "thongTinKhamId": 418,
+    "thuThuatId": 18,
+    "ketQua": "Kết quả 417: Nguy hiểm",
+    "giaTri": 618,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-03T22:04:00.000Z"
+  },
+  {
+    "id": 419,
+    "thongTinKhamId": 419,
+    "thuThuatId": 19,
+    "ketQua": "Kết quả 418: Bình thường",
+    "giaTri": 262,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-15T19:49:00.000Z"
+  },
+  {
+    "id": 420,
+    "thongTinKhamId": 420,
+    "thuThuatId": 20,
+    "ketQua": "Kết quả 419: Bất thường",
+    "giaTri": 441,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-05T20:13:00.000Z"
+  },
+  {
+    "id": 421,
+    "thongTinKhamId": 421,
+    "thuThuatId": 21,
+    "ketQua": "Kết quả 420: Nguy hiểm",
+    "giaTri": 258,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-03T11:36:00.000Z"
+  },
+  {
+    "id": 422,
+    "thongTinKhamId": 422,
+    "thuThuatId": 22,
+    "ketQua": "Kết quả 421: Nguy hiểm",
+    "giaTri": 825,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-18T19:32:00.000Z"
+  },
+  {
+    "id": 423,
+    "thongTinKhamId": 423,
+    "thuThuatId": 23,
+    "ketQua": "Kết quả 422: Nguy hiểm",
+    "giaTri": 661,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-31T19:35:00.000Z"
+  },
+  {
+    "id": 424,
+    "thongTinKhamId": 424,
+    "thuThuatId": 24,
+    "ketQua": "Kết quả 423: Bất thường",
+    "giaTri": 76,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-26T00:11:00.000Z"
+  },
+  {
+    "id": 425,
+    "thongTinKhamId": 425,
+    "thuThuatId": 25,
+    "ketQua": "Kết quả 424: Bình thường",
+    "giaTri": 388,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-03T20:18:00.000Z"
+  },
+  {
+    "id": 426,
+    "thongTinKhamId": 426,
+    "thuThuatId": 26,
+    "ketQua": "Kết quả 425: Bất thường",
+    "giaTri": 766,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T14:56:00.000Z"
+  },
+  {
+    "id": 427,
+    "thongTinKhamId": 427,
+    "thuThuatId": 27,
+    "ketQua": "Kết quả 426: Nguy hiểm",
+    "giaTri": 874,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-05T07:50:00.000Z"
+  },
+  {
+    "id": 428,
+    "thongTinKhamId": 428,
+    "thuThuatId": 28,
+    "ketQua": "Kết quả 427: Bất thường",
+    "giaTri": 799,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-30T07:41:00.000Z"
+  },
+  {
+    "id": 429,
+    "thongTinKhamId": 429,
+    "thuThuatId": 29,
+    "ketQua": "Kết quả 428: Bất thường",
+    "giaTri": 331,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T10:47:00.000Z"
+  },
+  {
+    "id": 430,
+    "thongTinKhamId": 430,
+    "thuThuatId": 30,
+    "ketQua": "Kết quả 429: Bất thường",
+    "giaTri": 274,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-05T09:48:00.000Z"
+  },
+  {
+    "id": 431,
+    "thongTinKhamId": 431,
+    "thuThuatId": 31,
+    "ketQua": "Kết quả 430: Nguy hiểm",
+    "giaTri": 496,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-28T12:46:00.000Z"
+  },
+  {
+    "id": 432,
+    "thongTinKhamId": 432,
+    "thuThuatId": 32,
+    "ketQua": "Kết quả 431: Bình thường",
+    "giaTri": 711,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-17T06:31:00.000Z"
+  },
+  {
+    "id": 433,
+    "thongTinKhamId": 433,
+    "thuThuatId": 33,
+    "ketQua": "Kết quả 432: Bình thường",
+    "giaTri": 482,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-08T00:52:00.000Z"
+  },
+  {
+    "id": 434,
+    "thongTinKhamId": 434,
+    "thuThuatId": 34,
+    "ketQua": "Kết quả 433: Bình thường",
+    "giaTri": 351,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-05T20:19:00.000Z"
+  },
+  {
+    "id": 435,
+    "thongTinKhamId": 435,
+    "thuThuatId": 35,
+    "ketQua": "Kết quả 434: Bình thường",
+    "giaTri": 869,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-11T04:18:00.000Z"
+  },
+  {
+    "id": 436,
+    "thongTinKhamId": 436,
+    "thuThuatId": 36,
+    "ketQua": "Kết quả 435: Bình thường",
+    "giaTri": 515,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-26T06:25:00.000Z"
+  },
+  {
+    "id": 437,
+    "thongTinKhamId": 437,
+    "thuThuatId": 37,
+    "ketQua": "Kết quả 436: Bất thường",
+    "giaTri": 177,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-08T05:36:00.000Z"
+  },
+  {
+    "id": 438,
+    "thongTinKhamId": 438,
+    "thuThuatId": 38,
+    "ketQua": "Kết quả 437: Bình thường",
+    "giaTri": 934,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T09:48:00.000Z"
+  },
+  {
+    "id": 439,
+    "thongTinKhamId": 439,
+    "thuThuatId": 39,
+    "ketQua": "Kết quả 438: Nguy hiểm",
+    "giaTri": 42,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-28T20:34:00.000Z"
+  },
+  {
+    "id": 440,
+    "thongTinKhamId": 440,
+    "thuThuatId": 40,
+    "ketQua": "Kết quả 439: Bất thường",
+    "giaTri": 827,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-19T07:33:00.000Z"
+  },
+  {
+    "id": 441,
+    "thongTinKhamId": 441,
+    "thuThuatId": 41,
+    "ketQua": "Kết quả 440: Bình thường",
+    "giaTri": 744,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-09T12:25:00.000Z"
+  },
+  {
+    "id": 442,
+    "thongTinKhamId": 442,
+    "thuThuatId": 42,
+    "ketQua": "Kết quả 441: Bình thường",
+    "giaTri": 866,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-08T13:21:00.000Z"
+  },
+  {
+    "id": 443,
+    "thongTinKhamId": 443,
+    "thuThuatId": 43,
+    "ketQua": "Kết quả 442: Bất thường",
+    "giaTri": 577,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-14T10:11:00.000Z"
+  },
+  {
+    "id": 444,
+    "thongTinKhamId": 444,
+    "thuThuatId": 44,
+    "ketQua": "Kết quả 443: Bất thường",
+    "giaTri": 98,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-15T10:26:00.000Z"
+  },
+  {
+    "id": 445,
+    "thongTinKhamId": 445,
+    "thuThuatId": 45,
+    "ketQua": "Kết quả 444: Nguy hiểm",
+    "giaTri": 974,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-22T15:18:00.000Z"
+  },
+  {
+    "id": 446,
+    "thongTinKhamId": 446,
+    "thuThuatId": 46,
+    "ketQua": "Kết quả 445: Bất thường",
+    "giaTri": 181,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-28T20:03:00.000Z"
+  },
+  {
+    "id": 447,
+    "thongTinKhamId": 447,
+    "thuThuatId": 47,
+    "ketQua": "Kết quả 446: Bất thường",
+    "giaTri": 764,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-21T16:36:00.000Z"
+  },
+  {
+    "id": 448,
+    "thongTinKhamId": 448,
+    "thuThuatId": 48,
+    "ketQua": "Kết quả 447: Bất thường",
+    "giaTri": 8,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-11T15:35:00.000Z"
+  },
+  {
+    "id": 449,
+    "thongTinKhamId": 449,
+    "thuThuatId": 49,
+    "ketQua": "Kết quả 448: Bình thường",
+    "giaTri": 526,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-27T15:28:00.000Z"
+  },
+  {
+    "id": 450,
+    "thongTinKhamId": 450,
+    "thuThuatId": 50,
+    "ketQua": "Kết quả 449: Bất thường",
+    "giaTri": 72,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-30T07:35:00.000Z"
+  },
+  {
+    "id": 451,
+    "thongTinKhamId": 451,
+    "thuThuatId": 51,
+    "ketQua": "Kết quả 450: Bất thường",
+    "giaTri": 163,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-30T19:40:00.000Z"
+  },
+  {
+    "id": 452,
+    "thongTinKhamId": 452,
+    "thuThuatId": 52,
+    "ketQua": "Kết quả 451: Bất thường",
+    "giaTri": 189,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-11T23:35:00.000Z"
+  },
+  {
+    "id": 453,
+    "thongTinKhamId": 453,
+    "thuThuatId": 53,
+    "ketQua": "Kết quả 452: Bình thường",
+    "giaTri": 128,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-06T15:20:00.000Z"
+  },
+  {
+    "id": 454,
+    "thongTinKhamId": 454,
+    "thuThuatId": 54,
+    "ketQua": "Kết quả 453: Bất thường",
+    "giaTri": 285,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-09T16:09:00.000Z"
+  },
+  {
+    "id": 455,
+    "thongTinKhamId": 455,
+    "thuThuatId": 55,
+    "ketQua": "Kết quả 454: Bất thường",
+    "giaTri": 548,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-13T18:01:00.000Z"
+  },
+  {
+    "id": 456,
+    "thongTinKhamId": 456,
+    "thuThuatId": 56,
+    "ketQua": "Kết quả 455: Bình thường",
+    "giaTri": 337,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-11T11:28:00.000Z"
+  },
+  {
+    "id": 457,
+    "thongTinKhamId": 457,
+    "thuThuatId": 57,
+    "ketQua": "Kết quả 456: Bất thường",
+    "giaTri": 71,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-25T15:35:00.000Z"
+  },
+  {
+    "id": 458,
+    "thongTinKhamId": 458,
+    "thuThuatId": 58,
+    "ketQua": "Kết quả 457: Bất thường",
+    "giaTri": 138,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-17T15:21:00.000Z"
+  },
+  {
+    "id": 459,
+    "thongTinKhamId": 459,
+    "thuThuatId": 59,
+    "ketQua": "Kết quả 458: Bất thường",
+    "giaTri": 728,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-12T21:00:00.000Z"
+  },
+  {
+    "id": 460,
+    "thongTinKhamId": 460,
+    "thuThuatId": 60,
+    "ketQua": "Kết quả 459: Nguy hiểm",
+    "giaTri": 163,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-22T10:29:00.000Z"
+  },
+  {
+    "id": 461,
+    "thongTinKhamId": 461,
+    "thuThuatId": 61,
+    "ketQua": "Kết quả 460: Nguy hiểm",
+    "giaTri": 174,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-24T06:42:00.000Z"
+  },
+  {
+    "id": 462,
+    "thongTinKhamId": 462,
+    "thuThuatId": 62,
+    "ketQua": "Kết quả 461: Bất thường",
+    "giaTri": 680,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-09T20:29:00.000Z"
+  },
+  {
+    "id": 463,
+    "thongTinKhamId": 463,
+    "thuThuatId": 63,
+    "ketQua": "Kết quả 462: Bình thường",
+    "giaTri": 971,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-20T19:50:00.000Z"
+  },
+  {
+    "id": 464,
+    "thongTinKhamId": 464,
+    "thuThuatId": 64,
+    "ketQua": "Kết quả 463: Bất thường",
+    "giaTri": 797,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-11T08:22:00.000Z"
+  },
+  {
+    "id": 465,
+    "thongTinKhamId": 465,
+    "thuThuatId": 65,
+    "ketQua": "Kết quả 464: Bất thường",
+    "giaTri": 400,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-30T22:01:00.000Z"
+  },
+  {
+    "id": 466,
+    "thongTinKhamId": 466,
+    "thuThuatId": 66,
+    "ketQua": "Kết quả 465: Bình thường",
+    "giaTri": 885,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-15T19:28:00.000Z"
+  },
+  {
+    "id": 467,
+    "thongTinKhamId": 467,
+    "thuThuatId": 67,
+    "ketQua": "Kết quả 466: Bất thường",
+    "giaTri": 774,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-02T08:01:00.000Z"
+  },
+  {
+    "id": 468,
+    "thongTinKhamId": 468,
+    "thuThuatId": 68,
+    "ketQua": "Kết quả 467: Bất thường",
+    "giaTri": 725,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-05T07:13:00.000Z"
+  },
+  {
+    "id": 469,
+    "thongTinKhamId": 469,
+    "thuThuatId": 69,
+    "ketQua": "Kết quả 468: Bất thường",
+    "giaTri": 442,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-06T09:23:00.000Z"
+  },
+  {
+    "id": 470,
+    "thongTinKhamId": 470,
+    "thuThuatId": 70,
+    "ketQua": "Kết quả 469: Bất thường",
+    "giaTri": 361,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-17T03:01:00.000Z"
+  },
+  {
+    "id": 471,
+    "thongTinKhamId": 471,
+    "thuThuatId": 71,
+    "ketQua": "Kết quả 470: Nguy hiểm",
+    "giaTri": 217,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-29T06:20:00.000Z"
+  },
+  {
+    "id": 472,
+    "thongTinKhamId": 472,
+    "thuThuatId": 72,
+    "ketQua": "Kết quả 471: Nguy hiểm",
+    "giaTri": 132,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-29T16:43:00.000Z"
+  },
+  {
+    "id": 473,
+    "thongTinKhamId": 473,
+    "thuThuatId": 73,
+    "ketQua": "Kết quả 472: Bất thường",
+    "giaTri": 486,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-08T10:14:00.000Z"
+  },
+  {
+    "id": 474,
+    "thongTinKhamId": 474,
+    "thuThuatId": 74,
+    "ketQua": "Kết quả 473: Bất thường",
+    "giaTri": 539,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-09T21:56:00.000Z"
+  },
+  {
+    "id": 475,
+    "thongTinKhamId": 475,
+    "thuThuatId": 75,
+    "ketQua": "Kết quả 474: Nguy hiểm",
+    "giaTri": 102,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-16T06:16:00.000Z"
+  },
+  {
+    "id": 476,
+    "thongTinKhamId": 476,
+    "thuThuatId": 76,
+    "ketQua": "Kết quả 475: Bình thường",
+    "giaTri": 544,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-14T10:41:00.000Z"
+  },
+  {
+    "id": 477,
+    "thongTinKhamId": 477,
+    "thuThuatId": 77,
+    "ketQua": "Kết quả 476: Bất thường",
+    "giaTri": 717,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-27T06:34:00.000Z"
+  },
+  {
+    "id": 478,
+    "thongTinKhamId": 478,
+    "thuThuatId": 78,
+    "ketQua": "Kết quả 477: Nguy hiểm",
+    "giaTri": 682,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-11T20:23:00.000Z"
+  },
+  {
+    "id": 479,
+    "thongTinKhamId": 479,
+    "thuThuatId": 79,
+    "ketQua": "Kết quả 478: Bình thường",
+    "giaTri": 96,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-27T05:15:00.000Z"
+  },
+  {
+    "id": 480,
+    "thongTinKhamId": 480,
+    "thuThuatId": 80,
+    "ketQua": "Kết quả 479: Bình thường",
+    "giaTri": 224,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-06T03:06:00.000Z"
+  },
+  {
+    "id": 481,
+    "thongTinKhamId": 481,
+    "thuThuatId": 81,
+    "ketQua": "Kết quả 480: Bình thường",
+    "giaTri": 671,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-09-24T03:48:00.000Z"
+  },
+  {
+    "id": 482,
+    "thongTinKhamId": 482,
+    "thuThuatId": 82,
+    "ketQua": "Kết quả 481: Nguy hiểm",
+    "giaTri": 538,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-01T11:55:00.000Z"
+  },
+  {
+    "id": 483,
+    "thongTinKhamId": 483,
+    "thuThuatId": 83,
+    "ketQua": "Kết quả 482: Nguy hiểm",
+    "giaTri": 850,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-12T05:40:00.000Z"
+  },
+  {
+    "id": 484,
+    "thongTinKhamId": 484,
+    "thuThuatId": 84,
+    "ketQua": "Kết quả 483: Nguy hiểm",
+    "giaTri": 827,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-27T11:38:00.000Z"
+  },
+  {
+    "id": 485,
+    "thongTinKhamId": 485,
+    "thuThuatId": 85,
+    "ketQua": "Kết quả 484: Bình thường",
+    "giaTri": 492,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-02T03:25:00.000Z"
+  },
+  {
+    "id": 486,
+    "thongTinKhamId": 486,
+    "thuThuatId": 86,
+    "ketQua": "Kết quả 485: Nguy hiểm",
+    "giaTri": 545,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T11:37:00.000Z"
+  },
+  {
+    "id": 487,
+    "thongTinKhamId": 487,
+    "thuThuatId": 87,
+    "ketQua": "Kết quả 486: Bất thường",
+    "giaTri": 187,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-10T19:00:00.000Z"
+  },
+  {
+    "id": 488,
+    "thongTinKhamId": 488,
+    "thuThuatId": 88,
+    "ketQua": "Kết quả 487: Nguy hiểm",
+    "giaTri": 690,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-14T05:35:00.000Z"
+  },
+  {
+    "id": 489,
+    "thongTinKhamId": 489,
+    "thuThuatId": 89,
+    "ketQua": "Kết quả 488: Bất thường",
+    "giaTri": 948,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-26T19:05:00.000Z"
+  },
+  {
+    "id": 490,
+    "thongTinKhamId": 490,
+    "thuThuatId": 90,
+    "ketQua": "Kết quả 489: Nguy hiểm",
+    "giaTri": 245,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-30T10:22:00.000Z"
+  },
+  {
+    "id": 491,
+    "thongTinKhamId": 491,
+    "thuThuatId": 91,
+    "ketQua": "Kết quả 490: Nguy hiểm",
+    "giaTri": 701,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-10T21:57:00.000Z"
+  },
+  {
+    "id": 492,
+    "thongTinKhamId": 492,
+    "thuThuatId": 92,
+    "ketQua": "Kết quả 491: Bình thường",
+    "giaTri": 851,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-25T02:10:00.000Z"
+  },
+  {
+    "id": 493,
+    "thongTinKhamId": 493,
+    "thuThuatId": 93,
+    "ketQua": "Kết quả 492: Nguy hiểm",
+    "giaTri": 764,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-03T09:06:00.000Z"
+  },
+  {
+    "id": 494,
+    "thongTinKhamId": 494,
+    "thuThuatId": 94,
+    "ketQua": "Kết quả 493: Bất thường",
+    "giaTri": 212,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-06T22:44:00.000Z"
+  },
+  {
+    "id": 495,
+    "thongTinKhamId": 495,
+    "thuThuatId": 95,
+    "ketQua": "Kết quả 494: Nguy hiểm",
+    "giaTri": 587,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-10T07:51:00.000Z"
+  },
+  {
+    "id": 496,
+    "thongTinKhamId": 496,
+    "thuThuatId": 96,
+    "ketQua": "Kết quả 495: Bất thường",
+    "giaTri": 420,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-19T13:44:00.000Z"
+  },
+  {
+    "id": 497,
+    "thongTinKhamId": 497,
+    "thuThuatId": 97,
+    "ketQua": "Kết quả 496: Bất thường",
+    "giaTri": 336,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-11-19T18:51:00.000Z"
+  },
+  {
+    "id": 498,
+    "thongTinKhamId": 498,
+    "thuThuatId": 98,
+    "ketQua": "Kết quả 497: Bất thường",
+    "giaTri": 542,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-23T12:44:00.000Z"
+  },
+  {
+    "id": 499,
+    "thongTinKhamId": 499,
+    "thuThuatId": 99,
+    "ketQua": "Kết quả 498: Nguy hiểm",
+    "giaTri": 919,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-12-05T10:48:00.000Z"
+  },
+  {
+    "id": 500,
+    "thongTinKhamId": 500,
+    "thuThuatId": 100,
+    "ketQua": "Kết quả 499: Nguy hiểm",
+    "giaTri": 156,
+    "donVi": "mg/dL",
+    "status": "COMPLETED",
+    "createdAt": "2025-10-19T11:18:00.000Z"
+  }
+]

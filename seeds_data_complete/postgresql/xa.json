@@ -1,0 +1,5402 @@
+[
+  {
+    "id": 1,
+    "huyenId": 1,
+    "name": "Xã 1 - Huyện 1",
+    "code": "XA00002"
+  },
+  {
+    "id": 2,
+    "huyenId": 1,
+    "name": "Xã 2 - Huyện 1",
+    "code": "XA00003"
+  },
+  {
+    "id": 3,
+    "huyenId": 1,
+    "name": "Xã 3 - Huyện 1",
+    "code": "XA00004"
+  },
+  {
+    "id": 4,
+    "huyenId": 1,
+    "name": "Xã 4 - Huyện 1",
+    "code": "XA00005"
+  },
+  {
+    "id": 5,
+    "huyenId": 1,
+    "name": "Xã 5 - Huyện 1",
+    "code": "XA00006"
+  },
+  {
+    "id": 6,
+    "huyenId": 1,
+    "name": "Xã 6 - Huyện 1",
+    "code": "XA00007"
+  },
+  {
+    "id": 7,
+    "huyenId": 1,
+    "name": "Xã 7 - Huyện 1",
+    "code": "XA00008"
+  },
+  {
+    "id": 8,
+    "huyenId": 1,
+    "name": "Xã 8 - Huyện 1",
+    "code": "XA00009"
+  },
+  {
+    "id": 9,
+    "huyenId": 1,
+    "name": "Xã 9 - Huyện 1",
+    "code": "XA00010"
+  },
+  {
+    "id": 10,
+    "huyenId": 1,
+    "name": "Xã 10 - Huyện 1",
+    "code": "XA00011"
+  },
+  {
+    "id": 11,
+    "huyenId": 2,
+    "name": "Xã 1 - Huyện 2",
+    "code": "XA00012"
+  },
+  {
+    "id": 12,
+    "huyenId": 2,
+    "name": "Xã 2 - Huyện 2",
+    "code": "XA00013"
+  },
+  {
+    "id": 13,
+    "huyenId": 2,
+    "name": "Xã 3 - Huyện 2",
+    "code": "XA00014"
+  },
+  {
+    "id": 14,
+    "huyenId": 2,
+    "name": "Xã 4 - Huyện 2",
+    "code": "XA00015"
+  },
+  {
+    "id": 15,
+    "huyenId": 2,
+    "name": "Xã 5 - Huyện 2",
+    "code": "XA00016"
+  },
+  {
+    "id": 16,
+    "huyenId": 2,
+    "name": "Xã 6 - Huyện 2",
+    "code": "XA00017"
+  },
+  {
+    "id": 17,
+    "huyenId": 2,
+    "name": "Xã 7 - Huyện 2",
+    "code": "XA00018"
+  },
+  {
+    "id": 18,
+    "huyenId": 2,
+    "name": "Xã 8 - Huyện 2",
+    "code": "XA00019"
+  },
+  {
+    "id": 19,
+    "huyenId": 2,
+    "name": "Xã 9 - Huyện 2",
+    "code": "XA00020"
+  },
+  {
+    "id": 20,
+    "huyenId": 2,
+    "name": "Xã 10 - Huyện 2",
+    "code": "XA00021"
+  },
+  {
+    "id": 21,
+    "huyenId": 3,
+    "name": "Xã 1 - Huyện 3",
+    "code": "XA00022"
+  },
+  {
+    "id": 22,
+    "huyenId": 3,
+    "name": "Xã 2 - Huyện 3",
+    "code": "XA00023"
+  },
+  {
+    "id": 23,
+    "huyenId": 3,
+    "name": "Xã 3 - Huyện 3",
+    "code": "XA00024"
+  },
+  {
+    "id": 24,
+    "huyenId": 3,
+    "name": "Xã 4 - Huyện 3",
+    "code": "XA00025"
+  },
+  {
+    "id": 25,
+    "huyenId": 3,
+    "name": "Xã 5 - Huyện 3",
+    "code": "XA00026"
+  },
+  {
+    "id": 26,
+    "huyenId": 3,
+    "name": "Xã 6 - Huyện 3",
+    "code": "XA00027"
+  },
+  {
+    "id": 27,
+    "huyenId": 3,
+    "name": "Xã 7 - Huyện 3",
+    "code": "XA00028"
+  },
+  {
+    "id": 28,
+    "huyenId": 3,
+    "name": "Xã 8 - Huyện 3",
+    "code": "XA00029"
+  },
+  {
+    "id": 29,
+    "huyenId": 3,
+    "name": "Xã 9 - Huyện 3",
+    "code": "XA00030"
+  },
+  {
+    "id": 30,
+    "huyenId": 3,
+    "name": "Xã 10 - Huyện 3",
+    "code": "XA00031"
+  },
+  {
+    "id": 31,
+    "huyenId": 4,
+    "name": "Xã 1 - Huyện 4",
+    "code": "XA00032"
+  },
+  {
+    "id": 32,
+    "huyenId": 4,
+    "name": "Xã 2 - Huyện 4",
+    "code": "XA00033"
+  },
+  {
+    "id": 33,
+    "huyenId": 4,
+    "name": "Xã 3 - Huyện 4",
+    "code": "XA00034"
+  },
+  {
+    "id": 34,
+    "huyenId": 4,
+    "name": "Xã 4 - Huyện 4",
+    "code": "XA00035"
+  },
+  {
+    "id": 35,
+    "huyenId": 4,
+    "name": "Xã 5 - Huyện 4",
+    "code": "XA00036"
+  },
+  {
+    "id": 36,
+    "huyenId": 4,
+    "name": "Xã 6 - Huyện 4",
+    "code": "XA00037"
+  },
+  {
+    "id": 37,
+    "huyenId": 4,
+    "name": "Xã 7 - Huyện 4",
+    "code": "XA00038"
+  },
+  {
+    "id": 38,
+    "huyenId": 4,
+    "name": "Xã 8 - Huyện 4",
+    "code": "XA00039"
+  },
+  {
+    "id": 39,
+    "huyenId": 4,
+    "name": "Xã 9 - Huyện 4",
+    "code": "XA00040"
+  },
+  {
+    "id": 40,
+    "huyenId": 4,
+    "name": "Xã 10 - Huyện 4",
+    "code": "XA00041"
+  },
+  {
+    "id": 41,
+    "huyenId": 5,
+    "name": "Xã 1 - Huyện 5",
+    "code": "XA00042"
+  },
+  {
+    "id": 42,
+    "huyenId": 5,
+    "name": "Xã 2 - Huyện 5",
+    "code": "XA00043"
+  },
+  {
+    "id": 43,
+    "huyenId": 5,
+    "name": "Xã 3 - Huyện 5",
+    "code": "XA00044"
+  },
+  {
+    "id": 44,
+    "huyenId": 5,
+    "name": "Xã 4 - Huyện 5",
+    "code": "XA00045"
+  },
+  {
+    "id": 45,
+    "huyenId": 5,
+    "name": "Xã 5 - Huyện 5",
+    "code": "XA00046"
+  },
+  {
+    "id": 46,
+    "huyenId": 5,
+    "name": "Xã 6 - Huyện 5",
+    "code": "XA00047"
+  },
+  {
+    "id": 47,
+    "huyenId": 5,
+    "name": "Xã 7 - Huyện 5",
+    "code": "XA00048"
+  },
+  {
+    "id": 48,
+    "huyenId": 5,
+    "name": "Xã 8 - Huyện 5",
+    "code": "XA00049"
+  },
+  {
+    "id": 49,
+    "huyenId": 5,
+    "name": "Xã 9 - Huyện 5",
+    "code": "XA00050"
+  },
+  {
+    "id": 50,
+    "huyenId": 5,
+    "name": "Xã 10 - Huyện 5",
+    "code": "XA00051"
+  },
+  {
+    "id": 51,
+    "huyenId": 6,
+    "name": "Xã 1 - Huyện 6",
+    "code": "XA00052"
+  },
+  {
+    "id": 52,
+    "huyenId": 6,
+    "name": "Xã 2 - Huyện 6",
+    "code": "XA00053"
+  },
+  {
+    "id": 53,
+    "huyenId": 6,
+    "name": "Xã 3 - Huyện 6",
+    "code": "XA00054"
+  },
+  {
+    "id": 54,
+    "huyenId": 6,
+    "name": "Xã 4 - Huyện 6",
+    "code": "XA00055"
+  },
+  {
+    "id": 55,
+    "huyenId": 6,
+    "name": "Xã 5 - Huyện 6",
+    "code": "XA00056"
+  },
+  {
+    "id": 56,
+    "huyenId": 6,
+    "name": "Xã 6 - Huyện 6",
+    "code": "XA00057"
+  },
+  {
+    "id": 57,
+    "huyenId": 6,
+    "name": "Xã 7 - Huyện 6",
+    "code": "XA00058"
+  },
+  {
+    "id": 58,
+    "huyenId": 6,
+    "name": "Xã 8 - Huyện 6",
+    "code": "XA00059"
+  },
+  {
+    "id": 59,
+    "huyenId": 6,
+    "name": "Xã 9 - Huyện 6",
+    "code": "XA00060"
+  },
+  {
+    "id": 60,
+    "huyenId": 6,
+    "name": "Xã 10 - Huyện 6",
+    "code": "XA00061"
+  },
+  {
+    "id": 61,
+    "huyenId": 7,
+    "name": "Xã 1 - Huyện 7",
+    "code": "XA00062"
+  },
+  {
+    "id": 62,
+    "huyenId": 7,
+    "name": "Xã 2 - Huyện 7",
+    "code": "XA00063"
+  },
+  {
+    "id": 63,
+    "huyenId": 7,
+    "name": "Xã 3 - Huyện 7",
+    "code": "XA00064"
+  },
+  {
+    "id": 64,
+    "huyenId": 7,
+    "name": "Xã 4 - Huyện 7",
+    "code": "XA00065"
+  },
+  {
+    "id": 65,
+    "huyenId": 7,
+    "name": "Xã 5 - Huyện 7",
+    "code": "XA00066"
+  },
+  {
+    "id": 66,
+    "huyenId": 7,
+    "name": "Xã 6 - Huyện 7",
+    "code": "XA00067"
+  },
+  {
+    "id": 67,
+    "huyenId": 7,
+    "name": "Xã 7 - Huyện 7",
+    "code": "XA00068"
+  },
+  {
+    "id": 68,
+    "huyenId": 7,
+    "name": "Xã 8 - Huyện 7",
+    "code": "XA00069"
+  },
+  {
+    "id": 69,
+    "huyenId": 7,
+    "name": "Xã 9 - Huyện 7",
+    "code": "XA00070"
+  },
+  {
+    "id": 70,
+    "huyenId": 7,
+    "name": "Xã 10 - Huyện 7",
+    "code": "XA00071"
+  },
+  {
+    "id": 71,
+    "huyenId": 8,
+    "name": "Xã 1 - Huyện 8",
+    "code": "XA00072"
+  },
+  {
+    "id": 72,
+    "huyenId": 8,
+    "name": "Xã 2 - Huyện 8",
+    "code": "XA00073"
+  },
+  {
+    "id": 73,
+    "huyenId": 8,
+    "name": "Xã 3 - Huyện 8",
+    "code": "XA00074"
+  },
+  {
+    "id": 74,
+    "huyenId": 8,
+    "name": "Xã 4 - Huyện 8",
+    "code": "XA00075"
+  },
+  {
+    "id": 75,
+    "huyenId": 8,
+    "name": "Xã 5 - Huyện 8",
+    "code": "XA00076"
+  },
+  {
+    "id": 76,
+    "huyenId": 8,
+    "name": "Xã 6 - Huyện 8",
+    "code": "XA00077"
+  },
+  {
+    "id": 77,
+    "huyenId": 8,
+    "name": "Xã 7 - Huyện 8",
+    "code": "XA00078"
+  },
+  {
+    "id": 78,
+    "huyenId": 8,
+    "name": "Xã 8 - Huyện 8",
+    "code": "XA00079"
+  },
+  {
+    "id": 79,
+    "huyenId": 8,
+    "name": "Xã 9 - Huyện 8",
+    "code": "XA00080"
+  },
+  {
+    "id": 80,
+    "huyenId": 8,
+    "name": "Xã 10 - Huyện 8",
+    "code": "XA00081"
+  },
+  {
+    "id": 81,
+    "huyenId": 9,
+    "name": "Xã 1 - Huyện 9",
+    "code": "XA00082"
+  },
+  {
+    "id": 82,
+    "huyenId": 9,
+    "name": "Xã 2 - Huyện 9",
+    "code": "XA00083"
+  },
+  {
+    "id": 83,
+    "huyenId": 9,
+    "name": "Xã 3 - Huyện 9",
+    "code": "XA00084"
+  },
+  {
+    "id": 84,
+    "huyenId": 9,
+    "name": "Xã 4 - Huyện 9",
+    "code": "XA00085"
+  },
+  {
+    "id": 85,
+    "huyenId": 9,
+    "name": "Xã 5 - Huyện 9",
+    "code": "XA00086"
+  },
+  {
+    "id": 86,
+    "huyenId": 9,
+    "name": "Xã 6 - Huyện 9",
+    "code": "XA00087"
+  },
+  {
+    "id": 87,
+    "huyenId": 9,
+    "name": "Xã 7 - Huyện 9",
+    "code": "XA00088"
+  },
+  {
+    "id": 88,
+    "huyenId": 9,
+    "name": "Xã 8 - Huyện 9",
+    "code": "XA00089"
+  },
+  {
+    "id": 89,
+    "huyenId": 9,
+    "name": "Xã 9 - Huyện 9",
+    "code": "XA00090"
+  },
+  {
+    "id": 90,
+    "huyenId": 9,
+    "name": "Xã 10 - Huyện 9",
+    "code": "XA00091"
+  },
+  {
+    "id": 91,
+    "huyenId": 10,
+    "name": "Xã 1 - Huyện 10",
+    "code": "XA00092"
+  },
+  {
+    "id": 92,
+    "huyenId": 10,
+    "name": "Xã 2 - Huyện 10",
+    "code": "XA00093"
+  },
+  {
+    "id": 93,
+    "huyenId": 10,
+    "name": "Xã 3 - Huyện 10",
+    "code": "XA00094"
+  },
+  {
+    "id": 94,
+    "huyenId": 10,
+    "name": "Xã 4 - Huyện 10",
+    "code": "XA00095"
+  },
+  {
+    "id": 95,
+    "huyenId": 10,
+    "name": "Xã 5 - Huyện 10",
+    "code": "XA00096"
+  },
+  {
+    "id": 96,
+    "huyenId": 10,
+    "name": "Xã 6 - Huyện 10",
+    "code": "XA00097"
+  },
+  {
+    "id": 97,
+    "huyenId": 10,
+    "name": "Xã 7 - Huyện 10",
+    "code": "XA00098"
+  },
+  {
+    "id": 98,
+    "huyenId": 10,
+    "name": "Xã 8 - Huyện 10",
+    "code": "XA00099"
+  },
+  {
+    "id": 99,
+    "huyenId": 10,
+    "name": "Xã 9 - Huyện 10",
+    "code": "XA00100"
+  },
+  {
+    "id": 100,
+    "huyenId": 10,
+    "name": "Xã 10 - Huyện 10",
+    "code": "XA00101"
+  },
+  {
+    "id": 101,
+    "huyenId": 11,
+    "name": "Xã 1 - Huyện 11",
+    "code": "XA00102"
+  },
+  {
+    "id": 102,
+    "huyenId": 11,
+    "name": "Xã 2 - Huyện 11",
+    "code": "XA00103"
+  },
+  {
+    "id": 103,
+    "huyenId": 11,
+    "name": "Xã 3 - Huyện 11",
+    "code": "XA00104"
+  },
+  {
+    "id": 104,
+    "huyenId": 11,
+    "name": "Xã 4 - Huyện 11",
+    "code": "XA00105"
+  },
+  {
+    "id": 105,
+    "huyenId": 11,
+    "name": "Xã 5 - Huyện 11",
+    "code": "XA00106"
+  },
+  {
+    "id": 106,
+    "huyenId": 11,
+    "name": "Xã 6 - Huyện 11",
+    "code": "XA00107"
+  },
+  {
+    "id": 107,
+    "huyenId": 11,
+    "name": "Xã 7 - Huyện 11",
+    "code": "XA00108"
+  },
+  {
+    "id": 108,
+    "huyenId": 11,
+    "name": "Xã 8 - Huyện 11",
+    "code": "XA00109"
+  },
+  {
+    "id": 109,
+    "huyenId": 11,
+    "name": "Xã 9 - Huyện 11",
+    "code": "XA00110"
+  },
+  {
+    "id": 110,
+    "huyenId": 11,
+    "name": "Xã 10 - Huyện 11",
+    "code": "XA00111"
+  },
+  {
+    "id": 111,
+    "huyenId": 12,
+    "name": "Xã 1 - Huyện 12",
+    "code": "XA00112"
+  },
+  {
+    "id": 112,
+    "huyenId": 12,
+    "name": "Xã 2 - Huyện 12",
+    "code": "XA00113"
+  },
+  {
+    "id": 113,
+    "huyenId": 12,
+    "name": "Xã 3 - Huyện 12",
+    "code": "XA00114"
+  },
+  {
+    "id": 114,
+    "huyenId": 12,
+    "name": "Xã 4 - Huyện 12",
+    "code": "XA00115"
+  },
+  {
+    "id": 115,
+    "huyenId": 12,
+    "name": "Xã 5 - Huyện 12",
+    "code": "XA00116"
+  },
+  {
+    "id": 116,
+    "huyenId": 12,
+    "name": "Xã 6 - Huyện 12",
+    "code": "XA00117"
+  },
+  {
+    "id": 117,
+    "huyenId": 12,
+    "name": "Xã 7 - Huyện 12",
+    "code": "XA00118"
+  },
+  {
+    "id": 118,
+    "huyenId": 12,
+    "name": "Xã 8 - Huyện 12",
+    "code": "XA00119"
+  },
+  {
+    "id": 119,
+    "huyenId": 12,
+    "name": "Xã 9 - Huyện 12",
+    "code": "XA00120"
+  },
+  {
+    "id": 120,
+    "huyenId": 12,
+    "name": "Xã 10 - Huyện 12",
+    "code": "XA00121"
+  },
+  {
+    "id": 121,
+    "huyenId": 13,
+    "name": "Xã 1 - Huyện 13",
+    "code": "XA00122"
+  },
+  {
+    "id": 122,
+    "huyenId": 13,
+    "name": "Xã 2 - Huyện 13",
+    "code": "XA00123"
+  },
+  {
+    "id": 123,
+    "huyenId": 13,
+    "name": "Xã 3 - Huyện 13",
+    "code": "XA00124"
+  },
+  {
+    "id": 124,
+    "huyenId": 13,
+    "name": "Xã 4 - Huyện 13",
+    "code": "XA00125"
+  },
+  {
+    "id": 125,
+    "huyenId": 13,
+    "name": "Xã 5 - Huyện 13",
+    "code": "XA00126"
+  },
+  {
+    "id": 126,
+    "huyenId": 13,
+    "name": "Xã 6 - Huyện 13",
+    "code": "XA00127"
+  },
+  {
+    "id": 127,
+    "huyenId": 13,
+    "name": "Xã 7 - Huyện 13",
+    "code": "XA00128"
+  },
+  {
+    "id": 128,
+    "huyenId": 13,
+    "name": "Xã 8 - Huyện 13",
+    "code": "XA00129"
+  },
+  {
+    "id": 129,
+    "huyenId": 13,
+    "name": "Xã 9 - Huyện 13",
+    "code": "XA00130"
+  },
+  {
+    "id": 130,
+    "huyenId": 13,
+    "name": "Xã 10 - Huyện 13",
+    "code": "XA00131"
+  },
+  {
+    "id": 131,
+    "huyenId": 14,
+    "name": "Xã 1 - Huyện 14",
+    "code": "XA00132"
+  },
+  {
+    "id": 132,
+    "huyenId": 14,
+    "name": "Xã 2 - Huyện 14",
+    "code": "XA00133"
+  },
+  {
+    "id": 133,
+    "huyenId": 14,
+    "name": "Xã 3 - Huyện 14",
+    "code": "XA00134"
+  },
+  {
+    "id": 134,
+    "huyenId": 14,
+    "name": "Xã 4 - Huyện 14",
+    "code": "XA00135"
+  },
+  {
+    "id": 135,
+    "huyenId": 14,
+    "name": "Xã 5 - Huyện 14",
+    "code": "XA00136"
+  },
+  {
+    "id": 136,
+    "huyenId": 14,
+    "name": "Xã 6 - Huyện 14",
+    "code": "XA00137"
+  },
+  {
+    "id": 137,
+    "huyenId": 14,
+    "name": "Xã 7 - Huyện 14",
+    "code": "XA00138"
+  },
+  {
+    "id": 138,
+    "huyenId": 14,
+    "name": "Xã 8 - Huyện 14",
+    "code": "XA00139"
+  },
+  {
+    "id": 139,
+    "huyenId": 14,
+    "name": "Xã 9 - Huyện 14",
+    "code": "XA00140"
+  },
+  {
+    "id": 140,
+    "huyenId": 14,
+    "name": "Xã 10 - Huyện 14",
+    "code": "XA00141"
+  },
+  {
+    "id": 141,
+    "huyenId": 15,
+    "name": "Xã 1 - Huyện 15",
+    "code": "XA00142"
+  },
+  {
+    "id": 142,
+    "huyenId": 15,
+    "name": "Xã 2 - Huyện 15",
+    "code": "XA00143"
+  },
+  {
+    "id": 143,
+    "huyenId": 15,
+    "name": "Xã 3 - Huyện 15",
+    "code": "XA00144"
+  },
+  {
+    "id": 144,
+    "huyenId": 15,
+    "name": "Xã 4 - Huyện 15",
+    "code": "XA00145"
+  },
+  {
+    "id": 145,
+    "huyenId": 15,
+    "name": "Xã 5 - Huyện 15",
+    "code": "XA00146"
+  },
+  {
+    "id": 146,
+    "huyenId": 15,
+    "name": "Xã 6 - Huyện 15",
+    "code": "XA00147"
+  },
+  {
+    "id": 147,
+    "huyenId": 15,
+    "name": "Xã 7 - Huyện 15",
+    "code": "XA00148"
+  },
+  {
+    "id": 148,
+    "huyenId": 15,
+    "name": "Xã 8 - Huyện 15",
+    "code": "XA00149"
+  },
+  {
+    "id": 149,
+    "huyenId": 15,
+    "name": "Xã 9 - Huyện 15",
+    "code": "XA00150"
+  },
+  {
+    "id": 150,
+    "huyenId": 15,
+    "name": "Xã 10 - Huyện 15",
+    "code": "XA00151"
+  },
+  {
+    "id": 151,
+    "huyenId": 16,
+    "name": "Xã 1 - Huyện 16",
+    "code": "XA00152"
+  },
+  {
+    "id": 152,
+    "huyenId": 16,
+    "name": "Xã 2 - Huyện 16",
+    "code": "XA00153"
+  },
+  {
+    "id": 153,
+    "huyenId": 16,
+    "name": "Xã 3 - Huyện 16",
+    "code": "XA00154"
+  },
+  {
+    "id": 154,
+    "huyenId": 16,
+    "name": "Xã 4 - Huyện 16",
+    "code": "XA00155"
+  },
+  {
+    "id": 155,
+    "huyenId": 16,
+    "name": "Xã 5 - Huyện 16",
+    "code": "XA00156"
+  },
+  {
+    "id": 156,
+    "huyenId": 16,
+    "name": "Xã 6 - Huyện 16",
+    "code": "XA00157"
+  },
+  {
+    "id": 157,
+    "huyenId": 16,
+    "name": "Xã 7 - Huyện 16",
+    "code": "XA00158"
+  },
+  {
+    "id": 158,
+    "huyenId": 16,
+    "name": "Xã 8 - Huyện 16",
+    "code": "XA00159"
+  },
+  {
+    "id": 159,
+    "huyenId": 16,
+    "name": "Xã 9 - Huyện 16",
+    "code": "XA00160"
+  },
+  {
+    "id": 160,
+    "huyenId": 16,
+    "name": "Xã 10 - Huyện 16",
+    "code": "XA00161"
+  },
+  {
+    "id": 161,
+    "huyenId": 17,
+    "name": "Xã 1 - Huyện 17",
+    "code": "XA00162"
+  },
+  {
+    "id": 162,
+    "huyenId": 17,
+    "name": "Xã 2 - Huyện 17",
+    "code": "XA00163"
+  },
+  {
+    "id": 163,
+    "huyenId": 17,
+    "name": "Xã 3 - Huyện 17",
+    "code": "XA00164"
+  },
+  {
+    "id": 164,
+    "huyenId": 17,
+    "name": "Xã 4 - Huyện 17",
+    "code": "XA00165"
+  },
+  {
+    "id": 165,
+    "huyenId": 17,
+    "name": "Xã 5 - Huyện 17",
+    "code": "XA00166"
+  },
+  {
+    "id": 166,
+    "huyenId": 17,
+    "name": "Xã 6 - Huyện 17",
+    "code": "XA00167"
+  },
+  {
+    "id": 167,
+    "huyenId": 17,
+    "name": "Xã 7 - Huyện 17",
+    "code": "XA00168"
+  },
+  {
+    "id": 168,
+    "huyenId": 17,
+    "name": "Xã 8 - Huyện 17",
+    "code": "XA00169"
+  },
+  {
+    "id": 169,
+    "huyenId": 17,
+    "name": "Xã 9 - Huyện 17",
+    "code": "XA00170"
+  },
+  {
+    "id": 170,
+    "huyenId": 17,
+    "name": "Xã 10 - Huyện 17",
+    "code": "XA00171"
+  },
+  {
+    "id": 171,
+    "huyenId": 18,
+    "name": "Xã 1 - Huyện 18",
+    "code": "XA00172"
+  },
+  {
+    "id": 172,
+    "huyenId": 18,
+    "name": "Xã 2 - Huyện 18",
+    "code": "XA00173"
+  },
+  {
+    "id": 173,
+    "huyenId": 18,
+    "name": "Xã 3 - Huyện 18",
+    "code": "XA00174"
+  },
+  {
+    "id": 174,
+    "huyenId": 18,
+    "name": "Xã 4 - Huyện 18",
+    "code": "XA00175"
+  },
+  {
+    "id": 175,
+    "huyenId": 18,
+    "name": "Xã 5 - Huyện 18",
+    "code": "XA00176"
+  },
+  {
+    "id": 176,
+    "huyenId": 18,
+    "name": "Xã 6 - Huyện 18",
+    "code": "XA00177"
+  },
+  {
+    "id": 177,
+    "huyenId": 18,
+    "name": "Xã 7 - Huyện 18",
+    "code": "XA00178"
+  },
+  {
+    "id": 178,
+    "huyenId": 18,
+    "name": "Xã 8 - Huyện 18",
+    "code": "XA00179"
+  },
+  {
+    "id": 179,
+    "huyenId": 18,
+    "name": "Xã 9 - Huyện 18",
+    "code": "XA00180"
+  },
+  {
+    "id": 180,
+    "huyenId": 18,
+    "name": "Xã 10 - Huyện 18",
+    "code": "XA00181"
+  },
+  {
+    "id": 181,
+    "huyenId": 19,
+    "name": "Xã 1 - Huyện 19",
+    "code": "XA00182"
+  },
+  {
+    "id": 182,
+    "huyenId": 19,
+    "name": "Xã 2 - Huyện 19",
+    "code": "XA00183"
+  },
+  {
+    "id": 183,
+    "huyenId": 19,
+    "name": "Xã 3 - Huyện 19",
+    "code": "XA00184"
+  },
+  {
+    "id": 184,
+    "huyenId": 19,
+    "name": "Xã 4 - Huyện 19",
+    "code": "XA00185"
+  },
+  {
+    "id": 185,
+    "huyenId": 19,
+    "name": "Xã 5 - Huyện 19",
+    "code": "XA00186"
+  },
+  {
+    "id": 186,
+    "huyenId": 19,
+    "name": "Xã 6 - Huyện 19",
+    "code": "XA00187"
+  },
+  {
+    "id": 187,
+    "huyenId": 19,
+    "name": "Xã 7 - Huyện 19",
+    "code": "XA00188"
+  },
+  {
+    "id": 188,
+    "huyenId": 19,
+    "name": "Xã 8 - Huyện 19",
+    "code": "XA00189"
+  },
+  {
+    "id": 189,
+    "huyenId": 19,
+    "name": "Xã 9 - Huyện 19",
+    "code": "XA00190"
+  },
+  {
+    "id": 190,
+    "huyenId": 19,
+    "name": "Xã 10 - Huyện 19",
+    "code": "XA00191"
+  },
+  {
+    "id": 191,
+    "huyenId": 20,
+    "name": "Xã 1 - Huyện 20",
+    "code": "XA00192"
+  },
+  {
+    "id": 192,
+    "huyenId": 20,
+    "name": "Xã 2 - Huyện 20",
+    "code": "XA00193"
+  },
+  {
+    "id": 193,
+    "huyenId": 20,
+    "name": "Xã 3 - Huyện 20",
+    "code": "XA00194"
+  },
+  {
+    "id": 194,
+    "huyenId": 20,
+    "name": "Xã 4 - Huyện 20",
+    "code": "XA00195"
+  },
+  {
+    "id": 195,
+    "huyenId": 20,
+    "name": "Xã 5 - Huyện 20",
+    "code": "XA00196"
+  },
+  {
+    "id": 196,
+    "huyenId": 20,
+    "name": "Xã 6 - Huyện 20",
+    "code": "XA00197"
+  },
+  {
+    "id": 197,
+    "huyenId": 20,
+    "name": "Xã 7 - Huyện 20",
+    "code": "XA00198"
+  },
+  {
+    "id": 198,
+    "huyenId": 20,
+    "name": "Xã 8 - Huyện 20",
+    "code": "XA00199"
+  },
+  {
+    "id": 199,
+    "huyenId": 20,
+    "name": "Xã 9 - Huyện 20",
+    "code": "XA00200"
+  },
+  {
+    "id": 200,
+    "huyenId": 20,
+    "name": "Xã 10 - Huyện 20",
+    "code": "XA00201"
+  },
+  {
+    "id": 201,
+    "huyenId": 21,
+    "name": "Xã 1 - Huyện 21",
+    "code": "XA00202"
+  },
+  {
+    "id": 202,
+    "huyenId": 21,
+    "name": "Xã 2 - Huyện 21",
+    "code": "XA00203"
+  },
+  {
+    "id": 203,
+    "huyenId": 21,
+    "name": "Xã 3 - Huyện 21",
+    "code": "XA00204"
+  },
+  {
+    "id": 204,
+    "huyenId": 21,
+    "name": "Xã 4 - Huyện 21",
+    "code": "XA00205"
+  },
+  {
+    "id": 205,
+    "huyenId": 21,
+    "name": "Xã 5 - Huyện 21",
+    "code": "XA00206"
+  },
+  {
+    "id": 206,
+    "huyenId": 21,
+    "name": "Xã 6 - Huyện 21",
+    "code": "XA00207"
+  },
+  {
+    "id": 207,
+    "huyenId": 21,
+    "name": "Xã 7 - Huyện 21",
+    "code": "XA00208"
+  },
+  {
+    "id": 208,
+    "huyenId": 21,
+    "name": "Xã 8 - Huyện 21",
+    "code": "XA00209"
+  },
+  {
+    "id": 209,
+    "huyenId": 21,
+    "name": "Xã 9 - Huyện 21",
+    "code": "XA00210"
+  },
+  {
+    "id": 210,
+    "huyenId": 21,
+    "name": "Xã 10 - Huyện 21",
+    "code": "XA00211"
+  },
+  {
+    "id": 211,
+    "huyenId": 22,
+    "name": "Xã 1 - Huyện 22",
+    "code": "XA00212"
+  },
+  {
+    "id": 212,
+    "huyenId": 22,
+    "name": "Xã 2 - Huyện 22",
+    "code": "XA00213"
+  },
+  {
+    "id": 213,
+    "huyenId": 22,
+    "name": "Xã 3 - Huyện 22",
+    "code": "XA00214"
+  },
+  {
+    "id": 214,
+    "huyenId": 22,
+    "name": "Xã 4 - Huyện 22",
+    "code": "XA00215"
+  },
+  {
+    "id": 215,
+    "huyenId": 22,
+    "name": "Xã 5 - Huyện 22",
+    "code": "XA00216"
+  },
+  {
+    "id": 216,
+    "huyenId": 22,
+    "name": "Xã 6 - Huyện 22",
+    "code": "XA00217"
+  },
+  {
+    "id": 217,
+    "huyenId": 22,
+    "name": "Xã 7 - Huyện 22",
+    "code": "XA00218"
+  },
+  {
+    "id": 218,
+    "huyenId": 22,
+    "name": "Xã 8 - Huyện 22",
+    "code": "XA00219"
+  },
+  {
+    "id": 219,
+    "huyenId": 22,
+    "name": "Xã 9 - Huyện 22",
+    "code": "XA00220"
+  },
+  {
+    "id": 220,
+    "huyenId": 22,
+    "name": "Xã 10 - Huyện 22",
+    "code": "XA00221"
+  },
+  {
+    "id": 221,
+    "huyenId": 23,
+    "name": "Xã 1 - Huyện 23",
+    "code": "XA00222"
+  },
+  {
+    "id": 222,
+    "huyenId": 23,
+    "name": "Xã 2 - Huyện 23",
+    "code": "XA00223"
+  },
+  {
+    "id": 223,
+    "huyenId": 23,
+    "name": "Xã 3 - Huyện 23",
+    "code": "XA00224"
+  },
+  {
+    "id": 224,
+    "huyenId": 23,
+    "name": "Xã 4 - Huyện 23",
+    "code": "XA00225"
+  },
+  {
+    "id": 225,
+    "huyenId": 23,
+    "name": "Xã 5 - Huyện 23",
+    "code": "XA00226"
+  },
+  {
+    "id": 226,
+    "huyenId": 23,
+    "name": "Xã 6 - Huyện 23",
+    "code": "XA00227"
+  },
+  {
+    "id": 227,
+    "huyenId": 23,
+    "name": "Xã 7 - Huyện 23",
+    "code": "XA00228"
+  },
+  {
+    "id": 228,
+    "huyenId": 23,
+    "name": "Xã 8 - Huyện 23",
+    "code": "XA00229"
+  },
+  {
+    "id": 229,
+    "huyenId": 23,
+    "name": "Xã 9 - Huyện 23",
+    "code": "XA00230"
+  },
+  {
+    "id": 230,
+    "huyenId": 23,
+    "name": "Xã 10 - Huyện 23",
+    "code": "XA00231"
+  },
+  {
+    "id": 231,
+    "huyenId": 24,
+    "name": "Xã 1 - Huyện 24",
+    "code": "XA00232"
+  },
+  {
+    "id": 232,
+    "huyenId": 24,
+    "name": "Xã 2 - Huyện 24",
+    "code": "XA00233"
+  },
+  {
+    "id": 233,
+    "huyenId": 24,
+    "name": "Xã 3 - Huyện 24",
+    "code": "XA00234"
+  },
+  {
+    "id": 234,
+    "huyenId": 24,
+    "name": "Xã 4 - Huyện 24",
+    "code": "XA00235"
+  },
+  {
+    "id": 235,
+    "huyenId": 24,
+    "name": "Xã 5 - Huyện 24",
+    "code": "XA00236"
+  },
+  {
+    "id": 236,
+    "huyenId": 24,
+    "name": "Xã 6 - Huyện 24",
+    "code": "XA00237"
+  },
+  {
+    "id": 237,
+    "huyenId": 24,
+    "name": "Xã 7 - Huyện 24",
+    "code": "XA00238"
+  },
+  {
+    "id": 238,
+    "huyenId": 24,
+    "name": "Xã 8 - Huyện 24",
+    "code": "XA00239"
+  },
+  {
+    "id": 239,
+    "huyenId": 24,
+    "name": "Xã 9 - Huyện 24",
+    "code": "XA00240"
+  },
+  {
+    "id": 240,
+    "huyenId": 24,
+    "name": "Xã 10 - Huyện 24",
+    "code": "XA00241"
+  },
+  {
+    "id": 241,
+    "huyenId": 25,
+    "name": "Xã 1 - Huyện 25",
+    "code": "XA00242"
+  },
+  {
+    "id": 242,
+    "huyenId": 25,
+    "name": "Xã 2 - Huyện 25",
+    "code": "XA00243"
+  },
+  {
+    "id": 243,
+    "huyenId": 25,
+    "name": "Xã 3 - Huyện 25",
+    "code": "XA00244"
+  },
+  {
+    "id": 244,
+    "huyenId": 25,
+    "name": "Xã 4 - Huyện 25",
+    "code": "XA00245"
+  },
+  {
+    "id": 245,
+    "huyenId": 25,
+    "name": "Xã 5 - Huyện 25",
+    "code": "XA00246"
+  },
+  {
+    "id": 246,
+    "huyenId": 25,
+    "name": "Xã 6 - Huyện 25",
+    "code": "XA00247"
+  },
+  {
+    "id": 247,
+    "huyenId": 25,
+    "name": "Xã 7 - Huyện 25",
+    "code": "XA00248"
+  },
+  {
+    "id": 248,
+    "huyenId": 25,
+    "name": "Xã 8 - Huyện 25",
+    "code": "XA00249"
+  },
+  {
+    "id": 249,
+    "huyenId": 25,
+    "name": "Xã 9 - Huyện 25",
+    "code": "XA00250"
+  },
+  {
+    "id": 250,
+    "huyenId": 25,
+    "name": "Xã 10 - Huyện 25",
+    "code": "XA00251"
+  },
+  {
+    "id": 251,
+    "huyenId": 26,
+    "name": "Xã 1 - Huyện 26",
+    "code": "XA00252"
+  },
+  {
+    "id": 252,
+    "huyenId": 26,
+    "name": "Xã 2 - Huyện 26",
+    "code": "XA00253"
+  },
+  {
+    "id": 253,
+    "huyenId": 26,
+    "name": "Xã 3 - Huyện 26",
+    "code": "XA00254"
+  },
+  {
+    "id": 254,
+    "huyenId": 26,
+    "name": "Xã 4 - Huyện 26",
+    "code": "XA00255"
+  },
+  {
+    "id": 255,
+    "huyenId": 26,
+    "name": "Xã 5 - Huyện 26",
+    "code": "XA00256"
+  },
+  {
+    "id": 256,
+    "huyenId": 26,
+    "name": "Xã 6 - Huyện 26",
+    "code": "XA00257"
+  },
+  {
+    "id": 257,
+    "huyenId": 26,
+    "name": "Xã 7 - Huyện 26",
+    "code": "XA00258"
+  },
+  {
+    "id": 258,
+    "huyenId": 26,
+    "name": "Xã 8 - Huyện 26",
+    "code": "XA00259"
+  },
+  {
+    "id": 259,
+    "huyenId": 26,
+    "name": "Xã 9 - Huyện 26",
+    "code": "XA00260"
+  },
+  {
+    "id": 260,
+    "huyenId": 26,
+    "name": "Xã 10 - Huyện 26",
+    "code": "XA00261"
+  },
+  {
+    "id": 261,
+    "huyenId": 27,
+    "name": "Xã 1 - Huyện 27",
+    "code": "XA00262"
+  },
+  {
+    "id": 262,
+    "huyenId": 27,
+    "name": "Xã 2 - Huyện 27",
+    "code": "XA00263"
+  },
+  {
+    "id": 263,
+    "huyenId": 27,
+    "name": "Xã 3 - Huyện 27",
+    "code": "XA00264"
+  },
+  {
+    "id": 264,
+    "huyenId": 27,
+    "name": "Xã 4 - Huyện 27",
+    "code": "XA00265"
+  },
+  {
+    "id": 265,
+    "huyenId": 27,
+    "name": "Xã 5 - Huyện 27",
+    "code": "XA00266"
+  },
+  {
+    "id": 266,
+    "huyenId": 27,
+    "name": "Xã 6 - Huyện 27",
+    "code": "XA00267"
+  },
+  {
+    "id": 267,
+    "huyenId": 27,
+    "name": "Xã 7 - Huyện 27",
+    "code": "XA00268"
+  },
+  {
+    "id": 268,
+    "huyenId": 27,
+    "name": "Xã 8 - Huyện 27",
+    "code": "XA00269"
+  },
+  {
+    "id": 269,
+    "huyenId": 27,
+    "name": "Xã 9 - Huyện 27",
+    "code": "XA00270"
+  },
+  {
+    "id": 270,
+    "huyenId": 27,
+    "name": "Xã 10 - Huyện 27",
+    "code": "XA00271"
+  },
+  {
+    "id": 271,
+    "huyenId": 28,
+    "name": "Xã 1 - Huyện 28",
+    "code": "XA00272"
+  },
+  {
+    "id": 272,
+    "huyenId": 28,
+    "name": "Xã 2 - Huyện 28",
+    "code": "XA00273"
+  },
+  {
+    "id": 273,
+    "huyenId": 28,
+    "name": "Xã 3 - Huyện 28",
+    "code": "XA00274"
+  },
+  {
+    "id": 274,
+    "huyenId": 28,
+    "name": "Xã 4 - Huyện 28",
+    "code": "XA00275"
+  },
+  {
+    "id": 275,
+    "huyenId": 28,
+    "name": "Xã 5 - Huyện 28",
+    "code": "XA00276"
+  },
+  {
+    "id": 276,
+    "huyenId": 28,
+    "name": "Xã 6 - Huyện 28",
+    "code": "XA00277"
+  },
+  {
+    "id": 277,
+    "huyenId": 28,
+    "name": "Xã 7 - Huyện 28",
+    "code": "XA00278"
+  },
+  {
+    "id": 278,
+    "huyenId": 28,
+    "name": "Xã 8 - Huyện 28",
+    "code": "XA00279"
+  },
+  {
+    "id": 279,
+    "huyenId": 28,
+    "name": "Xã 9 - Huyện 28",
+    "code": "XA00280"
+  },
+  {
+    "id": 280,
+    "huyenId": 28,
+    "name": "Xã 10 - Huyện 28",
+    "code": "XA00281"
+  },
+  {
+    "id": 281,
+    "huyenId": 29,
+    "name": "Xã 1 - Huyện 29",
+    "code": "XA00282"
+  },
+  {
+    "id": 282,
+    "huyenId": 29,
+    "name": "Xã 2 - Huyện 29",
+    "code": "XA00283"
+  },
+  {
+    "id": 283,
+    "huyenId": 29,
+    "name": "Xã 3 - Huyện 29",
+    "code": "XA00284"
+  },
+  {
+    "id": 284,
+    "huyenId": 29,
+    "name": "Xã 4 - Huyện 29",
+    "code": "XA00285"
+  },
+  {
+    "id": 285,
+    "huyenId": 29,
+    "name": "Xã 5 - Huyện 29",
+    "code": "XA00286"
+  },
+  {
+    "id": 286,
+    "huyenId": 29,
+    "name": "Xã 6 - Huyện 29",
+    "code": "XA00287"
+  },
+  {
+    "id": 287,
+    "huyenId": 29,
+    "name": "Xã 7 - Huyện 29",
+    "code": "XA00288"
+  },
+  {
+    "id": 288,
+    "huyenId": 29,
+    "name": "Xã 8 - Huyện 29",
+    "code": "XA00289"
+  },
+  {
+    "id": 289,
+    "huyenId": 29,
+    "name": "Xã 9 - Huyện 29",
+    "code": "XA00290"
+  },
+  {
+    "id": 290,
+    "huyenId": 29,
+    "name": "Xã 10 - Huyện 29",
+    "code": "XA00291"
+  },
+  {
+    "id": 291,
+    "huyenId": 30,
+    "name": "Xã 1 - Huyện 30",
+    "code": "XA00292"
+  },
+  {
+    "id": 292,
+    "huyenId": 30,
+    "name": "Xã 2 - Huyện 30",
+    "code": "XA00293"
+  },
+  {
+    "id": 293,
+    "huyenId": 30,
+    "name": "Xã 3 - Huyện 30",
+    "code": "XA00294"
+  },
+  {
+    "id": 294,
+    "huyenId": 30,
+    "name": "Xã 4 - Huyện 30",
+    "code": "XA00295"
+  },
+  {
+    "id": 295,
+    "huyenId": 30,
+    "name": "Xã 5 - Huyện 30",
+    "code": "XA00296"
+  },
+  {
+    "id": 296,
+    "huyenId": 30,
+    "name": "Xã 6 - Huyện 30",
+    "code": "XA00297"
+  },
+  {
+    "id": 297,
+    "huyenId": 30,
+    "name": "Xã 7 - Huyện 30",
+    "code": "XA00298"
+  },
+  {
+    "id": 298,
+    "huyenId": 30,
+    "name": "Xã 8 - Huyện 30",
+    "code": "XA00299"
+  },
+  {
+    "id": 299,
+    "huyenId": 30,
+    "name": "Xã 9 - Huyện 30",
+    "code": "XA00300"
+  },
+  {
+    "id": 300,
+    "huyenId": 30,
+    "name": "Xã 10 - Huyện 30",
+    "code": "XA00301"
+  },
+  {
+    "id": 301,
+    "huyenId": 31,
+    "name": "Xã 1 - Huyện 31",
+    "code": "XA00302"
+  },
+  {
+    "id": 302,
+    "huyenId": 31,
+    "name": "Xã 2 - Huyện 31",
+    "code": "XA00303"
+  },
+  {
+    "id": 303,
+    "huyenId": 31,
+    "name": "Xã 3 - Huyện 31",
+    "code": "XA00304"
+  },
+  {
+    "id": 304,
+    "huyenId": 31,
+    "name": "Xã 4 - Huyện 31",
+    "code": "XA00305"
+  },
+  {
+    "id": 305,
+    "huyenId": 31,
+    "name": "Xã 5 - Huyện 31",
+    "code": "XA00306"
+  },
+  {
+    "id": 306,
+    "huyenId": 31,
+    "name": "Xã 6 - Huyện 31",
+    "code": "XA00307"
+  },
+  {
+    "id": 307,
+    "huyenId": 31,
+    "name": "Xã 7 - Huyện 31",
+    "code": "XA00308"
+  },
+  {
+    "id": 308,
+    "huyenId": 31,
+    "name": "Xã 8 - Huyện 31",
+    "code": "XA00309"
+  },
+  {
+    "id": 309,
+    "huyenId": 31,
+    "name": "Xã 9 - Huyện 31",
+    "code": "XA00310"
+  },
+  {
+    "id": 310,
+    "huyenId": 31,
+    "name": "Xã 10 - Huyện 31",
+    "code": "XA00311"
+  },
+  {
+    "id": 311,
+    "huyenId": 32,
+    "name": "Xã 1 - Huyện 32",
+    "code": "XA00312"
+  },
+  {
+    "id": 312,
+    "huyenId": 32,
+    "name": "Xã 2 - Huyện 32",
+    "code": "XA00313"
+  },
+  {
+    "id": 313,
+    "huyenId": 32,
+    "name": "Xã 3 - Huyện 32",
+    "code": "XA00314"
+  },
+  {
+    "id": 314,
+    "huyenId": 32,
+    "name": "Xã 4 - Huyện 32",
+    "code": "XA00315"
+  },
+  {
+    "id": 315,
+    "huyenId": 32,
+    "name": "Xã 5 - Huyện 32",
+    "code": "XA00316"
+  },
+  {
+    "id": 316,
+    "huyenId": 32,
+    "name": "Xã 6 - Huyện 32",
+    "code": "XA00317"
+  },
+  {
+    "id": 317,
+    "huyenId": 32,
+    "name": "Xã 7 - Huyện 32",
+    "code": "XA00318"
+  },
+  {
+    "id": 318,
+    "huyenId": 32,
+    "name": "Xã 8 - Huyện 32",
+    "code": "XA00319"
+  },
+  {
+    "id": 319,
+    "huyenId": 32,
+    "name": "Xã 9 - Huyện 32",
+    "code": "XA00320"
+  },
+  {
+    "id": 320,
+    "huyenId": 32,
+    "name": "Xã 10 - Huyện 32",
+    "code": "XA00321"
+  },
+  {
+    "id": 321,
+    "huyenId": 33,
+    "name": "Xã 1 - Huyện 33",
+    "code": "XA00322"
+  },
+  {
+    "id": 322,
+    "huyenId": 33,
+    "name": "Xã 2 - Huyện 33",
+    "code": "XA00323"
+  },
+  {
+    "id": 323,
+    "huyenId": 33,
+    "name": "Xã 3 - Huyện 33",
+    "code": "XA00324"
+  },
+  {
+    "id": 324,
+    "huyenId": 33,
+    "name": "Xã 4 - Huyện 33",
+    "code": "XA00325"
+  },
+  {
+    "id": 325,
+    "huyenId": 33,
+    "name": "Xã 5 - Huyện 33",
+    "code": "XA00326"
+  },
+  {
+    "id": 326,
+    "huyenId": 33,
+    "name": "Xã 6 - Huyện 33",
+    "code": "XA00327"
+  },
+  {
+    "id": 327,
+    "huyenId": 33,
+    "name": "Xã 7 - Huyện 33",
+    "code": "XA00328"
+  },
+  {
+    "id": 328,
+    "huyenId": 33,
+    "name": "Xã 8 - Huyện 33",
+    "code": "XA00329"
+  },
+  {
+    "id": 329,
+    "huyenId": 33,
+    "name": "Xã 9 - Huyện 33",
+    "code": "XA00330"
+  },
+  {
+    "id": 330,
+    "huyenId": 33,
+    "name": "Xã 10 - Huyện 33",
+    "code": "XA00331"
+  },
+  {
+    "id": 331,
+    "huyenId": 34,
+    "name": "Xã 1 - Huyện 34",
+    "code": "XA00332"
+  },
+  {
+    "id": 332,
+    "huyenId": 34,
+    "name": "Xã 2 - Huyện 34",
+    "code": "XA00333"
+  },
+  {
+    "id": 333,
+    "huyenId": 34,
+    "name": "Xã 3 - Huyện 34",
+    "code": "XA00334"
+  },
+  {
+    "id": 334,
+    "huyenId": 34,
+    "name": "Xã 4 - Huyện 34",
+    "code": "XA00335"
+  },
+  {
+    "id": 335,
+    "huyenId": 34,
+    "name": "Xã 5 - Huyện 34",
+    "code": "XA00336"
+  },
+  {
+    "id": 336,
+    "huyenId": 34,
+    "name": "Xã 6 - Huyện 34",
+    "code": "XA00337"
+  },
+  {
+    "id": 337,
+    "huyenId": 34,
+    "name": "Xã 7 - Huyện 34",
+    "code": "XA00338"
+  },
+  {
+    "id": 338,
+    "huyenId": 34,
+    "name": "Xã 8 - Huyện 34",
+    "code": "XA00339"
+  },
+  {
+    "id": 339,
+    "huyenId": 34,
+    "name": "Xã 9 - Huyện 34",
+    "code": "XA00340"
+  },
+  {
+    "id": 340,
+    "huyenId": 34,
+    "name": "Xã 10 - Huyện 34",
+    "code": "XA00341"
+  },
+  {
+    "id": 341,
+    "huyenId": 35,
+    "name": "Xã 1 - Huyện 35",
+    "code": "XA00342"
+  },
+  {
+    "id": 342,
+    "huyenId": 35,
+    "name": "Xã 2 - Huyện 35",
+    "code": "XA00343"
+  },
+  {
+    "id": 343,
+    "huyenId": 35,
+    "name": "Xã 3 - Huyện 35",
+    "code": "XA00344"
+  },
+  {
+    "id": 344,
+    "huyenId": 35,
+    "name": "Xã 4 - Huyện 35",
+    "code": "XA00345"
+  },
+  {
+    "id": 345,
+    "huyenId": 35,
+    "name": "Xã 5 - Huyện 35",
+    "code": "XA00346"
+  },
+  {
+    "id": 346,
+    "huyenId": 35,
+    "name": "Xã 6 - Huyện 35",
+    "code": "XA00347"
+  },
+  {
+    "id": 347,
+    "huyenId": 35,
+    "name": "Xã 7 - Huyện 35",
+    "code": "XA00348"
+  },
+  {
+    "id": 348,
+    "huyenId": 35,
+    "name": "Xã 8 - Huyện 35",
+    "code": "XA00349"
+  },
+  {
+    "id": 349,
+    "huyenId": 35,
+    "name": "Xã 9 - Huyện 35",
+    "code": "XA00350"
+  },
+  {
+    "id": 350,
+    "huyenId": 35,
+    "name": "Xã 10 - Huyện 35",
+    "code": "XA00351"
+  },
+  {
+    "id": 351,
+    "huyenId": 36,
+    "name": "Xã 1 - Huyện 36",
+    "code": "XA00352"
+  },
+  {
+    "id": 352,
+    "huyenId": 36,
+    "name": "Xã 2 - Huyện 36",
+    "code": "XA00353"
+  },
+  {
+    "id": 353,
+    "huyenId": 36,
+    "name": "Xã 3 - Huyện 36",
+    "code": "XA00354"
+  },
+  {
+    "id": 354,
+    "huyenId": 36,
+    "name": "Xã 4 - Huyện 36",
+    "code": "XA00355"
+  },
+  {
+    "id": 355,
+    "huyenId": 36,
+    "name": "Xã 5 - Huyện 36",
+    "code": "XA00356"
+  },
+  {
+    "id": 356,
+    "huyenId": 36,
+    "name": "Xã 6 - Huyện 36",
+    "code": "XA00357"
+  },
+  {
+    "id": 357,
+    "huyenId": 36,
+    "name": "Xã 7 - Huyện 36",
+    "code": "XA00358"
+  },
+  {
+    "id": 358,
+    "huyenId": 36,
+    "name": "Xã 8 - Huyện 36",
+    "code": "XA00359"
+  },
+  {
+    "id": 359,
+    "huyenId": 36,
+    "name": "Xã 9 - Huyện 36",
+    "code": "XA00360"
+  },
+  {
+    "id": 360,
+    "huyenId": 36,
+    "name": "Xã 10 - Huyện 36",
+    "code": "XA00361"
+  },
+  {
+    "id": 361,
+    "huyenId": 37,
+    "name": "Xã 1 - Huyện 37",
+    "code": "XA00362"
+  },
+  {
+    "id": 362,
+    "huyenId": 37,
+    "name": "Xã 2 - Huyện 37",
+    "code": "XA00363"
+  },
+  {
+    "id": 363,
+    "huyenId": 37,
+    "name": "Xã 3 - Huyện 37",
+    "code": "XA00364"
+  },
+  {
+    "id": 364,
+    "huyenId": 37,
+    "name": "Xã 4 - Huyện 37",
+    "code": "XA00365"
+  },
+  {
+    "id": 365,
+    "huyenId": 37,
+    "name": "Xã 5 - Huyện 37",
+    "code": "XA00366"
+  },
+  {
+    "id": 366,
+    "huyenId": 37,
+    "name": "Xã 6 - Huyện 37",
+    "code": "XA00367"
+  },
+  {
+    "id": 367,
+    "huyenId": 37,
+    "name": "Xã 7 - Huyện 37",
+    "code": "XA00368"
+  },
+  {
+    "id": 368,
+    "huyenId": 37,
+    "name": "Xã 8 - Huyện 37",
+    "code": "XA00369"
+  },
+  {
+    "id": 369,
+    "huyenId": 37,
+    "name": "Xã 9 - Huyện 37",
+    "code": "XA00370"
+  },
+  {
+    "id": 370,
+    "huyenId": 37,
+    "name": "Xã 10 - Huyện 37",
+    "code": "XA00371"
+  },
+  {
+    "id": 371,
+    "huyenId": 38,
+    "name": "Xã 1 - Huyện 38",
+    "code": "XA00372"
+  },
+  {
+    "id": 372,
+    "huyenId": 38,
+    "name": "Xã 2 - Huyện 38",
+    "code": "XA00373"
+  },
+  {
+    "id": 373,
+    "huyenId": 38,
+    "name": "Xã 3 - Huyện 38",
+    "code": "XA00374"
+  },
+  {
+    "id": 374,
+    "huyenId": 38,
+    "name": "Xã 4 - Huyện 38",
+    "code": "XA00375"
+  },
+  {
+    "id": 375,
+    "huyenId": 38,
+    "name": "Xã 5 - Huyện 38",
+    "code": "XA00376"
+  },
+  {
+    "id": 376,
+    "huyenId": 38,
+    "name": "Xã 6 - Huyện 38",
+    "code": "XA00377"
+  },
+  {
+    "id": 377,
+    "huyenId": 38,
+    "name": "Xã 7 - Huyện 38",
+    "code": "XA00378"
+  },
+  {
+    "id": 378,
+    "huyenId": 38,
+    "name": "Xã 8 - Huyện 38",
+    "code": "XA00379"
+  },
+  {
+    "id": 379,
+    "huyenId": 38,
+    "name": "Xã 9 - Huyện 38",
+    "code": "XA00380"
+  },
+  {
+    "id": 380,
+    "huyenId": 38,
+    "name": "Xã 10 - Huyện 38",
+    "code": "XA00381"
+  },
+  {
+    "id": 381,
+    "huyenId": 39,
+    "name": "Xã 1 - Huyện 39",
+    "code": "XA00382"
+  },
+  {
+    "id": 382,
+    "huyenId": 39,
+    "name": "Xã 2 - Huyện 39",
+    "code": "XA00383"
+  },
+  {
+    "id": 383,
+    "huyenId": 39,
+    "name": "Xã 3 - Huyện 39",
+    "code": "XA00384"
+  },
+  {
+    "id": 384,
+    "huyenId": 39,
+    "name": "Xã 4 - Huyện 39",
+    "code": "XA00385"
+  },
+  {
+    "id": 385,
+    "huyenId": 39,
+    "name": "Xã 5 - Huyện 39",
+    "code": "XA00386"
+  },
+  {
+    "id": 386,
+    "huyenId": 39,
+    "name": "Xã 6 - Huyện 39",
+    "code": "XA00387"
+  },
+  {
+    "id": 387,
+    "huyenId": 39,
+    "name": "Xã 7 - Huyện 39",
+    "code": "XA00388"
+  },
+  {
+    "id": 388,
+    "huyenId": 39,
+    "name": "Xã 8 - Huyện 39",
+    "code": "XA00389"
+  },
+  {
+    "id": 389,
+    "huyenId": 39,
+    "name": "Xã 9 - Huyện 39",
+    "code": "XA00390"
+  },
+  {
+    "id": 390,
+    "huyenId": 39,
+    "name": "Xã 10 - Huyện 39",
+    "code": "XA00391"
+  },
+  {
+    "id": 391,
+    "huyenId": 40,
+    "name": "Xã 1 - Huyện 40",
+    "code": "XA00392"
+  },
+  {
+    "id": 392,
+    "huyenId": 40,
+    "name": "Xã 2 - Huyện 40",
+    "code": "XA00393"
+  },
+  {
+    "id": 393,
+    "huyenId": 40,
+    "name": "Xã 3 - Huyện 40",
+    "code": "XA00394"
+  },
+  {
+    "id": 394,
+    "huyenId": 40,
+    "name": "Xã 4 - Huyện 40",
+    "code": "XA00395"
+  },
+  {
+    "id": 395,
+    "huyenId": 40,
+    "name": "Xã 5 - Huyện 40",
+    "code": "XA00396"
+  },
+  {
+    "id": 396,
+    "huyenId": 40,
+    "name": "Xã 6 - Huyện 40",
+    "code": "XA00397"
+  },
+  {
+    "id": 397,
+    "huyenId": 40,
+    "name": "Xã 7 - Huyện 40",
+    "code": "XA00398"
+  },
+  {
+    "id": 398,
+    "huyenId": 40,
+    "name": "Xã 8 - Huyện 40",
+    "code": "XA00399"
+  },
+  {
+    "id": 399,
+    "huyenId": 40,
+    "name": "Xã 9 - Huyện 40",
+    "code": "XA00400"
+  },
+  {
+    "id": 400,
+    "huyenId": 40,
+    "name": "Xã 10 - Huyện 40",
+    "code": "XA00401"
+  },
+  {
+    "id": 401,
+    "huyenId": 41,
+    "name": "Xã 1 - Huyện 41",
+    "code": "XA00402"
+  },
+  {
+    "id": 402,
+    "huyenId": 41,
+    "name": "Xã 2 - Huyện 41",
+    "code": "XA00403"
+  },
+  {
+    "id": 403,
+    "huyenId": 41,
+    "name": "Xã 3 - Huyện 41",
+    "code": "XA00404"
+  },
+  {
+    "id": 404,
+    "huyenId": 41,
+    "name": "Xã 4 - Huyện 41",
+    "code": "XA00405"
+  },
+  {
+    "id": 405,
+    "huyenId": 41,
+    "name": "Xã 5 - Huyện 41",
+    "code": "XA00406"
+  },
+  {
+    "id": 406,
+    "huyenId": 41,
+    "name": "Xã 6 - Huyện 41",
+    "code": "XA00407"
+  },
+  {
+    "id": 407,
+    "huyenId": 41,
+    "name": "Xã 7 - Huyện 41",
+    "code": "XA00408"
+  },
+  {
+    "id": 408,
+    "huyenId": 41,
+    "name": "Xã 8 - Huyện 41",
+    "code": "XA00409"
+  },
+  {
+    "id": 409,
+    "huyenId": 41,
+    "name": "Xã 9 - Huyện 41",
+    "code": "XA00410"
+  },
+  {
+    "id": 410,
+    "huyenId": 41,
+    "name": "Xã 10 - Huyện 41",
+    "code": "XA00411"
+  },
+  {
+    "id": 411,
+    "huyenId": 42,
+    "name": "Xã 1 - Huyện 42",
+    "code": "XA00412"
+  },
+  {
+    "id": 412,
+    "huyenId": 42,
+    "name": "Xã 2 - Huyện 42",
+    "code": "XA00413"
+  },
+  {
+    "id": 413,
+    "huyenId": 42,
+    "name": "Xã 3 - Huyện 42",
+    "code": "XA00414"
+  },
+  {
+    "id": 414,
+    "huyenId": 42,
+    "name": "Xã 4 - Huyện 42",
+    "code": "XA00415"
+  },
+  {
+    "id": 415,
+    "huyenId": 42,
+    "name": "Xã 5 - Huyện 42",
+    "code": "XA00416"
+  },
+  {
+    "id": 416,
+    "huyenId": 42,
+    "name": "Xã 6 - Huyện 42",
+    "code": "XA00417"
+  },
+  {
+    "id": 417,
+    "huyenId": 42,
+    "name": "Xã 7 - Huyện 42",
+    "code": "XA00418"
+  },
+  {
+    "id": 418,
+    "huyenId": 42,
+    "name": "Xã 8 - Huyện 42",
+    "code": "XA00419"
+  },
+  {
+    "id": 419,
+    "huyenId": 42,
+    "name": "Xã 9 - Huyện 42",
+    "code": "XA00420"
+  },
+  {
+    "id": 420,
+    "huyenId": 42,
+    "name": "Xã 10 - Huyện 42",
+    "code": "XA00421"
+  },
+  {
+    "id": 421,
+    "huyenId": 43,
+    "name": "Xã 1 - Huyện 43",
+    "code": "XA00422"
+  },
+  {
+    "id": 422,
+    "huyenId": 43,
+    "name": "Xã 2 - Huyện 43",
+    "code": "XA00423"
+  },
+  {
+    "id": 423,
+    "huyenId": 43,
+    "name": "Xã 3 - Huyện 43",
+    "code": "XA00424"
+  },
+  {
+    "id": 424,
+    "huyenId": 43,
+    "name": "Xã 4 - Huyện 43",
+    "code": "XA00425"
+  },
+  {
+    "id": 425,
+    "huyenId": 43,
+    "name": "Xã 5 - Huyện 43",
+    "code": "XA00426"
+  },
+  {
+    "id": 426,
+    "huyenId": 43,
+    "name": "Xã 6 - Huyện 43",
+    "code": "XA00427"
+  },
+  {
+    "id": 427,
+    "huyenId": 43,
+    "name": "Xã 7 - Huyện 43",
+    "code": "XA00428"
+  },
+  {
+    "id": 428,
+    "huyenId": 43,
+    "name": "Xã 8 - Huyện 43",
+    "code": "XA00429"
+  },
+  {
+    "id": 429,
+    "huyenId": 43,
+    "name": "Xã 9 - Huyện 43",
+    "code": "XA00430"
+  },
+  {
+    "id": 430,
+    "huyenId": 43,
+    "name": "Xã 10 - Huyện 43",
+    "code": "XA00431"
+  },
+  {
+    "id": 431,
+    "huyenId": 44,
+    "name": "Xã 1 - Huyện 44",
+    "code": "XA00432"
+  },
+  {
+    "id": 432,
+    "huyenId": 44,
+    "name": "Xã 2 - Huyện 44",
+    "code": "XA00433"
+  },
+  {
+    "id": 433,
+    "huyenId": 44,
+    "name": "Xã 3 - Huyện 44",
+    "code": "XA00434"
+  },
+  {
+    "id": 434,
+    "huyenId": 44,
+    "name": "Xã 4 - Huyện 44",
+    "code": "XA00435"
+  },
+  {
+    "id": 435,
+    "huyenId": 44,
+    "name": "Xã 5 - Huyện 44",
+    "code": "XA00436"
+  },
+  {
+    "id": 436,
+    "huyenId": 44,
+    "name": "Xã 6 - Huyện 44",
+    "code": "XA00437"
+  },
+  {
+    "id": 437,
+    "huyenId": 44,
+    "name": "Xã 7 - Huyện 44",
+    "code": "XA00438"
+  },
+  {
+    "id": 438,
+    "huyenId": 44,
+    "name": "Xã 8 - Huyện 44",
+    "code": "XA00439"
+  },
+  {
+    "id": 439,
+    "huyenId": 44,
+    "name": "Xã 9 - Huyện 44",
+    "code": "XA00440"
+  },
+  {
+    "id": 440,
+    "huyenId": 44,
+    "name": "Xã 10 - Huyện 44",
+    "code": "XA00441"
+  },
+  {
+    "id": 441,
+    "huyenId": 45,
+    "name": "Xã 1 - Huyện 45",
+    "code": "XA00442"
+  },
+  {
+    "id": 442,
+    "huyenId": 45,
+    "name": "Xã 2 - Huyện 45",
+    "code": "XA00443"
+  },
+  {
+    "id": 443,
+    "huyenId": 45,
+    "name": "Xã 3 - Huyện 45",
+    "code": "XA00444"
+  },
+  {
+    "id": 444,
+    "huyenId": 45,
+    "name": "Xã 4 - Huyện 45",
+    "code": "XA00445"
+  },
+  {
+    "id": 445,
+    "huyenId": 45,
+    "name": "Xã 5 - Huyện 45",
+    "code": "XA00446"
+  },
+  {
+    "id": 446,
+    "huyenId": 45,
+    "name": "Xã 6 - Huyện 45",
+    "code": "XA00447"
+  },
+  {
+    "id": 447,
+    "huyenId": 45,
+    "name": "Xã 7 - Huyện 45",
+    "code": "XA00448"
+  },
+  {
+    "id": 448,
+    "huyenId": 45,
+    "name": "Xã 8 - Huyện 45",
+    "code": "XA00449"
+  },
+  {
+    "id": 449,
+    "huyenId": 45,
+    "name": "Xã 9 - Huyện 45",
+    "code": "XA00450"
+  },
+  {
+    "id": 450,
+    "huyenId": 45,
+    "name": "Xã 10 - Huyện 45",
+    "code": "XA00451"
+  },
+  {
+    "id": 451,
+    "huyenId": 46,
+    "name": "Xã 1 - Huyện 46",
+    "code": "XA00452"
+  },
+  {
+    "id": 452,
+    "huyenId": 46,
+    "name": "Xã 2 - Huyện 46",
+    "code": "XA00453"
+  },
+  {
+    "id": 453,
+    "huyenId": 46,
+    "name": "Xã 3 - Huyện 46",
+    "code": "XA00454"
+  },
+  {
+    "id": 454,
+    "huyenId": 46,
+    "name": "Xã 4 - Huyện 46",
+    "code": "XA00455"
+  },
+  {
+    "id": 455,
+    "huyenId": 46,
+    "name": "Xã 5 - Huyện 46",
+    "code": "XA00456"
+  },
+  {
+    "id": 456,
+    "huyenId": 46,
+    "name": "Xã 6 - Huyện 46",
+    "code": "XA00457"
+  },
+  {
+    "id": 457,
+    "huyenId": 46,
+    "name": "Xã 7 - Huyện 46",
+    "code": "XA00458"
+  },
+  {
+    "id": 458,
+    "huyenId": 46,
+    "name": "Xã 8 - Huyện 46",
+    "code": "XA00459"
+  },
+  {
+    "id": 459,
+    "huyenId": 46,
+    "name": "Xã 9 - Huyện 46",
+    "code": "XA00460"
+  },
+  {
+    "id": 460,
+    "huyenId": 46,
+    "name": "Xã 10 - Huyện 46",
+    "code": "XA00461"
+  },
+  {
+    "id": 461,
+    "huyenId": 47,
+    "name": "Xã 1 - Huyện 47",
+    "code": "XA00462"
+  },
+  {
+    "id": 462,
+    "huyenId": 47,
+    "name": "Xã 2 - Huyện 47",
+    "code": "XA00463"
+  },
+  {
+    "id": 463,
+    "huyenId": 47,
+    "name": "Xã 3 - Huyện 47",
+    "code": "XA00464"
+  },
+  {
+    "id": 464,
+    "huyenId": 47,
+    "name": "Xã 4 - Huyện 47",
+    "code": "XA00465"
+  },
+  {
+    "id": 465,
+    "huyenId": 47,
+    "name": "Xã 5 - Huyện 47",
+    "code": "XA00466"
+  },
+  {
+    "id": 466,
+    "huyenId": 47,
+    "name": "Xã 6 - Huyện 47",
+    "code": "XA00467"
+  },
+  {
+    "id": 467,
+    "huyenId": 47,
+    "name": "Xã 7 - Huyện 47",
+    "code": "XA00468"
+  },
+  {
+    "id": 468,
+    "huyenId": 47,
+    "name": "Xã 8 - Huyện 47",
+    "code": "XA00469"
+  },
+  {
+    "id": 469,
+    "huyenId": 47,
+    "name": "Xã 9 - Huyện 47",
+    "code": "XA00470"
+  },
+  {
+    "id": 470,
+    "huyenId": 47,
+    "name": "Xã 10 - Huyện 47",
+    "code": "XA00471"
+  },
+  {
+    "id": 471,
+    "huyenId": 48,
+    "name": "Xã 1 - Huyện 48",
+    "code": "XA00472"
+  },
+  {
+    "id": 472,
+    "huyenId": 48,
+    "name": "Xã 2 - Huyện 48",
+    "code": "XA00473"
+  },
+  {
+    "id": 473,
+    "huyenId": 48,
+    "name": "Xã 3 - Huyện 48",
+    "code": "XA00474"
+  },
+  {
+    "id": 474,
+    "huyenId": 48,
+    "name": "Xã 4 - Huyện 48",
+    "code": "XA00475"
+  },
+  {
+    "id": 475,
+    "huyenId": 48,
+    "name": "Xã 5 - Huyện 48",
+    "code": "XA00476"
+  },
+  {
+    "id": 476,
+    "huyenId": 48,
+    "name": "Xã 6 - Huyện 48",
+    "code": "XA00477"
+  },
+  {
+    "id": 477,
+    "huyenId": 48,
+    "name": "Xã 7 - Huyện 48",
+    "code": "XA00478"
+  },
+  {
+    "id": 478,
+    "huyenId": 48,
+    "name": "Xã 8 - Huyện 48",
+    "code": "XA00479"
+  },
+  {
+    "id": 479,
+    "huyenId": 48,
+    "name": "Xã 9 - Huyện 48",
+    "code": "XA00480"
+  },
+  {
+    "id": 480,
+    "huyenId": 48,
+    "name": "Xã 10 - Huyện 48",
+    "code": "XA00481"
+  },
+  {
+    "id": 481,
+    "huyenId": 49,
+    "name": "Xã 1 - Huyện 49",
+    "code": "XA00482"
+  },
+  {
+    "id": 482,
+    "huyenId": 49,
+    "name": "Xã 2 - Huyện 49",
+    "code": "XA00483"
+  },
+  {
+    "id": 483,
+    "huyenId": 49,
+    "name": "Xã 3 - Huyện 49",
+    "code": "XA00484"
+  },
+  {
+    "id": 484,
+    "huyenId": 49,
+    "name": "Xã 4 - Huyện 49",
+    "code": "XA00485"
+  },
+  {
+    "id": 485,
+    "huyenId": 49,
+    "name": "Xã 5 - Huyện 49",
+    "code": "XA00486"
+  },
+  {
+    "id": 486,
+    "huyenId": 49,
+    "name": "Xã 6 - Huyện 49",
+    "code": "XA00487"
+  },
+  {
+    "id": 487,
+    "huyenId": 49,
+    "name": "Xã 7 - Huyện 49",
+    "code": "XA00488"
+  },
+  {
+    "id": 488,
+    "huyenId": 49,
+    "name": "Xã 8 - Huyện 49",
+    "code": "XA00489"
+  },
+  {
+    "id": 489,
+    "huyenId": 49,
+    "name": "Xã 9 - Huyện 49",
+    "code": "XA00490"
+  },
+  {
+    "id": 490,
+    "huyenId": 49,
+    "name": "Xã 10 - Huyện 49",
+    "code": "XA00491"
+  },
+  {
+    "id": 491,
+    "huyenId": 50,
+    "name": "Xã 1 - Huyện 50",
+    "code": "XA00492"
+  },
+  {
+    "id": 492,
+    "huyenId": 50,
+    "name": "Xã 2 - Huyện 50",
+    "code": "XA00493"
+  },
+  {
+    "id": 493,
+    "huyenId": 50,
+    "name": "Xã 3 - Huyện 50",
+    "code": "XA00494"
+  },
+  {
+    "id": 494,
+    "huyenId": 50,
+    "name": "Xã 4 - Huyện 50",
+    "code": "XA00495"
+  },
+  {
+    "id": 495,
+    "huyenId": 50,
+    "name": "Xã 5 - Huyện 50",
+    "code": "XA00496"
+  },
+  {
+    "id": 496,
+    "huyenId": 50,
+    "name": "Xã 6 - Huyện 50",
+    "code": "XA00497"
+  },
+  {
+    "id": 497,
+    "huyenId": 50,
+    "name": "Xã 7 - Huyện 50",
+    "code": "XA00498"
+  },
+  {
+    "id": 498,
+    "huyenId": 50,
+    "name": "Xã 8 - Huyện 50",
+    "code": "XA00499"
+  },
+  {
+    "id": 499,
+    "huyenId": 50,
+    "name": "Xã 9 - Huyện 50",
+    "code": "XA00500"
+  },
+  {
+    "id": 500,
+    "huyenId": 50,
+    "name": "Xã 10 - Huyện 50",
+    "code": "XA00501"
+  },
+  {
+    "id": 501,
+    "huyenId": 51,
+    "name": "Xã 1 - Huyện 51",
+    "code": "XA00502"
+  },
+  {
+    "id": 502,
+    "huyenId": 51,
+    "name": "Xã 2 - Huyện 51",
+    "code": "XA00503"
+  },
+  {
+    "id": 503,
+    "huyenId": 51,
+    "name": "Xã 3 - Huyện 51",
+    "code": "XA00504"
+  },
+  {
+    "id": 504,
+    "huyenId": 51,
+    "name": "Xã 4 - Huyện 51",
+    "code": "XA00505"
+  },
+  {
+    "id": 505,
+    "huyenId": 51,
+    "name": "Xã 5 - Huyện 51",
+    "code": "XA00506"
+  },
+  {
+    "id": 506,
+    "huyenId": 51,
+    "name": "Xã 6 - Huyện 51",
+    "code": "XA00507"
+  },
+  {
+    "id": 507,
+    "huyenId": 51,
+    "name": "Xã 7 - Huyện 51",
+    "code": "XA00508"
+  },
+  {
+    "id": 508,
+    "huyenId": 51,
+    "name": "Xã 8 - Huyện 51",
+    "code": "XA00509"
+  },
+  {
+    "id": 509,
+    "huyenId": 51,
+    "name": "Xã 9 - Huyện 51",
+    "code": "XA00510"
+  },
+  {
+    "id": 510,
+    "huyenId": 51,
+    "name": "Xã 10 - Huyện 51",
+    "code": "XA00511"
+  },
+  {
+    "id": 511,
+    "huyenId": 52,
+    "name": "Xã 1 - Huyện 52",
+    "code": "XA00512"
+  },
+  {
+    "id": 512,
+    "huyenId": 52,
+    "name": "Xã 2 - Huyện 52",
+    "code": "XA00513"
+  },
+  {
+    "id": 513,
+    "huyenId": 52,
+    "name": "Xã 3 - Huyện 52",
+    "code": "XA00514"
+  },
+  {
+    "id": 514,
+    "huyenId": 52,
+    "name": "Xã 4 - Huyện 52",
+    "code": "XA00515"
+  },
+  {
+    "id": 515,
+    "huyenId": 52,
+    "name": "Xã 5 - Huyện 52",
+    "code": "XA00516"
+  },
+  {
+    "id": 516,
+    "huyenId": 52,
+    "name": "Xã 6 - Huyện 52",
+    "code": "XA00517"
+  },
+  {
+    "id": 517,
+    "huyenId": 52,
+    "name": "Xã 7 - Huyện 52",
+    "code": "XA00518"
+  },
+  {
+    "id": 518,
+    "huyenId": 52,
+    "name": "Xã 8 - Huyện 52",
+    "code": "XA00519"
+  },
+  {
+    "id": 519,
+    "huyenId": 52,
+    "name": "Xã 9 - Huyện 52",
+    "code": "XA00520"
+  },
+  {
+    "id": 520,
+    "huyenId": 52,
+    "name": "Xã 10 - Huyện 52",
+    "code": "XA00521"
+  },
+  {
+    "id": 521,
+    "huyenId": 53,
+    "name": "Xã 1 - Huyện 53",
+    "code": "XA00522"
+  },
+  {
+    "id": 522,
+    "huyenId": 53,
+    "name": "Xã 2 - Huyện 53",
+    "code": "XA00523"
+  },
+  {
+    "id": 523,
+    "huyenId": 53,
+    "name": "Xã 3 - Huyện 53",
+    "code": "XA00524"
+  },
+  {
+    "id": 524,
+    "huyenId": 53,
+    "name": "Xã 4 - Huyện 53",
+    "code": "XA00525"
+  },
+  {
+    "id": 525,
+    "huyenId": 53,
+    "name": "Xã 5 - Huyện 53",
+    "code": "XA00526"
+  },
+  {
+    "id": 526,
+    "huyenId": 53,
+    "name": "Xã 6 - Huyện 53",
+    "code": "XA00527"
+  },
+  {
+    "id": 527,
+    "huyenId": 53,
+    "name": "Xã 7 - Huyện 53",
+    "code": "XA00528"
+  },
+  {
+    "id": 528,
+    "huyenId": 53,
+    "name": "Xã 8 - Huyện 53",
+    "code": "XA00529"
+  },
+  {
+    "id": 529,
+    "huyenId": 53,
+    "name": "Xã 9 - Huyện 53",
+    "code": "XA00530"
+  },
+  {
+    "id": 530,
+    "huyenId": 53,
+    "name": "Xã 10 - Huyện 53",
+    "code": "XA00531"
+  },
+  {
+    "id": 531,
+    "huyenId": 54,
+    "name": "Xã 1 - Huyện 54",
+    "code": "XA00532"
+  },
+  {
+    "id": 532,
+    "huyenId": 54,
+    "name": "Xã 2 - Huyện 54",
+    "code": "XA00533"
+  },
+  {
+    "id": 533,
+    "huyenId": 54,
+    "name": "Xã 3 - Huyện 54",
+    "code": "XA00534"
+  },
+  {
+    "id": 534,
+    "huyenId": 54,
+    "name": "Xã 4 - Huyện 54",
+    "code": "XA00535"
+  },
+  {
+    "id": 535,
+    "huyenId": 54,
+    "name": "Xã 5 - Huyện 54",
+    "code": "XA00536"
+  },
+  {
+    "id": 536,
+    "huyenId": 54,
+    "name": "Xã 6 - Huyện 54",
+    "code": "XA00537"
+  },
+  {
+    "id": 537,
+    "huyenId": 54,
+    "name": "Xã 7 - Huyện 54",
+    "code": "XA00538"
+  },
+  {
+    "id": 538,
+    "huyenId": 54,
+    "name": "Xã 8 - Huyện 54",
+    "code": "XA00539"
+  },
+  {
+    "id": 539,
+    "huyenId": 54,
+    "name": "Xã 9 - Huyện 54",
+    "code": "XA00540"
+  },
+  {
+    "id": 540,
+    "huyenId": 54,
+    "name": "Xã 10 - Huyện 54",
+    "code": "XA00541"
+  },
+  {
+    "id": 541,
+    "huyenId": 55,
+    "name": "Xã 1 - Huyện 55",
+    "code": "XA00542"
+  },
+  {
+    "id": 542,
+    "huyenId": 55,
+    "name": "Xã 2 - Huyện 55",
+    "code": "XA00543"
+  },
+  {
+    "id": 543,
+    "huyenId": 55,
+    "name": "Xã 3 - Huyện 55",
+    "code": "XA00544"
+  },
+  {
+    "id": 544,
+    "huyenId": 55,
+    "name": "Xã 4 - Huyện 55",
+    "code": "XA00545"
+  },
+  {
+    "id": 545,
+    "huyenId": 55,
+    "name": "Xã 5 - Huyện 55",
+    "code": "XA00546"
+  },
+  {
+    "id": 546,
+    "huyenId": 55,
+    "name": "Xã 6 - Huyện 55",
+    "code": "XA00547"
+  },
+  {
+    "id": 547,
+    "huyenId": 55,
+    "name": "Xã 7 - Huyện 55",
+    "code": "XA00548"
+  },
+  {
+    "id": 548,
+    "huyenId": 55,
+    "name": "Xã 8 - Huyện 55",
+    "code": "XA00549"
+  },
+  {
+    "id": 549,
+    "huyenId": 55,
+    "name": "Xã 9 - Huyện 55",
+    "code": "XA00550"
+  },
+  {
+    "id": 550,
+    "huyenId": 55,
+    "name": "Xã 10 - Huyện 55",
+    "code": "XA00551"
+  },
+  {
+    "id": 551,
+    "huyenId": 56,
+    "name": "Xã 1 - Huyện 56",
+    "code": "XA00552"
+  },
+  {
+    "id": 552,
+    "huyenId": 56,
+    "name": "Xã 2 - Huyện 56",
+    "code": "XA00553"
+  },
+  {
+    "id": 553,
+    "huyenId": 56,
+    "name": "Xã 3 - Huyện 56",
+    "code": "XA00554"
+  },
+  {
+    "id": 554,
+    "huyenId": 56,
+    "name": "Xã 4 - Huyện 56",
+    "code": "XA00555"
+  },
+  {
+    "id": 555,
+    "huyenId": 56,
+    "name": "Xã 5 - Huyện 56",
+    "code": "XA00556"
+  },
+  {
+    "id": 556,
+    "huyenId": 56,
+    "name": "Xã 6 - Huyện 56",
+    "code": "XA00557"
+  },
+  {
+    "id": 557,
+    "huyenId": 56,
+    "name": "Xã 7 - Huyện 56",
+    "code": "XA00558"
+  },
+  {
+    "id": 558,
+    "huyenId": 56,
+    "name": "Xã 8 - Huyện 56",
+    "code": "XA00559"
+  },
+  {
+    "id": 559,
+    "huyenId": 56,
+    "name": "Xã 9 - Huyện 56",
+    "code": "XA00560"
+  },
+  {
+    "id": 560,
+    "huyenId": 56,
+    "name": "Xã 10 - Huyện 56",
+    "code": "XA00561"
+  },
+  {
+    "id": 561,
+    "huyenId": 57,
+    "name": "Xã 1 - Huyện 57",
+    "code": "XA00562"
+  },
+  {
+    "id": 562,
+    "huyenId": 57,
+    "name": "Xã 2 - Huyện 57",
+    "code": "XA00563"
+  },
+  {
+    "id": 563,
+    "huyenId": 57,
+    "name": "Xã 3 - Huyện 57",
+    "code": "XA00564"
+  },
+  {
+    "id": 564,
+    "huyenId": 57,
+    "name": "Xã 4 - Huyện 57",
+    "code": "XA00565"
+  },
+  {
+    "id": 565,
+    "huyenId": 57,
+    "name": "Xã 5 - Huyện 57",
+    "code": "XA00566"
+  },
+  {
+    "id": 566,
+    "huyenId": 57,
+    "name": "Xã 6 - Huyện 57",
+    "code": "XA00567"
+  },
+  {
+    "id": 567,
+    "huyenId": 57,
+    "name": "Xã 7 - Huyện 57",
+    "code": "XA00568"
+  },
+  {
+    "id": 568,
+    "huyenId": 57,
+    "name": "Xã 8 - Huyện 57",
+    "code": "XA00569"
+  },
+  {
+    "id": 569,
+    "huyenId": 57,
+    "name": "Xã 9 - Huyện 57",
+    "code": "XA00570"
+  },
+  {
+    "id": 570,
+    "huyenId": 57,
+    "name": "Xã 10 - Huyện 57",
+    "code": "XA00571"
+  },
+  {
+    "id": 571,
+    "huyenId": 58,
+    "name": "Xã 1 - Huyện 58",
+    "code": "XA00572"
+  },
+  {
+    "id": 572,
+    "huyenId": 58,
+    "name": "Xã 2 - Huyện 58",
+    "code": "XA00573"
+  },
+  {
+    "id": 573,
+    "huyenId": 58,
+    "name": "Xã 3 - Huyện 58",
+    "code": "XA00574"
+  },
+  {
+    "id": 574,
+    "huyenId": 58,
+    "name": "Xã 4 - Huyện 58",
+    "code": "XA00575"
+  },
+  {
+    "id": 575,
+    "huyenId": 58,
+    "name": "Xã 5 - Huyện 58",
+    "code": "XA00576"
+  },
+  {
+    "id": 576,
+    "huyenId": 58,
+    "name": "Xã 6 - Huyện 58",
+    "code": "XA00577"
+  },
+  {
+    "id": 577,
+    "huyenId": 58,
+    "name": "Xã 7 - Huyện 58",
+    "code": "XA00578"
+  },
+  {
+    "id": 578,
+    "huyenId": 58,
+    "name": "Xã 8 - Huyện 58",
+    "code": "XA00579"
+  },
+  {
+    "id": 579,
+    "huyenId": 58,
+    "name": "Xã 9 - Huyện 58",
+    "code": "XA00580"
+  },
+  {
+    "id": 580,
+    "huyenId": 58,
+    "name": "Xã 10 - Huyện 58",
+    "code": "XA00581"
+  },
+  {
+    "id": 581,
+    "huyenId": 59,
+    "name": "Xã 1 - Huyện 59",
+    "code": "XA00582"
+  },
+  {
+    "id": 582,
+    "huyenId": 59,
+    "name": "Xã 2 - Huyện 59",
+    "code": "XA00583"
+  },
+  {
+    "id": 583,
+    "huyenId": 59,
+    "name": "Xã 3 - Huyện 59",
+    "code": "XA00584"
+  },
+  {
+    "id": 584,
+    "huyenId": 59,
+    "name": "Xã 4 - Huyện 59",
+    "code": "XA00585"
+  },
+  {
+    "id": 585,
+    "huyenId": 59,
+    "name": "Xã 5 - Huyện 59",
+    "code": "XA00586"
+  },
+  {
+    "id": 586,
+    "huyenId": 59,
+    "name": "Xã 6 - Huyện 59",
+    "code": "XA00587"
+  },
+  {
+    "id": 587,
+    "huyenId": 59,
+    "name": "Xã 7 - Huyện 59",
+    "code": "XA00588"
+  },
+  {
+    "id": 588,
+    "huyenId": 59,
+    "name": "Xã 8 - Huyện 59",
+    "code": "XA00589"
+  },
+  {
+    "id": 589,
+    "huyenId": 59,
+    "name": "Xã 9 - Huyện 59",
+    "code": "XA00590"
+  },
+  {
+    "id": 590,
+    "huyenId": 59,
+    "name": "Xã 10 - Huyện 59",
+    "code": "XA00591"
+  },
+  {
+    "id": 591,
+    "huyenId": 60,
+    "name": "Xã 1 - Huyện 60",
+    "code": "XA00592"
+  },
+  {
+    "id": 592,
+    "huyenId": 60,
+    "name": "Xã 2 - Huyện 60",
+    "code": "XA00593"
+  },
+  {
+    "id": 593,
+    "huyenId": 60,
+    "name": "Xã 3 - Huyện 60",
+    "code": "XA00594"
+  },
+  {
+    "id": 594,
+    "huyenId": 60,
+    "name": "Xã 4 - Huyện 60",
+    "code": "XA00595"
+  },
+  {
+    "id": 595,
+    "huyenId": 60,
+    "name": "Xã 5 - Huyện 60",
+    "code": "XA00596"
+  },
+  {
+    "id": 596,
+    "huyenId": 60,
+    "name": "Xã 6 - Huyện 60",
+    "code": "XA00597"
+  },
+  {
+    "id": 597,
+    "huyenId": 60,
+    "name": "Xã 7 - Huyện 60",
+    "code": "XA00598"
+  },
+  {
+    "id": 598,
+    "huyenId": 60,
+    "name": "Xã 8 - Huyện 60",
+    "code": "XA00599"
+  },
+  {
+    "id": 599,
+    "huyenId": 60,
+    "name": "Xã 9 - Huyện 60",
+    "code": "XA00600"
+  },
+  {
+    "id": 600,
+    "huyenId": 60,
+    "name": "Xã 10 - Huyện 60",
+    "code": "XA00601"
+  },
+  {
+    "id": 601,
+    "huyenId": 61,
+    "name": "Xã 1 - Huyện 61",
+    "code": "XA00602"
+  },
+  {
+    "id": 602,
+    "huyenId": 61,
+    "name": "Xã 2 - Huyện 61",
+    "code": "XA00603"
+  },
+  {
+    "id": 603,
+    "huyenId": 61,
+    "name": "Xã 3 - Huyện 61",
+    "code": "XA00604"
+  },
+  {
+    "id": 604,
+    "huyenId": 61,
+    "name": "Xã 4 - Huyện 61",
+    "code": "XA00605"
+  },
+  {
+    "id": 605,
+    "huyenId": 61,
+    "name": "Xã 5 - Huyện 61",
+    "code": "XA00606"
+  },
+  {
+    "id": 606,
+    "huyenId": 61,
+    "name": "Xã 6 - Huyện 61",
+    "code": "XA00607"
+  },
+  {
+    "id": 607,
+    "huyenId": 61,
+    "name": "Xã 7 - Huyện 61",
+    "code": "XA00608"
+  },
+  {
+    "id": 608,
+    "huyenId": 61,
+    "name": "Xã 8 - Huyện 61",
+    "code": "XA00609"
+  },
+  {
+    "id": 609,
+    "huyenId": 61,
+    "name": "Xã 9 - Huyện 61",
+    "code": "XA00610"
+  },
+  {
+    "id": 610,
+    "huyenId": 61,
+    "name": "Xã 10 - Huyện 61",
+    "code": "XA00611"
+  },
+  {
+    "id": 611,
+    "huyenId": 62,
+    "name": "Xã 1 - Huyện 62",
+    "code": "XA00612"
+  },
+  {
+    "id": 612,
+    "huyenId": 62,
+    "name": "Xã 2 - Huyện 62",
+    "code": "XA00613"
+  },
+  {
+    "id": 613,
+    "huyenId": 62,
+    "name": "Xã 3 - Huyện 62",
+    "code": "XA00614"
+  },
+  {
+    "id": 614,
+    "huyenId": 62,
+    "name": "Xã 4 - Huyện 62",
+    "code": "XA00615"
+  },
+  {
+    "id": 615,
+    "huyenId": 62,
+    "name": "Xã 5 - Huyện 62",
+    "code": "XA00616"
+  },
+  {
+    "id": 616,
+    "huyenId": 62,
+    "name": "Xã 6 - Huyện 62",
+    "code": "XA00617"
+  },
+  {
+    "id": 617,
+    "huyenId": 62,
+    "name": "Xã 7 - Huyện 62",
+    "code": "XA00618"
+  },
+  {
+    "id": 618,
+    "huyenId": 62,
+    "name": "Xã 8 - Huyện 62",
+    "code": "XA00619"
+  },
+  {
+    "id": 619,
+    "huyenId": 62,
+    "name": "Xã 9 - Huyện 62",
+    "code": "XA00620"
+  },
+  {
+    "id": 620,
+    "huyenId": 62,
+    "name": "Xã 10 - Huyện 62",
+    "code": "XA00621"
+  },
+  {
+    "id": 621,
+    "huyenId": 63,
+    "name": "Xã 1 - Huyện 63",
+    "code": "XA00622"
+  },
+  {
+    "id": 622,
+    "huyenId": 63,
+    "name": "Xã 2 - Huyện 63",
+    "code": "XA00623"
+  },
+  {
+    "id": 623,
+    "huyenId": 63,
+    "name": "Xã 3 - Huyện 63",
+    "code": "XA00624"
+  },
+  {
+    "id": 624,
+    "huyenId": 63,
+    "name": "Xã 4 - Huyện 63",
+    "code": "XA00625"
+  },
+  {
+    "id": 625,
+    "huyenId": 63,
+    "name": "Xã 5 - Huyện 63",
+    "code": "XA00626"
+  },
+  {
+    "id": 626,
+    "huyenId": 63,
+    "name": "Xã 6 - Huyện 63",
+    "code": "XA00627"
+  },
+  {
+    "id": 627,
+    "huyenId": 63,
+    "name": "Xã 7 - Huyện 63",
+    "code": "XA00628"
+  },
+  {
+    "id": 628,
+    "huyenId": 63,
+    "name": "Xã 8 - Huyện 63",
+    "code": "XA00629"
+  },
+  {
+    "id": 629,
+    "huyenId": 63,
+    "name": "Xã 9 - Huyện 63",
+    "code": "XA00630"
+  },
+  {
+    "id": 630,
+    "huyenId": 63,
+    "name": "Xã 10 - Huyện 63",
+    "code": "XA00631"
+  },
+  {
+    "id": 631,
+    "huyenId": 64,
+    "name": "Xã 1 - Huyện 64",
+    "code": "XA00632"
+  },
+  {
+    "id": 632,
+    "huyenId": 64,
+    "name": "Xã 2 - Huyện 64",
+    "code": "XA00633"
+  },
+  {
+    "id": 633,
+    "huyenId": 64,
+    "name": "Xã 3 - Huyện 64",
+    "code": "XA00634"
+  },
+  {
+    "id": 634,
+    "huyenId": 64,
+    "name": "Xã 4 - Huyện 64",
+    "code": "XA00635"
+  },
+  {
+    "id": 635,
+    "huyenId": 64,
+    "name": "Xã 5 - Huyện 64",
+    "code": "XA00636"
+  },
+  {
+    "id": 636,
+    "huyenId": 64,
+    "name": "Xã 6 - Huyện 64",
+    "code": "XA00637"
+  },
+  {
+    "id": 637,
+    "huyenId": 64,
+    "name": "Xã 7 - Huyện 64",
+    "code": "XA00638"
+  },
+  {
+    "id": 638,
+    "huyenId": 64,
+    "name": "Xã 8 - Huyện 64",
+    "code": "XA00639"
+  },
+  {
+    "id": 639,
+    "huyenId": 64,
+    "name": "Xã 9 - Huyện 64",
+    "code": "XA00640"
+  },
+  {
+    "id": 640,
+    "huyenId": 64,
+    "name": "Xã 10 - Huyện 64",
+    "code": "XA00641"
+  },
+  {
+    "id": 641,
+    "huyenId": 65,
+    "name": "Xã 1 - Huyện 65",
+    "code": "XA00642"
+  },
+  {
+    "id": 642,
+    "huyenId": 65,
+    "name": "Xã 2 - Huyện 65",
+    "code": "XA00643"
+  },
+  {
+    "id": 643,
+    "huyenId": 65,
+    "name": "Xã 3 - Huyện 65",
+    "code": "XA00644"
+  },
+  {
+    "id": 644,
+    "huyenId": 65,
+    "name": "Xã 4 - Huyện 65",
+    "code": "XA00645"
+  },
+  {
+    "id": 645,
+    "huyenId": 65,
+    "name": "Xã 5 - Huyện 65",
+    "code": "XA00646"
+  },
+  {
+    "id": 646,
+    "huyenId": 65,
+    "name": "Xã 6 - Huyện 65",
+    "code": "XA00647"
+  },
+  {
+    "id": 647,
+    "huyenId": 65,
+    "name": "Xã 7 - Huyện 65",
+    "code": "XA00648"
+  },
+  {
+    "id": 648,
+    "huyenId": 65,
+    "name": "Xã 8 - Huyện 65",
+    "code": "XA00649"
+  },
+  {
+    "id": 649,
+    "huyenId": 65,
+    "name": "Xã 9 - Huyện 65",
+    "code": "XA00650"
+  },
+  {
+    "id": 650,
+    "huyenId": 65,
+    "name": "Xã 10 - Huyện 65",
+    "code": "XA00651"
+  },
+  {
+    "id": 651,
+    "huyenId": 66,
+    "name": "Xã 1 - Huyện 66",
+    "code": "XA00652"
+  },
+  {
+    "id": 652,
+    "huyenId": 66,
+    "name": "Xã 2 - Huyện 66",
+    "code": "XA00653"
+  },
+  {
+    "id": 653,
+    "huyenId": 66,
+    "name": "Xã 3 - Huyện 66",
+    "code": "XA00654"
+  },
+  {
+    "id": 654,
+    "huyenId": 66,
+    "name": "Xã 4 - Huyện 66",
+    "code": "XA00655"
+  },
+  {
+    "id": 655,
+    "huyenId": 66,
+    "name": "Xã 5 - Huyện 66",
+    "code": "XA00656"
+  },
+  {
+    "id": 656,
+    "huyenId": 66,
+    "name": "Xã 6 - Huyện 66",
+    "code": "XA00657"
+  },
+  {
+    "id": 657,
+    "huyenId": 66,
+    "name": "Xã 7 - Huyện 66",
+    "code": "XA00658"
+  },
+  {
+    "id": 658,
+    "huyenId": 66,
+    "name": "Xã 8 - Huyện 66",
+    "code": "XA00659"
+  },
+  {
+    "id": 659,
+    "huyenId": 66,
+    "name": "Xã 9 - Huyện 66",
+    "code": "XA00660"
+  },
+  {
+    "id": 660,
+    "huyenId": 66,
+    "name": "Xã 10 - Huyện 66",
+    "code": "XA00661"
+  },
+  {
+    "id": 661,
+    "huyenId": 67,
+    "name": "Xã 1 - Huyện 67",
+    "code": "XA00662"
+  },
+  {
+    "id": 662,
+    "huyenId": 67,
+    "name": "Xã 2 - Huyện 67",
+    "code": "XA00663"
+  },
+  {
+    "id": 663,
+    "huyenId": 67,
+    "name": "Xã 3 - Huyện 67",
+    "code": "XA00664"
+  },
+  {
+    "id": 664,
+    "huyenId": 67,
+    "name": "Xã 4 - Huyện 67",
+    "code": "XA00665"
+  },
+  {
+    "id": 665,
+    "huyenId": 67,
+    "name": "Xã 5 - Huyện 67",
+    "code": "XA00666"
+  },
+  {
+    "id": 666,
+    "huyenId": 67,
+    "name": "Xã 6 - Huyện 67",
+    "code": "XA00667"
+  },
+  {
+    "id": 667,
+    "huyenId": 67,
+    "name": "Xã 7 - Huyện 67",
+    "code": "XA00668"
+  },
+  {
+    "id": 668,
+    "huyenId": 67,
+    "name": "Xã 8 - Huyện 67",
+    "code": "XA00669"
+  },
+  {
+    "id": 669,
+    "huyenId": 67,
+    "name": "Xã 9 - Huyện 67",
+    "code": "XA00670"
+  },
+  {
+    "id": 670,
+    "huyenId": 67,
+    "name": "Xã 10 - Huyện 67",
+    "code": "XA00671"
+  },
+  {
+    "id": 671,
+    "huyenId": 68,
+    "name": "Xã 1 - Huyện 68",
+    "code": "XA00672"
+  },
+  {
+    "id": 672,
+    "huyenId": 68,
+    "name": "Xã 2 - Huyện 68",
+    "code": "XA00673"
+  },
+  {
+    "id": 673,
+    "huyenId": 68,
+    "name": "Xã 3 - Huyện 68",
+    "code": "XA00674"
+  },
+  {
+    "id": 674,
+    "huyenId": 68,
+    "name": "Xã 4 - Huyện 68",
+    "code": "XA00675"
+  },
+  {
+    "id": 675,
+    "huyenId": 68,
+    "name": "Xã 5 - Huyện 68",
+    "code": "XA00676"
+  },
+  {
+    "id": 676,
+    "huyenId": 68,
+    "name": "Xã 6 - Huyện 68",
+    "code": "XA00677"
+  },
+  {
+    "id": 677,
+    "huyenId": 68,
+    "name": "Xã 7 - Huyện 68",
+    "code": "XA00678"
+  },
+  {
+    "id": 678,
+    "huyenId": 68,
+    "name": "Xã 8 - Huyện 68",
+    "code": "XA00679"
+  },
+  {
+    "id": 679,
+    "huyenId": 68,
+    "name": "Xã 9 - Huyện 68",
+    "code": "XA00680"
+  },
+  {
+    "id": 680,
+    "huyenId": 68,
+    "name": "Xã 10 - Huyện 68",
+    "code": "XA00681"
+  },
+  {
+    "id": 681,
+    "huyenId": 69,
+    "name": "Xã 1 - Huyện 69",
+    "code": "XA00682"
+  },
+  {
+    "id": 682,
+    "huyenId": 69,
+    "name": "Xã 2 - Huyện 69",
+    "code": "XA00683"
+  },
+  {
+    "id": 683,
+    "huyenId": 69,
+    "name": "Xã 3 - Huyện 69",
+    "code": "XA00684"
+  },
+  {
+    "id": 684,
+    "huyenId": 69,
+    "name": "Xã 4 - Huyện 69",
+    "code": "XA00685"
+  },
+  {
+    "id": 685,
+    "huyenId": 69,
+    "name": "Xã 5 - Huyện 69",
+    "code": "XA00686"
+  },
+  {
+    "id": 686,
+    "huyenId": 69,
+    "name": "Xã 6 - Huyện 69",
+    "code": "XA00687"
+  },
+  {
+    "id": 687,
+    "huyenId": 69,
+    "name": "Xã 7 - Huyện 69",
+    "code": "XA00688"
+  },
+  {
+    "id": 688,
+    "huyenId": 69,
+    "name": "Xã 8 - Huyện 69",
+    "code": "XA00689"
+  },
+  {
+    "id": 689,
+    "huyenId": 69,
+    "name": "Xã 9 - Huyện 69",
+    "code": "XA00690"
+  },
+  {
+    "id": 690,
+    "huyenId": 69,
+    "name": "Xã 10 - Huyện 69",
+    "code": "XA00691"
+  },
+  {
+    "id": 691,
+    "huyenId": 70,
+    "name": "Xã 1 - Huyện 70",
+    "code": "XA00692"
+  },
+  {
+    "id": 692,
+    "huyenId": 70,
+    "name": "Xã 2 - Huyện 70",
+    "code": "XA00693"
+  },
+  {
+    "id": 693,
+    "huyenId": 70,
+    "name": "Xã 3 - Huyện 70",
+    "code": "XA00694"
+  },
+  {
+    "id": 694,
+    "huyenId": 70,
+    "name": "Xã 4 - Huyện 70",
+    "code": "XA00695"
+  },
+  {
+    "id": 695,
+    "huyenId": 70,
+    "name": "Xã 5 - Huyện 70",
+    "code": "XA00696"
+  },
+  {
+    "id": 696,
+    "huyenId": 70,
+    "name": "Xã 6 - Huyện 70",
+    "code": "XA00697"
+  },
+  {
+    "id": 697,
+    "huyenId": 70,
+    "name": "Xã 7 - Huyện 70",
+    "code": "XA00698"
+  },
+  {
+    "id": 698,
+    "huyenId": 70,
+    "name": "Xã 8 - Huyện 70",
+    "code": "XA00699"
+  },
+  {
+    "id": 699,
+    "huyenId": 70,
+    "name": "Xã 9 - Huyện 70",
+    "code": "XA00700"
+  },
+  {
+    "id": 700,
+    "huyenId": 70,
+    "name": "Xã 10 - Huyện 70",
+    "code": "XA00701"
+  },
+  {
+    "id": 701,
+    "huyenId": 71,
+    "name": "Xã 1 - Huyện 71",
+    "code": "XA00702"
+  },
+  {
+    "id": 702,
+    "huyenId": 71,
+    "name": "Xã 2 - Huyện 71",
+    "code": "XA00703"
+  },
+  {
+    "id": 703,
+    "huyenId": 71,
+    "name": "Xã 3 - Huyện 71",
+    "code": "XA00704"
+  },
+  {
+    "id": 704,
+    "huyenId": 71,
+    "name": "Xã 4 - Huyện 71",
+    "code": "XA00705"
+  },
+  {
+    "id": 705,
+    "huyenId": 71,
+    "name": "Xã 5 - Huyện 71",
+    "code": "XA00706"
+  },
+  {
+    "id": 706,
+    "huyenId": 71,
+    "name": "Xã 6 - Huyện 71",
+    "code": "XA00707"
+  },
+  {
+    "id": 707,
+    "huyenId": 71,
+    "name": "Xã 7 - Huyện 71",
+    "code": "XA00708"
+  },
+  {
+    "id": 708,
+    "huyenId": 71,
+    "name": "Xã 8 - Huyện 71",
+    "code": "XA00709"
+  },
+  {
+    "id": 709,
+    "huyenId": 71,
+    "name": "Xã 9 - Huyện 71",
+    "code": "XA00710"
+  },
+  {
+    "id": 710,
+    "huyenId": 71,
+    "name": "Xã 10 - Huyện 71",
+    "code": "XA00711"
+  },
+  {
+    "id": 711,
+    "huyenId": 72,
+    "name": "Xã 1 - Huyện 72",
+    "code": "XA00712"
+  },
+  {
+    "id": 712,
+    "huyenId": 72,
+    "name": "Xã 2 - Huyện 72",
+    "code": "XA00713"
+  },
+  {
+    "id": 713,
+    "huyenId": 72,
+    "name": "Xã 3 - Huyện 72",
+    "code": "XA00714"
+  },
+  {
+    "id": 714,
+    "huyenId": 72,
+    "name": "Xã 4 - Huyện 72",
+    "code": "XA00715"
+  },
+  {
+    "id": 715,
+    "huyenId": 72,
+    "name": "Xã 5 - Huyện 72",
+    "code": "XA00716"
+  },
+  {
+    "id": 716,
+    "huyenId": 72,
+    "name": "Xã 6 - Huyện 72",
+    "code": "XA00717"
+  },
+  {
+    "id": 717,
+    "huyenId": 72,
+    "name": "Xã 7 - Huyện 72",
+    "code": "XA00718"
+  },
+  {
+    "id": 718,
+    "huyenId": 72,
+    "name": "Xã 8 - Huyện 72",
+    "code": "XA00719"
+  },
+  {
+    "id": 719,
+    "huyenId": 72,
+    "name": "Xã 9 - Huyện 72",
+    "code": "XA00720"
+  },
+  {
+    "id": 720,
+    "huyenId": 72,
+    "name": "Xã 10 - Huyện 72",
+    "code": "XA00721"
+  },
+  {
+    "id": 721,
+    "huyenId": 73,
+    "name": "Xã 1 - Huyện 73",
+    "code": "XA00722"
+  },
+  {
+    "id": 722,
+    "huyenId": 73,
+    "name": "Xã 2 - Huyện 73",
+    "code": "XA00723"
+  },
+  {
+    "id": 723,
+    "huyenId": 73,
+    "name": "Xã 3 - Huyện 73",
+    "code": "XA00724"
+  },
+  {
+    "id": 724,
+    "huyenId": 73,
+    "name": "Xã 4 - Huyện 73",
+    "code": "XA00725"
+  },
+  {
+    "id": 725,
+    "huyenId": 73,
+    "name": "Xã 5 - Huyện 73",
+    "code": "XA00726"
+  },
+  {
+    "id": 726,
+    "huyenId": 73,
+    "name": "Xã 6 - Huyện 73",
+    "code": "XA00727"
+  },
+  {
+    "id": 727,
+    "huyenId": 73,
+    "name": "Xã 7 - Huyện 73",
+    "code": "XA00728"
+  },
+  {
+    "id": 728,
+    "huyenId": 73,
+    "name": "Xã 8 - Huyện 73",
+    "code": "XA00729"
+  },
+  {
+    "id": 729,
+    "huyenId": 73,
+    "name": "Xã 9 - Huyện 73",
+    "code": "XA00730"
+  },
+  {
+    "id": 730,
+    "huyenId": 73,
+    "name": "Xã 10 - Huyện 73",
+    "code": "XA00731"
+  },
+  {
+    "id": 731,
+    "huyenId": 74,
+    "name": "Xã 1 - Huyện 74",
+    "code": "XA00732"
+  },
+  {
+    "id": 732,
+    "huyenId": 74,
+    "name": "Xã 2 - Huyện 74",
+    "code": "XA00733"
+  },
+  {
+    "id": 733,
+    "huyenId": 74,
+    "name": "Xã 3 - Huyện 74",
+    "code": "XA00734"
+  },
+  {
+    "id": 734,
+    "huyenId": 74,
+    "name": "Xã 4 - Huyện 74",
+    "code": "XA00735"
+  },
+  {
+    "id": 735,
+    "huyenId": 74,
+    "name": "Xã 5 - Huyện 74",
+    "code": "XA00736"
+  },
+  {
+    "id": 736,
+    "huyenId": 74,
+    "name": "Xã 6 - Huyện 74",
+    "code": "XA00737"
+  },
+  {
+    "id": 737,
+    "huyenId": 74,
+    "name": "Xã 7 - Huyện 74",
+    "code": "XA00738"
+  },
+  {
+    "id": 738,
+    "huyenId": 74,
+    "name": "Xã 8 - Huyện 74",
+    "code": "XA00739"
+  },
+  {
+    "id": 739,
+    "huyenId": 74,
+    "name": "Xã 9 - Huyện 74",
+    "code": "XA00740"
+  },
+  {
+    "id": 740,
+    "huyenId": 74,
+    "name": "Xã 10 - Huyện 74",
+    "code": "XA00741"
+  },
+  {
+    "id": 741,
+    "huyenId": 75,
+    "name": "Xã 1 - Huyện 75",
+    "code": "XA00742"
+  },
+  {
+    "id": 742,
+    "huyenId": 75,
+    "name": "Xã 2 - Huyện 75",
+    "code": "XA00743"
+  },
+  {
+    "id": 743,
+    "huyenId": 75,
+    "name": "Xã 3 - Huyện 75",
+    "code": "XA00744"
+  },
+  {
+    "id": 744,
+    "huyenId": 75,
+    "name": "Xã 4 - Huyện 75",
+    "code": "XA00745"
+  },
+  {
+    "id": 745,
+    "huyenId": 75,
+    "name": "Xã 5 - Huyện 75",
+    "code": "XA00746"
+  },
+  {
+    "id": 746,
+    "huyenId": 75,
+    "name": "Xã 6 - Huyện 75",
+    "code": "XA00747"
+  },
+  {
+    "id": 747,
+    "huyenId": 75,
+    "name": "Xã 7 - Huyện 75",
+    "code": "XA00748"
+  },
+  {
+    "id": 748,
+    "huyenId": 75,
+    "name": "Xã 8 - Huyện 75",
+    "code": "XA00749"
+  },
+  {
+    "id": 749,
+    "huyenId": 75,
+    "name": "Xã 9 - Huyện 75",
+    "code": "XA00750"
+  },
+  {
+    "id": 750,
+    "huyenId": 75,
+    "name": "Xã 10 - Huyện 75",
+    "code": "XA00751"
+  },
+  {
+    "id": 751,
+    "huyenId": 76,
+    "name": "Xã 1 - Huyện 76",
+    "code": "XA00752"
+  },
+  {
+    "id": 752,
+    "huyenId": 76,
+    "name": "Xã 2 - Huyện 76",
+    "code": "XA00753"
+  },
+  {
+    "id": 753,
+    "huyenId": 76,
+    "name": "Xã 3 - Huyện 76",
+    "code": "XA00754"
+  },
+  {
+    "id": 754,
+    "huyenId": 76,
+    "name": "Xã 4 - Huyện 76",
+    "code": "XA00755"
+  },
+  {
+    "id": 755,
+    "huyenId": 76,
+    "name": "Xã 5 - Huyện 76",
+    "code": "XA00756"
+  },
+  {
+    "id": 756,
+    "huyenId": 76,
+    "name": "Xã 6 - Huyện 76",
+    "code": "XA00757"
+  },
+  {
+    "id": 757,
+    "huyenId": 76,
+    "name": "Xã 7 - Huyện 76",
+    "code": "XA00758"
+  },
+  {
+    "id": 758,
+    "huyenId": 76,
+    "name": "Xã 8 - Huyện 76",
+    "code": "XA00759"
+  },
+  {
+    "id": 759,
+    "huyenId": 76,
+    "name": "Xã 9 - Huyện 76",
+    "code": "XA00760"
+  },
+  {
+    "id": 760,
+    "huyenId": 76,
+    "name": "Xã 10 - Huyện 76",
+    "code": "XA00761"
+  },
+  {
+    "id": 761,
+    "huyenId": 77,
+    "name": "Xã 1 - Huyện 77",
+    "code": "XA00762"
+  },
+  {
+    "id": 762,
+    "huyenId": 77,
+    "name": "Xã 2 - Huyện 77",
+    "code": "XA00763"
+  },
+  {
+    "id": 763,
+    "huyenId": 77,
+    "name": "Xã 3 - Huyện 77",
+    "code": "XA00764"
+  },
+  {
+    "id": 764,
+    "huyenId": 77,
+    "name": "Xã 4 - Huyện 77",
+    "code": "XA00765"
+  },
+  {
+    "id": 765,
+    "huyenId": 77,
+    "name": "Xã 5 - Huyện 77",
+    "code": "XA00766"
+  },
+  {
+    "id": 766,
+    "huyenId": 77,
+    "name": "Xã 6 - Huyện 77",
+    "code": "XA00767"
+  },
+  {
+    "id": 767,
+    "huyenId": 77,
+    "name": "Xã 7 - Huyện 77",
+    "code": "XA00768"
+  },
+  {
+    "id": 768,
+    "huyenId": 77,
+    "name": "Xã 8 - Huyện 77",
+    "code": "XA00769"
+  },
+  {
+    "id": 769,
+    "huyenId": 77,
+    "name": "Xã 9 - Huyện 77",
+    "code": "XA00770"
+  },
+  {
+    "id": 770,
+    "huyenId": 77,
+    "name": "Xã 10 - Huyện 77",
+    "code": "XA00771"
+  },
+  {
+    "id": 771,
+    "huyenId": 78,
+    "name": "Xã 1 - Huyện 78",
+    "code": "XA00772"
+  },
+  {
+    "id": 772,
+    "huyenId": 78,
+    "name": "Xã 2 - Huyện 78",
+    "code": "XA00773"
+  },
+  {
+    "id": 773,
+    "huyenId": 78,
+    "name": "Xã 3 - Huyện 78",
+    "code": "XA00774"
+  },
+  {
+    "id": 774,
+    "huyenId": 78,
+    "name": "Xã 4 - Huyện 78",
+    "code": "XA00775"
+  },
+  {
+    "id": 775,
+    "huyenId": 78,
+    "name": "Xã 5 - Huyện 78",
+    "code": "XA00776"
+  },
+  {
+    "id": 776,
+    "huyenId": 78,
+    "name": "Xã 6 - Huyện 78",
+    "code": "XA00777"
+  },
+  {
+    "id": 777,
+    "huyenId": 78,
+    "name": "Xã 7 - Huyện 78",
+    "code": "XA00778"
+  },
+  {
+    "id": 778,
+    "huyenId": 78,
+    "name": "Xã 8 - Huyện 78",
+    "code": "XA00779"
+  },
+  {
+    "id": 779,
+    "huyenId": 78,
+    "name": "Xã 9 - Huyện 78",
+    "code": "XA00780"
+  },
+  {
+    "id": 780,
+    "huyenId": 78,
+    "name": "Xã 10 - Huyện 78",
+    "code": "XA00781"
+  },
+  {
+    "id": 781,
+    "huyenId": 79,
+    "name": "Xã 1 - Huyện 79",
+    "code": "XA00782"
+  },
+  {
+    "id": 782,
+    "huyenId": 79,
+    "name": "Xã 2 - Huyện 79",
+    "code": "XA00783"
+  },
+  {
+    "id": 783,
+    "huyenId": 79,
+    "name": "Xã 3 - Huyện 79",
+    "code": "XA00784"
+  },
+  {
+    "id": 784,
+    "huyenId": 79,
+    "name": "Xã 4 - Huyện 79",
+    "code": "XA00785"
+  },
+  {
+    "id": 785,
+    "huyenId": 79,
+    "name": "Xã 5 - Huyện 79",
+    "code": "XA00786"
+  },
+  {
+    "id": 786,
+    "huyenId": 79,
+    "name": "Xã 6 - Huyện 79",
+    "code": "XA00787"
+  },
+  {
+    "id": 787,
+    "huyenId": 79,
+    "name": "Xã 7 - Huyện 79",
+    "code": "XA00788"
+  },
+  {
+    "id": 788,
+    "huyenId": 79,
+    "name": "Xã 8 - Huyện 79",
+    "code": "XA00789"
+  },
+  {
+    "id": 789,
+    "huyenId": 79,
+    "name": "Xã 9 - Huyện 79",
+    "code": "XA00790"
+  },
+  {
+    "id": 790,
+    "huyenId": 79,
+    "name": "Xã 10 - Huyện 79",
+    "code": "XA00791"
+  },
+  {
+    "id": 791,
+    "huyenId": 80,
+    "name": "Xã 1 - Huyện 80",
+    "code": "XA00792"
+  },
+  {
+    "id": 792,
+    "huyenId": 80,
+    "name": "Xã 2 - Huyện 80",
+    "code": "XA00793"
+  },
+  {
+    "id": 793,
+    "huyenId": 80,
+    "name": "Xã 3 - Huyện 80",
+    "code": "XA00794"
+  },
+  {
+    "id": 794,
+    "huyenId": 80,
+    "name": "Xã 4 - Huyện 80",
+    "code": "XA00795"
+  },
+  {
+    "id": 795,
+    "huyenId": 80,
+    "name": "Xã 5 - Huyện 80",
+    "code": "XA00796"
+  },
+  {
+    "id": 796,
+    "huyenId": 80,
+    "name": "Xã 6 - Huyện 80",
+    "code": "XA00797"
+  },
+  {
+    "id": 797,
+    "huyenId": 80,
+    "name": "Xã 7 - Huyện 80",
+    "code": "XA00798"
+  },
+  {
+    "id": 798,
+    "huyenId": 80,
+    "name": "Xã 8 - Huyện 80",
+    "code": "XA00799"
+  },
+  {
+    "id": 799,
+    "huyenId": 80,
+    "name": "Xã 9 - Huyện 80",
+    "code": "XA00800"
+  },
+  {
+    "id": 800,
+    "huyenId": 80,
+    "name": "Xã 10 - Huyện 80",
+    "code": "XA00801"
+  },
+  {
+    "id": 801,
+    "huyenId": 81,
+    "name": "Xã 1 - Huyện 81",
+    "code": "XA00802"
+  },
+  {
+    "id": 802,
+    "huyenId": 81,
+    "name": "Xã 2 - Huyện 81",
+    "code": "XA00803"
+  },
+  {
+    "id": 803,
+    "huyenId": 81,
+    "name": "Xã 3 - Huyện 81",
+    "code": "XA00804"
+  },
+  {
+    "id": 804,
+    "huyenId": 81,
+    "name": "Xã 4 - Huyện 81",
+    "code": "XA00805"
+  },
+  {
+    "id": 805,
+    "huyenId": 81,
+    "name": "Xã 5 - Huyện 81",
+    "code": "XA00806"
+  },
+  {
+    "id": 806,
+    "huyenId": 81,
+    "name": "Xã 6 - Huyện 81",
+    "code": "XA00807"
+  },
+  {
+    "id": 807,
+    "huyenId": 81,
+    "name": "Xã 7 - Huyện 81",
+    "code": "XA00808"
+  },
+  {
+    "id": 808,
+    "huyenId": 81,
+    "name": "Xã 8 - Huyện 81",
+    "code": "XA00809"
+  },
+  {
+    "id": 809,
+    "huyenId": 81,
+    "name": "Xã 9 - Huyện 81",
+    "code": "XA00810"
+  },
+  {
+    "id": 810,
+    "huyenId": 81,
+    "name": "Xã 10 - Huyện 81",
+    "code": "XA00811"
+  },
+  {
+    "id": 811,
+    "huyenId": 82,
+    "name": "Xã 1 - Huyện 82",
+    "code": "XA00812"
+  },
+  {
+    "id": 812,
+    "huyenId": 82,
+    "name": "Xã 2 - Huyện 82",
+    "code": "XA00813"
+  },
+  {
+    "id": 813,
+    "huyenId": 82,
+    "name": "Xã 3 - Huyện 82",
+    "code": "XA00814"
+  },
+  {
+    "id": 814,
+    "huyenId": 82,
+    "name": "Xã 4 - Huyện 82",
+    "code": "XA00815"
+  },
+  {
+    "id": 815,
+    "huyenId": 82,
+    "name": "Xã 5 - Huyện 82",
+    "code": "XA00816"
+  },
+  {
+    "id": 816,
+    "huyenId": 82,
+    "name": "Xã 6 - Huyện 82",
+    "code": "XA00817"
+  },
+  {
+    "id": 817,
+    "huyenId": 82,
+    "name": "Xã 7 - Huyện 82",
+    "code": "XA00818"
+  },
+  {
+    "id": 818,
+    "huyenId": 82,
+    "name": "Xã 8 - Huyện 82",
+    "code": "XA00819"
+  },
+  {
+    "id": 819,
+    "huyenId": 82,
+    "name": "Xã 9 - Huyện 82",
+    "code": "XA00820"
+  },
+  {
+    "id": 820,
+    "huyenId": 82,
+    "name": "Xã 10 - Huyện 82",
+    "code": "XA00821"
+  },
+  {
+    "id": 821,
+    "huyenId": 83,
+    "name": "Xã 1 - Huyện 83",
+    "code": "XA00822"
+  },
+  {
+    "id": 822,
+    "huyenId": 83,
+    "name": "Xã 2 - Huyện 83",
+    "code": "XA00823"
+  },
+  {
+    "id": 823,
+    "huyenId": 83,
+    "name": "Xã 3 - Huyện 83",
+    "code": "XA00824"
+  },
+  {
+    "id": 824,
+    "huyenId": 83,
+    "name": "Xã 4 - Huyện 83",
+    "code": "XA00825"
+  },
+  {
+    "id": 825,
+    "huyenId": 83,
+    "name": "Xã 5 - Huyện 83",
+    "code": "XA00826"
+  },
+  {
+    "id": 826,
+    "huyenId": 83,
+    "name": "Xã 6 - Huyện 83",
+    "code": "XA00827"
+  },
+  {
+    "id": 827,
+    "huyenId": 83,
+    "name": "Xã 7 - Huyện 83",
+    "code": "XA00828"
+  },
+  {
+    "id": 828,
+    "huyenId": 83,
+    "name": "Xã 8 - Huyện 83",
+    "code": "XA00829"
+  },
+  {
+    "id": 829,
+    "huyenId": 83,
+    "name": "Xã 9 - Huyện 83",
+    "code": "XA00830"
+  },
+  {
+    "id": 830,
+    "huyenId": 83,
+    "name": "Xã 10 - Huyện 83",
+    "code": "XA00831"
+  },
+  {
+    "id": 831,
+    "huyenId": 84,
+    "name": "Xã 1 - Huyện 84",
+    "code": "XA00832"
+  },
+  {
+    "id": 832,
+    "huyenId": 84,
+    "name": "Xã 2 - Huyện 84",
+    "code": "XA00833"
+  },
+  {
+    "id": 833,
+    "huyenId": 84,
+    "name": "Xã 3 - Huyện 84",
+    "code": "XA00834"
+  },
+  {
+    "id": 834,
+    "huyenId": 84,
+    "name": "Xã 4 - Huyện 84",
+    "code": "XA00835"
+  },
+  {
+    "id": 835,
+    "huyenId": 84,
+    "name": "Xã 5 - Huyện 84",
+    "code": "XA00836"
+  },
+  {
+    "id": 836,
+    "huyenId": 84,
+    "name": "Xã 6 - Huyện 84",
+    "code": "XA00837"
+  },
+  {
+    "id": 837,
+    "huyenId": 84,
+    "name": "Xã 7 - Huyện 84",
+    "code": "XA00838"
+  },
+  {
+    "id": 838,
+    "huyenId": 84,
+    "name": "Xã 8 - Huyện 84",
+    "code": "XA00839"
+  },
+  {
+    "id": 839,
+    "huyenId": 84,
+    "name": "Xã 9 - Huyện 84",
+    "code": "XA00840"
+  },
+  {
+    "id": 840,
+    "huyenId": 84,
+    "name": "Xã 10 - Huyện 84",
+    "code": "XA00841"
+  },
+  {
+    "id": 841,
+    "huyenId": 85,
+    "name": "Xã 1 - Huyện 85",
+    "code": "XA00842"
+  },
+  {
+    "id": 842,
+    "huyenId": 85,
+    "name": "Xã 2 - Huyện 85",
+    "code": "XA00843"
+  },
+  {
+    "id": 843,
+    "huyenId": 85,
+    "name": "Xã 3 - Huyện 85",
+    "code": "XA00844"
+  },
+  {
+    "id": 844,
+    "huyenId": 85,
+    "name": "Xã 4 - Huyện 85",
+    "code": "XA00845"
+  },
+  {
+    "id": 845,
+    "huyenId": 85,
+    "name": "Xã 5 - Huyện 85",
+    "code": "XA00846"
+  },
+  {
+    "id": 846,
+    "huyenId": 85,
+    "name": "Xã 6 - Huyện 85",
+    "code": "XA00847"
+  },
+  {
+    "id": 847,
+    "huyenId": 85,
+    "name": "Xã 7 - Huyện 85",
+    "code": "XA00848"
+  },
+  {
+    "id": 848,
+    "huyenId": 85,
+    "name": "Xã 8 - Huyện 85",
+    "code": "XA00849"
+  },
+  {
+    "id": 849,
+    "huyenId": 85,
+    "name": "Xã 9 - Huyện 85",
+    "code": "XA00850"
+  },
+  {
+    "id": 850,
+    "huyenId": 85,
+    "name": "Xã 10 - Huyện 85",
+    "code": "XA00851"
+  },
+  {
+    "id": 851,
+    "huyenId": 86,
+    "name": "Xã 1 - Huyện 86",
+    "code": "XA00852"
+  },
+  {
+    "id": 852,
+    "huyenId": 86,
+    "name": "Xã 2 - Huyện 86",
+    "code": "XA00853"
+  },
+  {
+    "id": 853,
+    "huyenId": 86,
+    "name": "Xã 3 - Huyện 86",
+    "code": "XA00854"
+  },
+  {
+    "id": 854,
+    "huyenId": 86,
+    "name": "Xã 4 - Huyện 86",
+    "code": "XA00855"
+  },
+  {
+    "id": 855,
+    "huyenId": 86,
+    "name": "Xã 5 - Huyện 86",
+    "code": "XA00856"
+  },
+  {
+    "id": 856,
+    "huyenId": 86,
+    "name": "Xã 6 - Huyện 86",
+    "code": "XA00857"
+  },
+  {
+    "id": 857,
+    "huyenId": 86,
+    "name": "Xã 7 - Huyện 86",
+    "code": "XA00858"
+  },
+  {
+    "id": 858,
+    "huyenId": 86,
+    "name": "Xã 8 - Huyện 86",
+    "code": "XA00859"
+  },
+  {
+    "id": 859,
+    "huyenId": 86,
+    "name": "Xã 9 - Huyện 86",
+    "code": "XA00860"
+  },
+  {
+    "id": 860,
+    "huyenId": 86,
+    "name": "Xã 10 - Huyện 86",
+    "code": "XA00861"
+  },
+  {
+    "id": 861,
+    "huyenId": 87,
+    "name": "Xã 1 - Huyện 87",
+    "code": "XA00862"
+  },
+  {
+    "id": 862,
+    "huyenId": 87,
+    "name": "Xã 2 - Huyện 87",
+    "code": "XA00863"
+  },
+  {
+    "id": 863,
+    "huyenId": 87,
+    "name": "Xã 3 - Huyện 87",
+    "code": "XA00864"
+  },
+  {
+    "id": 864,
+    "huyenId": 87,
+    "name": "Xã 4 - Huyện 87",
+    "code": "XA00865"
+  },
+  {
+    "id": 865,
+    "huyenId": 87,
+    "name": "Xã 5 - Huyện 87",
+    "code": "XA00866"
+  },
+  {
+    "id": 866,
+    "huyenId": 87,
+    "name": "Xã 6 - Huyện 87",
+    "code": "XA00867"
+  },
+  {
+    "id": 867,
+    "huyenId": 87,
+    "name": "Xã 7 - Huyện 87",
+    "code": "XA00868"
+  },
+  {
+    "id": 868,
+    "huyenId": 87,
+    "name": "Xã 8 - Huyện 87",
+    "code": "XA00869"
+  },
+  {
+    "id": 869,
+    "huyenId": 87,
+    "name": "Xã 9 - Huyện 87",
+    "code": "XA00870"
+  },
+  {
+    "id": 870,
+    "huyenId": 87,
+    "name": "Xã 10 - Huyện 87",
+    "code": "XA00871"
+  },
+  {
+    "id": 871,
+    "huyenId": 88,
+    "name": "Xã 1 - Huyện 88",
+    "code": "XA00872"
+  },
+  {
+    "id": 872,
+    "huyenId": 88,
+    "name": "Xã 2 - Huyện 88",
+    "code": "XA00873"
+  },
+  {
+    "id": 873,
+    "huyenId": 88,
+    "name": "Xã 3 - Huyện 88",
+    "code": "XA00874"
+  },
+  {
+    "id": 874,
+    "huyenId": 88,
+    "name": "Xã 4 - Huyện 88",
+    "code": "XA00875"
+  },
+  {
+    "id": 875,
+    "huyenId": 88,
+    "name": "Xã 5 - Huyện 88",
+    "code": "XA00876"
+  },
+  {
+    "id": 876,
+    "huyenId": 88,
+    "name": "Xã 6 - Huyện 88",
+    "code": "XA00877"
+  },
+  {
+    "id": 877,
+    "huyenId": 88,
+    "name": "Xã 7 - Huyện 88",
+    "code": "XA00878"
+  },
+  {
+    "id": 878,
+    "huyenId": 88,
+    "name": "Xã 8 - Huyện 88",
+    "code": "XA00879"
+  },
+  {
+    "id": 879,
+    "huyenId": 88,
+    "name": "Xã 9 - Huyện 88",
+    "code": "XA00880"
+  },
+  {
+    "id": 880,
+    "huyenId": 88,
+    "name": "Xã 10 - Huyện 88",
+    "code": "XA00881"
+  },
+  {
+    "id": 881,
+    "huyenId": 89,
+    "name": "Xã 1 - Huyện 89",
+    "code": "XA00882"
+  },
+  {
+    "id": 882,
+    "huyenId": 89,
+    "name": "Xã 2 - Huyện 89",
+    "code": "XA00883"
+  },
+  {
+    "id": 883,
+    "huyenId": 89,
+    "name": "Xã 3 - Huyện 89",
+    "code": "XA00884"
+  },
+  {
+    "id": 884,
+    "huyenId": 89,
+    "name": "Xã 4 - Huyện 89",
+    "code": "XA00885"
+  },
+  {
+    "id": 885,
+    "huyenId": 89,
+    "name": "Xã 5 - Huyện 89",
+    "code": "XA00886"
+  },
+  {
+    "id": 886,
+    "huyenId": 89,
+    "name": "Xã 6 - Huyện 89",
+    "code": "XA00887"
+  },
+  {
+    "id": 887,
+    "huyenId": 89,
+    "name": "Xã 7 - Huyện 89",
+    "code": "XA00888"
+  },
+  {
+    "id": 888,
+    "huyenId": 89,
+    "name": "Xã 8 - Huyện 89",
+    "code": "XA00889"
+  },
+  {
+    "id": 889,
+    "huyenId": 89,
+    "name": "Xã 9 - Huyện 89",
+    "code": "XA00890"
+  },
+  {
+    "id": 890,
+    "huyenId": 89,
+    "name": "Xã 10 - Huyện 89",
+    "code": "XA00891"
+  },
+  {
+    "id": 891,
+    "huyenId": 90,
+    "name": "Xã 1 - Huyện 90",
+    "code": "XA00892"
+  },
+  {
+    "id": 892,
+    "huyenId": 90,
+    "name": "Xã 2 - Huyện 90",
+    "code": "XA00893"
+  },
+  {
+    "id": 893,
+    "huyenId": 90,
+    "name": "Xã 3 - Huyện 90",
+    "code": "XA00894"
+  },
+  {
+    "id": 894,
+    "huyenId": 90,
+    "name": "Xã 4 - Huyện 90",
+    "code": "XA00895"
+  },
+  {
+    "id": 895,
+    "huyenId": 90,
+    "name": "Xã 5 - Huyện 90",
+    "code": "XA00896"
+  },
+  {
+    "id": 896,
+    "huyenId": 90,
+    "name": "Xã 6 - Huyện 90",
+    "code": "XA00897"
+  },
+  {
+    "id": 897,
+    "huyenId": 90,
+    "name": "Xã 7 - Huyện 90",
+    "code": "XA00898"
+  },
+  {
+    "id": 898,
+    "huyenId": 90,
+    "name": "Xã 8 - Huyện 90",
+    "code": "XA00899"
+  },
+  {
+    "id": 899,
+    "huyenId": 90,
+    "name": "Xã 9 - Huyện 90",
+    "code": "XA00900"
+  },
+  {
+    "id": 900,
+    "huyenId": 90,
+    "name": "Xã 10 - Huyện 90",
+    "code": "XA00901"
+  }
+]

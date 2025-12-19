@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Hà Nội",
+    "code": "TH01"
+  },
+  {
+    "id": 2,
+    "name": "TP Hồ Chí Minh",
+    "code": "TH02"
+  },
+  {
+    "id": 3,
+    "name": "Đà Nẵng",
+    "code": "TH03"
+  },
+  {
+    "id": 4,
+    "name": "Hải Phòng",
+    "code": "TH04"
+  },
+  {
+    "id": 5,
+    "name": "Cần Thơ",
+    "code": "TH05"
+  },
+  {
+    "id": 6,
+    "name": "Huế",
+    "code": "TH06"
+  },
+  {
+    "id": 7,
+    "name": "Nha Trang",
+    "code": "TH07"
+  },
+  {
+    "id": 8,
+    "name": "Vũng Tàu",
+    "code": "TH08"
+  },
+  {
+    "id": 9,
+    "name": "Cà Mau",
+    "code": "TH09"
+  },
+  {
+    "id": 10,
+    "name": "Hạ Long",
+    "code": "TH10"
+  },
+  {
+    "id": 11,
+    "name": "Thái Nguyên",
+    "code": "TH11"
+  },
+  {
+    "id": 12,
+    "name": "Vinh",
+    "code": "TH12"
+  },
+  {
+    "id": 13,
+    "name": "Hải Dương",
+    "code": "TH13"
+  },
+  {
+    "id": 14,
+    "name": "Quảng Ninh",
+    "code": "TH14"
+  },
+  {
+    "id": 15,
+    "name": "Hà Giang",
+    "code": "TH15"
+  },
+  {
+    "id": 16,
+    "name": "Cao Bằng",
+    "code": "TH16"
+  },
+  {
+    "id": 17,
+    "name": "Bắc Kạn",
+    "code": "TH17"
+  },
+  {
+    "id": 18,
+    "name": "Tuyên Quang",
+    "code": "TH18"
+  }
+]

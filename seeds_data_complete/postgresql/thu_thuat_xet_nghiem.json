@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "code": "TTXN0001",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 0",
+    "price": 394110,
+    "status": "AVAILABLE",
+    "createdAt": "2024-09-30T07:27:00.000Z"
+  },
+  {
+    "id": 2,
+    "code": "TTXN0002",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 1",
+    "price": 912988,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-04T18:01:00.000Z"
+  },
+  {
+    "id": 3,
+    "code": "TTXN0003",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 2",
+    "price": 875252,
+    "status": "AVAILABLE",
+    "createdAt": "2024-02-15T01:22:00.000Z"
+  },
+  {
+    "id": 4,
+    "code": "TTXN0004",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 3",
+    "price": 2389032,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-11T16:37:00.000Z"
+  },
+  {
+    "id": 5,
+    "code": "TTXN0005",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 4",
+    "price": 2617875,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-13T09:38:00.000Z"
+  },
+  {
+    "id": 6,
+    "code": "TTXN0006",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 5",
+    "price": 1283683,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-11T02:48:00.000Z"
+  },
+  {
+    "id": 7,
+    "code": "TTXN0007",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 6",
+    "price": 2902456,
+    "status": "AVAILABLE",
+    "createdAt": "2023-06-03T10:54:00.000Z"
+  },
+  {
+    "id": 8,
+    "code": "TTXN0008",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 7",
+    "price": 1031017,
+    "status": "AVAILABLE",
+    "createdAt": "2023-06-23T23:36:00.000Z"
+  },
+  {
+    "id": 9,
+    "code": "TTXN0009",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 8",
+    "price": 852636,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-08T23:06:00.000Z"
+  },
+  {
+    "id": 10,
+    "code": "TTXN0010",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 9",
+    "price": 685284,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-07T17:50:00.000Z"
+  },
+  {
+    "id": 11,
+    "code": "TTXN0011",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 10",
+    "price": 1998085,
+    "status": "AVAILABLE",
+    "createdAt": "2023-07-13T17:53:00.000Z"
+  },
+  {
+    "id": 12,
+    "code": "TTXN0012",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 11",
+    "price": 2430648,
+    "status": "AVAILABLE",
+    "createdAt": "2023-11-30T21:33:00.000Z"
+  },
+  {
+    "id": 13,
+    "code": "TTXN0013",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 12",
+    "price": 76831,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-17T17:01:00.000Z"
+  },
+  {
+    "id": 14,
+    "code": "TTXN0014",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 13",
+    "price": 633645,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-01T12:02:00.000Z"
+  },
+  {
+    "id": 15,
+    "code": "TTXN0015",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 14",
+    "price": 2898688,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-29T13:45:00.000Z"
+  },
+  {
+    "id": 16,
+    "code": "TTXN0016",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 15",
+    "price": 2452074,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-27T08:34:00.000Z"
+  },
+  {
+    "id": 17,
+    "code": "TTXN0017",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 16",
+    "price": 1219350,
+    "status": "AVAILABLE",
+    "createdAt": "2023-06-04T03:52:00.000Z"
+  },
+  {
+    "id": 18,
+    "code": "TTXN0018",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 17",
+    "price": 73740,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-22T12:49:00.000Z"
+  },
+  {
+    "id": 19,
+    "code": "TTXN0019",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 18",
+    "price": 2495110,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-25T17:07:00.000Z"
+  },
+  {
+    "id": 20,
+    "code": "TTXN0020",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 19",
+    "price": 566332,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-30T13:32:00.000Z"
+  },
+  {
+    "id": 21,
+    "code": "TTXN0021",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 20",
+    "price": 1987651,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-13T04:01:00.000Z"
+  },
+  {
+    "id": 22,
+    "code": "TTXN0022",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 21",
+    "price": 200913,
+    "status": "AVAILABLE",
+    "createdAt": "2023-11-07T18:59:00.000Z"
+  },
+  {
+    "id": 23,
+    "code": "TTXN0023",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 22",
+    "price": 1083260,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-03T11:58:00.000Z"
+  },
+  {
+    "id": 24,
+    "code": "TTXN0024",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 23",
+    "price": 2862962,
+    "status": "AVAILABLE",
+    "createdAt": "2024-02-02T09:40:00.000Z"
+  },
+  {
+    "id": 25,
+    "code": "TTXN0025",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 24",
+    "price": 372195,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-17T23:53:00.000Z"
+  },
+  {
+    "id": 26,
+    "code": "TTXN0026",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 25",
+    "price": 834394,
+    "status": "AVAILABLE",
+    "createdAt": "2025-09-08T08:25:00.000Z"
+  },
+  {
+    "id": 27,
+    "code": "TTXN0027",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 26",
+    "price": 2583407,
+    "status": "AVAILABLE",
+    "createdAt": "2023-09-07T05:35:00.000Z"
+  },
+  {
+    "id": 28,
+    "code": "TTXN0028",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 27",
+    "price": 421842,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-03T00:49:00.000Z"
+  },
+  {
+    "id": 29,
+    "code": "TTXN0029",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 28",
+    "price": 1313448,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-22T05:42:00.000Z"
+  },
+  {
+    "id": 30,
+    "code": "TTXN0030",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 29",
+    "price": 362846,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-07T08:20:00.000Z"
+  },
+  {
+    "id": 31,
+    "code": "TTXN0031",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 30",
+    "price": 2732443,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-18T15:41:00.000Z"
+  },
+  {
+    "id": 32,
+    "code": "TTXN0032",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 31",
+    "price": 1877749,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-24T09:32:00.000Z"
+  },
+  {
+    "id": 33,
+    "code": "TTXN0033",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 32",
+    "price": 2989059,
+    "status": "AVAILABLE",
+    "createdAt": "2023-07-29T23:01:00.000Z"
+  },
+  {
+    "id": 34,
+    "code": "TTXN0034",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 33",
+    "price": 2397872,
+    "status": "AVAILABLE",
+    "createdAt": "2023-03-04T17:13:00.000Z"
+  },
+  {
+    "id": 35,
+    "code": "TTXN0035",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 34",
+    "price": 2082828,
+    "status": "AVAILABLE",
+    "createdAt": "2023-09-14T03:19:00.000Z"
+  },
+  {
+    "id": 36,
+    "code": "TTXN0036",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 35",
+    "price": 1788720,
+    "status": "AVAILABLE",
+    "createdAt": "2024-08-19T03:27:00.000Z"
+  },
+  {
+    "id": 37,
+    "code": "TTXN0037",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 36",
+    "price": 206093,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-18T18:40:00.000Z"
+  },
+  {
+    "id": 38,
+    "code": "TTXN0038",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 37",
+    "price": 2380441,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-27T12:58:00.000Z"
+  },
+  {
+    "id": 39,
+    "code": "TTXN0039",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 38",
+    "price": 2265763,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-20T07:00:00.000Z"
+  },
+  {
+    "id": 40,
+    "code": "TTXN0040",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 39",
+    "price": 1549771,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-01T11:31:00.000Z"
+  },
+  {
+    "id": 41,
+    "code": "TTXN0041",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 40",
+    "price": 718764,
+    "status": "AVAILABLE",
+    "createdAt": "2023-12-01T03:19:00.000Z"
+  },
+  {
+    "id": 42,
+    "code": "TTXN0042",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 41",
+    "price": 723224,
+    "status": "AVAILABLE",
+    "createdAt": "2023-11-20T22:45:00.000Z"
+  },
+  {
+    "id": 43,
+    "code": "TTXN0043",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 42",
+    "price": 2112303,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-06T20:04:00.000Z"
+  },
+  {
+    "id": 44,
+    "code": "TTXN0044",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 43",
+    "price": 739697,
+    "status": "AVAILABLE",
+    "createdAt": "2022-12-25T06:30:00.000Z"
+  },
+  {
+    "id": 45,
+    "code": "TTXN0045",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 44",
+    "price": 1271066,
+    "status": "AVAILABLE",
+    "createdAt": "2025-09-03T23:16:00.000Z"
+  },
+  {
+    "id": 46,
+    "code": "TTXN0046",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 45",
+    "price": 2780077,
+    "status": "AVAILABLE",
+    "createdAt": "2024-04-08T21:51:00.000Z"
+  },
+  {
+    "id": 47,
+    "code": "TTXN0047",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 46",
+    "price": 2251302,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-12T11:44:00.000Z"
+  },
+  {
+    "id": 48,
+    "code": "TTXN0048",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 47",
+    "price": 2785368,
+    "status": "AVAILABLE",
+    "createdAt": "2025-06-18T09:21:00.000Z"
+  },
+  {
+    "id": 49,
+    "code": "TTXN0049",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 48",
+    "price": 258698,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-17T21:48:00.000Z"
+  },
+  {
+    "id": 50,
+    "code": "TTXN0050",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 49",
+    "price": 59930,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-24T05:07:00.000Z"
+  },
+  {
+    "id": 51,
+    "code": "TTXN0051",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 50",
+    "price": 313933,
+    "status": "AVAILABLE",
+    "createdAt": "2023-10-27T13:07:00.000Z"
+  },
+  {
+    "id": 52,
+    "code": "TTXN0052",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 51",
+    "price": 2690795,
+    "status": "AVAILABLE",
+    "createdAt": "2025-12-08T06:37:00.000Z"
+  },
+  {
+    "id": 53,
+    "code": "TTXN0053",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 52",
+    "price": 734948,
+    "status": "AVAILABLE",
+    "createdAt": "2025-11-05T05:33:00.000Z"
+  },
+  {
+    "id": 54,
+    "code": "TTXN0054",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 53",
+    "price": 1545470,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-10T03:05:00.000Z"
+  },
+  {
+    "id": 55,
+    "code": "TTXN0055",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 54",
+    "price": 555356,
+    "status": "AVAILABLE",
+    "createdAt": "2024-12-30T10:27:00.000Z"
+  },
+  {
+    "id": 56,
+    "code": "TTXN0056",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 55",
+    "price": 169550,
+    "status": "AVAILABLE",
+    "createdAt": "2023-09-07T11:43:00.000Z"
+  },
+  {
+    "id": 57,
+    "code": "TTXN0057",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 56",
+    "price": 2524835,
+    "status": "AVAILABLE",
+    "createdAt": "2024-12-20T20:18:00.000Z"
+  },
+  {
+    "id": 58,
+    "code": "TTXN0058",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 57",
+    "price": 2522442,
+    "status": "AVAILABLE",
+    "createdAt": "2025-02-14T15:24:00.000Z"
+  },
+  {
+    "id": 59,
+    "code": "TTXN0059",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 58",
+    "price": 1899641,
+    "status": "AVAILABLE",
+    "createdAt": "2025-09-07T04:25:00.000Z"
+  },
+  {
+    "id": 60,
+    "code": "TTXN0060",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 59",
+    "price": 327230,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-27T05:34:00.000Z"
+  },
+  {
+    "id": 61,
+    "code": "TTXN0061",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 60",
+    "price": 2357426,
+    "status": "AVAILABLE",
+    "createdAt": "2024-07-18T17:30:00.000Z"
+  },
+  {
+    "id": 62,
+    "code": "TTXN0062",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 61",
+    "price": 1971369,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-05T11:21:00.000Z"
+  },
+  {
+    "id": 63,
+    "code": "TTXN0063",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 62",
+    "price": 406011,
+    "status": "AVAILABLE",
+    "createdAt": "2024-09-11T14:24:00.000Z"
+  },
+  {
+    "id": 64,
+    "code": "TTXN0064",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 63",
+    "price": 2357022,
+    "status": "AVAILABLE",
+    "createdAt": "2024-12-07T17:29:00.000Z"
+  },
+  {
+    "id": 65,
+    "code": "TTXN0065",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 64",
+    "price": 1316571,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-12T02:42:00.000Z"
+  },
+  {
+    "id": 66,
+    "code": "TTXN0066",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 65",
+    "price": 558189,
+    "status": "AVAILABLE",
+    "createdAt": "2024-07-01T07:50:00.000Z"
+  },
+  {
+    "id": 67,
+    "code": "TTXN0067",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 66",
+    "price": 2512704,
+    "status": "AVAILABLE",
+    "createdAt": "2022-12-24T11:00:00.000Z"
+  },
+  {
+    "id": 68,
+    "code": "TTXN0068",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 67",
+    "price": 995936,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-04T15:37:00.000Z"
+  },
+  {
+    "id": 69,
+    "code": "TTXN0069",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 68",
+    "price": 794075,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-28T16:41:00.000Z"
+  },
+  {
+    "id": 70,
+    "code": "TTXN0070",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 69",
+    "price": 2905860,
+    "status": "AVAILABLE",
+    "createdAt": "2023-09-30T15:54:00.000Z"
+  },
+  {
+    "id": 71,
+    "code": "TTXN0071",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 70",
+    "price": 1373333,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-21T02:17:00.000Z"
+  },
+  {
+    "id": 72,
+    "code": "TTXN0072",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 71",
+    "price": 2125849,
+    "status": "AVAILABLE",
+    "createdAt": "2023-06-25T21:44:00.000Z"
+  },
+  {
+    "id": 73,
+    "code": "TTXN0073",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 72",
+    "price": 358472,
+    "status": "AVAILABLE",
+    "createdAt": "2025-03-10T21:21:00.000Z"
+  },
+  {
+    "id": 74,
+    "code": "TTXN0074",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 73",
+    "price": 2616151,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-22T11:57:00.000Z"
+  },
+  {
+    "id": 75,
+    "code": "TTXN0075",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 74",
+    "price": 724275,
+    "status": "AVAILABLE",
+    "createdAt": "2023-12-10T18:02:00.000Z"
+  },
+  {
+    "id": 76,
+    "code": "TTXN0076",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 75",
+    "price": 2497612,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-02T08:54:00.000Z"
+  },
+  {
+    "id": 77,
+    "code": "TTXN0077",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 76",
+    "price": 308980,
+    "status": "AVAILABLE",
+    "createdAt": "2024-03-31T07:50:00.000Z"
+  },
+  {
+    "id": 78,
+    "code": "TTXN0078",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 77",
+    "price": 530768,
+    "status": "AVAILABLE",
+    "createdAt": "2024-08-04T13:16:00.000Z"
+  },
+  {
+    "id": 79,
+    "code": "TTXN0079",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 78",
+    "price": 2817056,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-15T17:54:00.000Z"
+  },
+  {
+    "id": 80,
+    "code": "TTXN0080",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 79",
+    "price": 2459920,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-21T22:52:00.000Z"
+  },
+  {
+    "id": 81,
+    "code": "TTXN0081",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 80",
+    "price": 1683171,
+    "status": "AVAILABLE",
+    "createdAt": "2025-08-27T13:02:00.000Z"
+  },
+  {
+    "id": 82,
+    "code": "TTXN0082",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 81",
+    "price": 939321,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-22T07:28:00.000Z"
+  },
+  {
+    "id": 83,
+    "code": "TTXN0083",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 82",
+    "price": 885020,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-08T19:52:00.000Z"
+  },
+  {
+    "id": 84,
+    "code": "TTXN0084",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 83",
+    "price": 1414717,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-26T17:02:00.000Z"
+  },
+  {
+    "id": 85,
+    "code": "TTXN0085",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 84",
+    "price": 1233481,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-29T15:51:00.000Z"
+  },
+  {
+    "id": 86,
+    "code": "TTXN0086",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 85",
+    "price": 1697613,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-09T15:57:00.000Z"
+  },
+  {
+    "id": 87,
+    "code": "TTXN0087",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 86",
+    "price": 590790,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-05T12:01:00.000Z"
+  },
+  {
+    "id": 88,
+    "code": "TTXN0088",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 87",
+    "price": 2347469,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-01T03:18:00.000Z"
+  },
+  {
+    "id": 89,
+    "code": "TTXN0089",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 88",
+    "price": 1472287,
+    "status": "AVAILABLE",
+    "createdAt": "2025-06-29T03:41:00.000Z"
+  },
+  {
+    "id": 90,
+    "code": "TTXN0090",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Thủ thuật 89",
+    "price": 2680990,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-01T10:28:00.000Z"
+  },
+  {
+    "id": 91,
+    "code": "TTXN0091",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 90",
+    "price": 381785,
+    "status": "AVAILABLE",
+    "createdAt": "2025-02-06T12:10:00.000Z"
+  },
+  {
+    "id": 92,
+    "code": "TTXN0092",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 91",
+    "price": 1744799,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-03T14:25:00.000Z"
+  },
+  {
+    "id": 93,
+    "code": "TTXN0093",
+    "name": "Xét nghiệm chức năng thận",
+    "description": "Thủ thuật 92",
+    "price": 2654139,
+    "status": "AVAILABLE",
+    "createdAt": "2025-08-10T11:04:00.000Z"
+  },
+  {
+    "id": 94,
+    "code": "TTXN0094",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 93",
+    "price": 795440,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-03T08:52:00.000Z"
+  },
+  {
+    "id": 95,
+    "code": "TTXN0095",
+    "name": "Xét nghiệm chức năng gan",
+    "description": "Thủ thuật 94",
+    "price": 605650,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-04T13:21:00.000Z"
+  },
+  {
+    "id": 96,
+    "code": "TTXN0096",
+    "name": "Xét nghiệm máu tổng quát",
+    "description": "Thủ thuật 95",
+    "price": 2505006,
+    "status": "AVAILABLE",
+    "createdAt": "2025-06-23T20:45:00.000Z"
+  },
+  {
+    "id": 97,
+    "code": "TTXN0097",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 96",
+    "price": 1377112,
+    "status": "AVAILABLE",
+    "createdAt": "2024-12-29T02:01:00.000Z"
+  },
+  {
+    "id": 98,
+    "code": "TTXN0098",
+    "name": "Xét nghiệm cholesterol",
+    "description": "Thủ thuật 97",
+    "price": 618085,
+    "status": "AVAILABLE",
+    "createdAt": "2023-06-22T03:01:00.000Z"
+  },
+  {
+    "id": 99,
+    "code": "TTXN0099",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 98",
+    "price": 2874340,
+    "status": "AVAILABLE",
+    "createdAt": "2023-11-25T20:06:00.000Z"
+  },
+  {
+    "id": 100,
+    "code": "TTXN0100",
+    "name": "Xét nghiệm đường huyết",
+    "description": "Thủ thuật 99",
+    "price": 1128789,
+    "status": "AVAILABLE",
+    "createdAt": "2024-02-04T19:12:00.000Z"
+  }
+]

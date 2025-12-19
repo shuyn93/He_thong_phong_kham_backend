@@ -1,0 +1,4502 @@
+[
+  {
+    "id": 1,
+    "ketQuaXetNghiemId": 1,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn0.pdf",
+    "ngayTao": "2025-12-03",
+    "ghiChu": "Tài liệu 0",
+    "createdAt": "2025-07-07T05:26:00.000Z"
+  },
+  {
+    "id": 2,
+    "ketQuaXetNghiemId": 2,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn1.pdf",
+    "ngayTao": "2025-07-19",
+    "ghiChu": "Tài liệu 1",
+    "createdAt": "2025-12-08T03:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "ketQuaXetNghiemId": 3,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn2.pdf",
+    "ngayTao": "2025-11-25",
+    "ghiChu": "Tài liệu 2",
+    "createdAt": "2025-11-17T04:38:00.000Z"
+  },
+  {
+    "id": 4,
+    "ketQuaXetNghiemId": 4,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn3.pdf",
+    "ngayTao": "2025-08-29",
+    "ghiChu": "Tài liệu 3",
+    "createdAt": "2025-08-04T03:51:00.000Z"
+  },
+  {
+    "id": 5,
+    "ketQuaXetNghiemId": 5,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn4.pdf",
+    "ngayTao": "2025-10-29",
+    "ghiChu": "Tài liệu 4",
+    "createdAt": "2025-11-21T06:12:00.000Z"
+  },
+  {
+    "id": 6,
+    "ketQuaXetNghiemId": 6,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn5.pdf",
+    "ngayTao": "2025-08-22",
+    "ghiChu": "Tài liệu 5",
+    "createdAt": "2025-10-21T18:12:00.000Z"
+  },
+  {
+    "id": 7,
+    "ketQuaXetNghiemId": 7,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn6.pdf",
+    "ngayTao": "2025-08-15",
+    "ghiChu": "Tài liệu 6",
+    "createdAt": "2025-10-27T19:34:00.000Z"
+  },
+  {
+    "id": 8,
+    "ketQuaXetNghiemId": 8,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn7.pdf",
+    "ngayTao": "2025-08-23",
+    "ghiChu": "Tài liệu 7",
+    "createdAt": "2025-07-10T13:07:00.000Z"
+  },
+  {
+    "id": 9,
+    "ketQuaXetNghiemId": 9,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn8.pdf",
+    "ngayTao": "2025-08-20",
+    "ghiChu": "Tài liệu 8",
+    "createdAt": "2025-10-01T23:01:00.000Z"
+  },
+  {
+    "id": 10,
+    "ketQuaXetNghiemId": 10,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn9.pdf",
+    "ngayTao": "2025-12-14",
+    "ghiChu": "Tài liệu 9",
+    "createdAt": "2025-10-02T18:29:00.000Z"
+  },
+  {
+    "id": 11,
+    "ketQuaXetNghiemId": 11,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn10.pdf",
+    "ngayTao": "2025-11-29",
+    "ghiChu": "Tài liệu 10",
+    "createdAt": "2025-09-06T20:25:00.000Z"
+  },
+  {
+    "id": 12,
+    "ketQuaXetNghiemId": 12,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn11.pdf",
+    "ngayTao": "2025-09-25",
+    "ghiChu": "Tài liệu 11",
+    "createdAt": "2025-10-26T15:36:00.000Z"
+  },
+  {
+    "id": 13,
+    "ketQuaXetNghiemId": 13,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn12.pdf",
+    "ngayTao": "2025-10-16",
+    "ghiChu": "Tài liệu 12",
+    "createdAt": "2025-07-11T13:36:00.000Z"
+  },
+  {
+    "id": 14,
+    "ketQuaXetNghiemId": 14,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn13.pdf",
+    "ngayTao": "2025-11-15",
+    "ghiChu": "Tài liệu 13",
+    "createdAt": "2025-12-14T03:25:00.000Z"
+  },
+  {
+    "id": 15,
+    "ketQuaXetNghiemId": 15,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn14.pdf",
+    "ngayTao": "2025-07-06",
+    "ghiChu": "Tài liệu 14",
+    "createdAt": "2025-11-05T02:34:00.000Z"
+  },
+  {
+    "id": 16,
+    "ketQuaXetNghiemId": 16,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn15.pdf",
+    "ngayTao": "2025-10-15",
+    "ghiChu": "Tài liệu 15",
+    "createdAt": "2025-11-08T23:46:00.000Z"
+  },
+  {
+    "id": 17,
+    "ketQuaXetNghiemId": 17,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn16.pdf",
+    "ngayTao": "2025-11-23",
+    "ghiChu": "Tài liệu 16",
+    "createdAt": "2025-07-07T09:41:00.000Z"
+  },
+  {
+    "id": 18,
+    "ketQuaXetNghiemId": 18,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn17.pdf",
+    "ngayTao": "2025-11-06",
+    "ghiChu": "Tài liệu 17",
+    "createdAt": "2025-09-03T13:51:00.000Z"
+  },
+  {
+    "id": 19,
+    "ketQuaXetNghiemId": 19,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn18.pdf",
+    "ngayTao": "2025-07-19",
+    "ghiChu": "Tài liệu 18",
+    "createdAt": "2025-09-19T01:54:00.000Z"
+  },
+  {
+    "id": 20,
+    "ketQuaXetNghiemId": 20,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn19.pdf",
+    "ngayTao": "2025-12-09",
+    "ghiChu": "Tài liệu 19",
+    "createdAt": "2025-06-29T14:03:00.000Z"
+  },
+  {
+    "id": 21,
+    "ketQuaXetNghiemId": 21,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn20.pdf",
+    "ngayTao": "2025-09-09",
+    "ghiChu": "Tài liệu 20",
+    "createdAt": "2025-07-13T14:46:00.000Z"
+  },
+  {
+    "id": 22,
+    "ketQuaXetNghiemId": 22,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn21.pdf",
+    "ngayTao": "2025-11-21",
+    "ghiChu": "Tài liệu 21",
+    "createdAt": "2025-08-11T23:11:00.000Z"
+  },
+  {
+    "id": 23,
+    "ketQuaXetNghiemId": 23,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn22.pdf",
+    "ngayTao": "2025-07-17",
+    "ghiChu": "Tài liệu 22",
+    "createdAt": "2025-09-13T01:16:00.000Z"
+  },
+  {
+    "id": 24,
+    "ketQuaXetNghiemId": 24,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn23.pdf",
+    "ngayTao": "2025-09-19",
+    "ghiChu": "Tài liệu 23",
+    "createdAt": "2025-08-10T17:32:00.000Z"
+  },
+  {
+    "id": 25,
+    "ketQuaXetNghiemId": 25,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn24.pdf",
+    "ngayTao": "2025-09-26",
+    "ghiChu": "Tài liệu 24",
+    "createdAt": "2025-07-12T23:06:00.000Z"
+  },
+  {
+    "id": 26,
+    "ketQuaXetNghiemId": 26,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn25.pdf",
+    "ngayTao": "2025-10-28",
+    "ghiChu": "Tài liệu 25",
+    "createdAt": "2025-06-22T22:49:00.000Z"
+  },
+  {
+    "id": 27,
+    "ketQuaXetNghiemId": 27,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn26.pdf",
+    "ngayTao": "2025-07-02",
+    "ghiChu": "Tài liệu 26",
+    "createdAt": "2025-09-08T15:49:00.000Z"
+  },
+  {
+    "id": 28,
+    "ketQuaXetNghiemId": 28,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn27.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 27",
+    "createdAt": "2025-09-13T01:43:00.000Z"
+  },
+  {
+    "id": 29,
+    "ketQuaXetNghiemId": 29,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn28.pdf",
+    "ngayTao": "2025-10-16",
+    "ghiChu": "Tài liệu 28",
+    "createdAt": "2025-07-10T10:58:00.000Z"
+  },
+  {
+    "id": 30,
+    "ketQuaXetNghiemId": 30,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn29.pdf",
+    "ngayTao": "2025-10-19",
+    "ghiChu": "Tài liệu 29",
+    "createdAt": "2025-11-19T07:16:00.000Z"
+  },
+  {
+    "id": 31,
+    "ketQuaXetNghiemId": 31,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn30.pdf",
+    "ngayTao": "2025-08-17",
+    "ghiChu": "Tài liệu 30",
+    "createdAt": "2025-08-12T06:35:00.000Z"
+  },
+  {
+    "id": 32,
+    "ketQuaXetNghiemId": 32,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn31.pdf",
+    "ngayTao": "2025-07-04",
+    "ghiChu": "Tài liệu 31",
+    "createdAt": "2025-10-17T10:20:00.000Z"
+  },
+  {
+    "id": 33,
+    "ketQuaXetNghiemId": 33,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn32.pdf",
+    "ngayTao": "2025-07-07",
+    "ghiChu": "Tài liệu 32",
+    "createdAt": "2025-09-26T02:45:00.000Z"
+  },
+  {
+    "id": 34,
+    "ketQuaXetNghiemId": 34,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn33.pdf",
+    "ngayTao": "2025-08-17",
+    "ghiChu": "Tài liệu 33",
+    "createdAt": "2025-09-15T04:17:00.000Z"
+  },
+  {
+    "id": 35,
+    "ketQuaXetNghiemId": 35,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn34.pdf",
+    "ngayTao": "2025-12-05",
+    "ghiChu": "Tài liệu 34",
+    "createdAt": "2025-11-09T22:53:00.000Z"
+  },
+  {
+    "id": 36,
+    "ketQuaXetNghiemId": 36,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn35.pdf",
+    "ngayTao": "2025-09-05",
+    "ghiChu": "Tài liệu 35",
+    "createdAt": "2025-07-10T12:21:00.000Z"
+  },
+  {
+    "id": 37,
+    "ketQuaXetNghiemId": 37,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn36.pdf",
+    "ngayTao": "2025-08-27",
+    "ghiChu": "Tài liệu 36",
+    "createdAt": "2025-12-10T09:06:00.000Z"
+  },
+  {
+    "id": 38,
+    "ketQuaXetNghiemId": 38,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn37.pdf",
+    "ngayTao": "2025-09-23",
+    "ghiChu": "Tài liệu 37",
+    "createdAt": "2025-07-25T13:49:00.000Z"
+  },
+  {
+    "id": 39,
+    "ketQuaXetNghiemId": 39,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn38.pdf",
+    "ngayTao": "2025-08-14",
+    "ghiChu": "Tài liệu 38",
+    "createdAt": "2025-09-26T04:11:00.000Z"
+  },
+  {
+    "id": 40,
+    "ketQuaXetNghiemId": 40,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn39.pdf",
+    "ngayTao": "2025-09-08",
+    "ghiChu": "Tài liệu 39",
+    "createdAt": "2025-09-22T04:13:00.000Z"
+  },
+  {
+    "id": 41,
+    "ketQuaXetNghiemId": 41,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn40.pdf",
+    "ngayTao": "2025-09-18",
+    "ghiChu": "Tài liệu 40",
+    "createdAt": "2025-07-27T00:06:00.000Z"
+  },
+  {
+    "id": 42,
+    "ketQuaXetNghiemId": 42,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn41.pdf",
+    "ngayTao": "2025-10-19",
+    "ghiChu": "Tài liệu 41",
+    "createdAt": "2025-07-08T16:06:00.000Z"
+  },
+  {
+    "id": 43,
+    "ketQuaXetNghiemId": 43,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn42.pdf",
+    "ngayTao": "2025-11-07",
+    "ghiChu": "Tài liệu 42",
+    "createdAt": "2025-09-08T10:29:00.000Z"
+  },
+  {
+    "id": 44,
+    "ketQuaXetNghiemId": 44,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn43.pdf",
+    "ngayTao": "2025-10-29",
+    "ghiChu": "Tài liệu 43",
+    "createdAt": "2025-08-24T10:56:00.000Z"
+  },
+  {
+    "id": 45,
+    "ketQuaXetNghiemId": 45,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn44.pdf",
+    "ngayTao": "2025-08-21",
+    "ghiChu": "Tài liệu 44",
+    "createdAt": "2025-10-17T09:03:00.000Z"
+  },
+  {
+    "id": 46,
+    "ketQuaXetNghiemId": 46,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn45.pdf",
+    "ngayTao": "2025-07-17",
+    "ghiChu": "Tài liệu 45",
+    "createdAt": "2025-12-09T21:30:00.000Z"
+  },
+  {
+    "id": 47,
+    "ketQuaXetNghiemId": 47,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn46.pdf",
+    "ngayTao": "2025-07-02",
+    "ghiChu": "Tài liệu 46",
+    "createdAt": "2025-11-10T15:00:00.000Z"
+  },
+  {
+    "id": 48,
+    "ketQuaXetNghiemId": 48,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn47.pdf",
+    "ngayTao": "2025-10-11",
+    "ghiChu": "Tài liệu 47",
+    "createdAt": "2025-12-13T07:50:00.000Z"
+  },
+  {
+    "id": 49,
+    "ketQuaXetNghiemId": 49,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn48.pdf",
+    "ngayTao": "2025-10-18",
+    "ghiChu": "Tài liệu 48",
+    "createdAt": "2025-12-04T01:51:00.000Z"
+  },
+  {
+    "id": 50,
+    "ketQuaXetNghiemId": 50,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn49.pdf",
+    "ngayTao": "2025-10-26",
+    "ghiChu": "Tài liệu 49",
+    "createdAt": "2025-10-23T20:24:00.000Z"
+  },
+  {
+    "id": 51,
+    "ketQuaXetNghiemId": 51,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn50.pdf",
+    "ngayTao": "2025-08-02",
+    "ghiChu": "Tài liệu 50",
+    "createdAt": "2025-11-14T02:42:00.000Z"
+  },
+  {
+    "id": 52,
+    "ketQuaXetNghiemId": 52,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn51.pdf",
+    "ngayTao": "2025-10-25",
+    "ghiChu": "Tài liệu 51",
+    "createdAt": "2025-09-10T13:16:00.000Z"
+  },
+  {
+    "id": 53,
+    "ketQuaXetNghiemId": 53,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn52.pdf",
+    "ngayTao": "2025-10-14",
+    "ghiChu": "Tài liệu 52",
+    "createdAt": "2025-12-01T10:12:00.000Z"
+  },
+  {
+    "id": 54,
+    "ketQuaXetNghiemId": 54,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn53.pdf",
+    "ngayTao": "2025-11-22",
+    "ghiChu": "Tài liệu 53",
+    "createdAt": "2025-10-16T03:06:00.000Z"
+  },
+  {
+    "id": 55,
+    "ketQuaXetNghiemId": 55,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn54.pdf",
+    "ngayTao": "2025-09-21",
+    "ghiChu": "Tài liệu 54",
+    "createdAt": "2025-10-15T04:09:00.000Z"
+  },
+  {
+    "id": 56,
+    "ketQuaXetNghiemId": 56,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn55.pdf",
+    "ngayTao": "2025-09-02",
+    "ghiChu": "Tài liệu 55",
+    "createdAt": "2025-09-06T23:45:00.000Z"
+  },
+  {
+    "id": 57,
+    "ketQuaXetNghiemId": 57,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn56.pdf",
+    "ngayTao": "2025-09-21",
+    "ghiChu": "Tài liệu 56",
+    "createdAt": "2025-10-23T06:04:00.000Z"
+  },
+  {
+    "id": 58,
+    "ketQuaXetNghiemId": 58,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn57.pdf",
+    "ngayTao": "2025-07-09",
+    "ghiChu": "Tài liệu 57",
+    "createdAt": "2025-07-14T00:44:00.000Z"
+  },
+  {
+    "id": 59,
+    "ketQuaXetNghiemId": 59,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn58.pdf",
+    "ngayTao": "2025-10-03",
+    "ghiChu": "Tài liệu 58",
+    "createdAt": "2025-11-06T11:01:00.000Z"
+  },
+  {
+    "id": 60,
+    "ketQuaXetNghiemId": 60,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn59.pdf",
+    "ngayTao": "2025-10-11",
+    "ghiChu": "Tài liệu 59",
+    "createdAt": "2025-12-12T15:33:00.000Z"
+  },
+  {
+    "id": 61,
+    "ketQuaXetNghiemId": 61,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn60.pdf",
+    "ngayTao": "2025-07-27",
+    "ghiChu": "Tài liệu 60",
+    "createdAt": "2025-11-08T21:33:00.000Z"
+  },
+  {
+    "id": 62,
+    "ketQuaXetNghiemId": 62,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn61.pdf",
+    "ngayTao": "2025-11-22",
+    "ghiChu": "Tài liệu 61",
+    "createdAt": "2025-08-30T09:58:00.000Z"
+  },
+  {
+    "id": 63,
+    "ketQuaXetNghiemId": 63,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn62.pdf",
+    "ngayTao": "2025-11-05",
+    "ghiChu": "Tài liệu 62",
+    "createdAt": "2025-12-09T16:05:00.000Z"
+  },
+  {
+    "id": 64,
+    "ketQuaXetNghiemId": 64,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn63.pdf",
+    "ngayTao": "2025-12-01",
+    "ghiChu": "Tài liệu 63",
+    "createdAt": "2025-11-18T15:31:00.000Z"
+  },
+  {
+    "id": 65,
+    "ketQuaXetNghiemId": 65,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn64.pdf",
+    "ngayTao": "2025-07-17",
+    "ghiChu": "Tài liệu 64",
+    "createdAt": "2025-12-05T18:10:00.000Z"
+  },
+  {
+    "id": 66,
+    "ketQuaXetNghiemId": 66,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn65.pdf",
+    "ngayTao": "2025-08-16",
+    "ghiChu": "Tài liệu 65",
+    "createdAt": "2025-10-13T00:19:00.000Z"
+  },
+  {
+    "id": 67,
+    "ketQuaXetNghiemId": 67,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn66.pdf",
+    "ngayTao": "2025-09-30",
+    "ghiChu": "Tài liệu 66",
+    "createdAt": "2025-11-02T04:17:00.000Z"
+  },
+  {
+    "id": 68,
+    "ketQuaXetNghiemId": 68,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn67.pdf",
+    "ngayTao": "2025-09-02",
+    "ghiChu": "Tài liệu 67",
+    "createdAt": "2025-10-17T02:25:00.000Z"
+  },
+  {
+    "id": 69,
+    "ketQuaXetNghiemId": 69,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn68.pdf",
+    "ngayTao": "2025-08-13",
+    "ghiChu": "Tài liệu 68",
+    "createdAt": "2025-09-24T08:56:00.000Z"
+  },
+  {
+    "id": 70,
+    "ketQuaXetNghiemId": 70,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn69.pdf",
+    "ngayTao": "2025-10-18",
+    "ghiChu": "Tài liệu 69",
+    "createdAt": "2025-09-20T07:09:00.000Z"
+  },
+  {
+    "id": 71,
+    "ketQuaXetNghiemId": 71,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn70.pdf",
+    "ngayTao": "2025-10-03",
+    "ghiChu": "Tài liệu 70",
+    "createdAt": "2025-09-29T18:28:00.000Z"
+  },
+  {
+    "id": 72,
+    "ketQuaXetNghiemId": 72,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn71.pdf",
+    "ngayTao": "2025-08-21",
+    "ghiChu": "Tài liệu 71",
+    "createdAt": "2025-12-09T00:27:00.000Z"
+  },
+  {
+    "id": 73,
+    "ketQuaXetNghiemId": 73,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn72.pdf",
+    "ngayTao": "2025-06-28",
+    "ghiChu": "Tài liệu 72",
+    "createdAt": "2025-09-29T23:10:00.000Z"
+  },
+  {
+    "id": 74,
+    "ketQuaXetNghiemId": 74,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn73.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 73",
+    "createdAt": "2025-09-05T19:37:00.000Z"
+  },
+  {
+    "id": 75,
+    "ketQuaXetNghiemId": 75,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn74.pdf",
+    "ngayTao": "2025-07-29",
+    "ghiChu": "Tài liệu 74",
+    "createdAt": "2025-08-26T16:42:00.000Z"
+  },
+  {
+    "id": 76,
+    "ketQuaXetNghiemId": 76,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn75.pdf",
+    "ngayTao": "2025-10-11",
+    "ghiChu": "Tài liệu 75",
+    "createdAt": "2025-07-11T08:03:00.000Z"
+  },
+  {
+    "id": 77,
+    "ketQuaXetNghiemId": 77,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn76.pdf",
+    "ngayTao": "2025-11-19",
+    "ghiChu": "Tài liệu 76",
+    "createdAt": "2025-09-24T08:56:00.000Z"
+  },
+  {
+    "id": 78,
+    "ketQuaXetNghiemId": 78,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn77.pdf",
+    "ngayTao": "2025-09-21",
+    "ghiChu": "Tài liệu 77",
+    "createdAt": "2025-10-16T05:13:00.000Z"
+  },
+  {
+    "id": 79,
+    "ketQuaXetNghiemId": 79,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn78.pdf",
+    "ngayTao": "2025-09-27",
+    "ghiChu": "Tài liệu 78",
+    "createdAt": "2025-11-10T22:54:00.000Z"
+  },
+  {
+    "id": 80,
+    "ketQuaXetNghiemId": 80,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn79.pdf",
+    "ngayTao": "2025-09-25",
+    "ghiChu": "Tài liệu 79",
+    "createdAt": "2025-12-07T20:18:00.000Z"
+  },
+  {
+    "id": 81,
+    "ketQuaXetNghiemId": 81,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn80.pdf",
+    "ngayTao": "2025-11-09",
+    "ghiChu": "Tài liệu 80",
+    "createdAt": "2025-12-04T15:27:00.000Z"
+  },
+  {
+    "id": 82,
+    "ketQuaXetNghiemId": 82,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn81.pdf",
+    "ngayTao": "2025-08-03",
+    "ghiChu": "Tài liệu 81",
+    "createdAt": "2025-09-10T08:59:00.000Z"
+  },
+  {
+    "id": 83,
+    "ketQuaXetNghiemId": 83,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn82.pdf",
+    "ngayTao": "2025-10-19",
+    "ghiChu": "Tài liệu 82",
+    "createdAt": "2025-08-25T03:01:00.000Z"
+  },
+  {
+    "id": 84,
+    "ketQuaXetNghiemId": 84,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn83.pdf",
+    "ngayTao": "2025-08-21",
+    "ghiChu": "Tài liệu 83",
+    "createdAt": "2025-09-14T14:25:00.000Z"
+  },
+  {
+    "id": 85,
+    "ketQuaXetNghiemId": 85,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn84.pdf",
+    "ngayTao": "2025-07-27",
+    "ghiChu": "Tài liệu 84",
+    "createdAt": "2025-10-30T12:07:00.000Z"
+  },
+  {
+    "id": 86,
+    "ketQuaXetNghiemId": 86,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn85.pdf",
+    "ngayTao": "2025-11-25",
+    "ghiChu": "Tài liệu 85",
+    "createdAt": "2025-10-28T07:08:00.000Z"
+  },
+  {
+    "id": 87,
+    "ketQuaXetNghiemId": 87,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn86.pdf",
+    "ngayTao": "2025-09-30",
+    "ghiChu": "Tài liệu 86",
+    "createdAt": "2025-09-04T16:17:00.000Z"
+  },
+  {
+    "id": 88,
+    "ketQuaXetNghiemId": 88,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn87.pdf",
+    "ngayTao": "2025-08-30",
+    "ghiChu": "Tài liệu 87",
+    "createdAt": "2025-07-11T07:45:00.000Z"
+  },
+  {
+    "id": 89,
+    "ketQuaXetNghiemId": 89,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn88.pdf",
+    "ngayTao": "2025-07-26",
+    "ghiChu": "Tài liệu 88",
+    "createdAt": "2025-07-03T06:00:00.000Z"
+  },
+  {
+    "id": 90,
+    "ketQuaXetNghiemId": 90,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn89.pdf",
+    "ngayTao": "2025-12-12",
+    "ghiChu": "Tài liệu 89",
+    "createdAt": "2025-10-09T05:08:00.000Z"
+  },
+  {
+    "id": 91,
+    "ketQuaXetNghiemId": 91,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn90.pdf",
+    "ngayTao": "2025-11-12",
+    "ghiChu": "Tài liệu 90",
+    "createdAt": "2025-07-13T00:42:00.000Z"
+  },
+  {
+    "id": 92,
+    "ketQuaXetNghiemId": 92,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn91.pdf",
+    "ngayTao": "2025-10-24",
+    "ghiChu": "Tài liệu 91",
+    "createdAt": "2025-08-13T12:08:00.000Z"
+  },
+  {
+    "id": 93,
+    "ketQuaXetNghiemId": 93,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn92.pdf",
+    "ngayTao": "2025-08-12",
+    "ghiChu": "Tài liệu 92",
+    "createdAt": "2025-08-02T16:45:00.000Z"
+  },
+  {
+    "id": 94,
+    "ketQuaXetNghiemId": 94,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn93.pdf",
+    "ngayTao": "2025-08-18",
+    "ghiChu": "Tài liệu 93",
+    "createdAt": "2025-10-03T07:04:00.000Z"
+  },
+  {
+    "id": 95,
+    "ketQuaXetNghiemId": 95,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn94.pdf",
+    "ngayTao": "2025-09-06",
+    "ghiChu": "Tài liệu 94",
+    "createdAt": "2025-11-30T07:55:00.000Z"
+  },
+  {
+    "id": 96,
+    "ketQuaXetNghiemId": 96,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn95.pdf",
+    "ngayTao": "2025-09-26",
+    "ghiChu": "Tài liệu 95",
+    "createdAt": "2025-10-05T08:39:00.000Z"
+  },
+  {
+    "id": 97,
+    "ketQuaXetNghiemId": 97,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn96.pdf",
+    "ngayTao": "2025-12-05",
+    "ghiChu": "Tài liệu 96",
+    "createdAt": "2025-11-16T23:22:00.000Z"
+  },
+  {
+    "id": 98,
+    "ketQuaXetNghiemId": 98,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn97.pdf",
+    "ngayTao": "2025-08-16",
+    "ghiChu": "Tài liệu 97",
+    "createdAt": "2025-08-27T00:34:00.000Z"
+  },
+  {
+    "id": 99,
+    "ketQuaXetNghiemId": 99,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn98.pdf",
+    "ngayTao": "2025-08-29",
+    "ghiChu": "Tài liệu 98",
+    "createdAt": "2025-11-12T19:47:00.000Z"
+  },
+  {
+    "id": 100,
+    "ketQuaXetNghiemId": 100,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn99.pdf",
+    "ngayTao": "2025-11-18",
+    "ghiChu": "Tài liệu 99",
+    "createdAt": "2025-11-13T10:37:00.000Z"
+  },
+  {
+    "id": 101,
+    "ketQuaXetNghiemId": 101,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn100.pdf",
+    "ngayTao": "2025-11-11",
+    "ghiChu": "Tài liệu 100",
+    "createdAt": "2025-09-20T16:48:00.000Z"
+  },
+  {
+    "id": 102,
+    "ketQuaXetNghiemId": 102,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn101.pdf",
+    "ngayTao": "2025-08-06",
+    "ghiChu": "Tài liệu 101",
+    "createdAt": "2025-07-13T12:55:00.000Z"
+  },
+  {
+    "id": 103,
+    "ketQuaXetNghiemId": 103,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn102.pdf",
+    "ngayTao": "2025-07-28",
+    "ghiChu": "Tài liệu 102",
+    "createdAt": "2025-10-27T01:40:00.000Z"
+  },
+  {
+    "id": 104,
+    "ketQuaXetNghiemId": 104,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn103.pdf",
+    "ngayTao": "2025-11-16",
+    "ghiChu": "Tài liệu 103",
+    "createdAt": "2025-07-26T05:46:00.000Z"
+  },
+  {
+    "id": 105,
+    "ketQuaXetNghiemId": 105,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn104.pdf",
+    "ngayTao": "2025-09-29",
+    "ghiChu": "Tài liệu 104",
+    "createdAt": "2025-07-24T20:27:00.000Z"
+  },
+  {
+    "id": 106,
+    "ketQuaXetNghiemId": 106,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn105.pdf",
+    "ngayTao": "2025-09-23",
+    "ghiChu": "Tài liệu 105",
+    "createdAt": "2025-10-05T10:37:00.000Z"
+  },
+  {
+    "id": 107,
+    "ketQuaXetNghiemId": 107,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn106.pdf",
+    "ngayTao": "2025-11-13",
+    "ghiChu": "Tài liệu 106",
+    "createdAt": "2025-11-07T06:41:00.000Z"
+  },
+  {
+    "id": 108,
+    "ketQuaXetNghiemId": 108,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn107.pdf",
+    "ngayTao": "2025-11-11",
+    "ghiChu": "Tài liệu 107",
+    "createdAt": "2025-06-26T11:39:00.000Z"
+  },
+  {
+    "id": 109,
+    "ketQuaXetNghiemId": 109,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn108.pdf",
+    "ngayTao": "2025-12-07",
+    "ghiChu": "Tài liệu 108",
+    "createdAt": "2025-06-26T03:07:00.000Z"
+  },
+  {
+    "id": 110,
+    "ketQuaXetNghiemId": 110,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn109.pdf",
+    "ngayTao": "2025-10-29",
+    "ghiChu": "Tài liệu 109",
+    "createdAt": "2025-07-09T12:12:00.000Z"
+  },
+  {
+    "id": 111,
+    "ketQuaXetNghiemId": 111,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn110.pdf",
+    "ngayTao": "2025-08-17",
+    "ghiChu": "Tài liệu 110",
+    "createdAt": "2025-07-18T15:33:00.000Z"
+  },
+  {
+    "id": 112,
+    "ketQuaXetNghiemId": 112,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn111.pdf",
+    "ngayTao": "2025-08-10",
+    "ghiChu": "Tài liệu 111",
+    "createdAt": "2025-08-14T11:06:00.000Z"
+  },
+  {
+    "id": 113,
+    "ketQuaXetNghiemId": 113,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn112.pdf",
+    "ngayTao": "2025-12-11",
+    "ghiChu": "Tài liệu 112",
+    "createdAt": "2025-08-12T14:38:00.000Z"
+  },
+  {
+    "id": 114,
+    "ketQuaXetNghiemId": 114,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn113.pdf",
+    "ngayTao": "2025-11-05",
+    "ghiChu": "Tài liệu 113",
+    "createdAt": "2025-12-01T10:45:00.000Z"
+  },
+  {
+    "id": 115,
+    "ketQuaXetNghiemId": 115,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn114.pdf",
+    "ngayTao": "2025-09-09",
+    "ghiChu": "Tài liệu 114",
+    "createdAt": "2025-07-21T18:13:00.000Z"
+  },
+  {
+    "id": 116,
+    "ketQuaXetNghiemId": 116,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn115.pdf",
+    "ngayTao": "2025-08-12",
+    "ghiChu": "Tài liệu 115",
+    "createdAt": "2025-10-16T16:57:00.000Z"
+  },
+  {
+    "id": 117,
+    "ketQuaXetNghiemId": 117,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn116.pdf",
+    "ngayTao": "2025-10-04",
+    "ghiChu": "Tài liệu 116",
+    "createdAt": "2025-08-20T09:22:00.000Z"
+  },
+  {
+    "id": 118,
+    "ketQuaXetNghiemId": 118,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn117.pdf",
+    "ngayTao": "2025-08-06",
+    "ghiChu": "Tài liệu 117",
+    "createdAt": "2025-08-26T09:32:00.000Z"
+  },
+  {
+    "id": 119,
+    "ketQuaXetNghiemId": 119,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn118.pdf",
+    "ngayTao": "2025-07-04",
+    "ghiChu": "Tài liệu 118",
+    "createdAt": "2025-11-01T01:47:00.000Z"
+  },
+  {
+    "id": 120,
+    "ketQuaXetNghiemId": 120,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn119.pdf",
+    "ngayTao": "2025-07-28",
+    "ghiChu": "Tài liệu 119",
+    "createdAt": "2025-11-24T18:47:00.000Z"
+  },
+  {
+    "id": 121,
+    "ketQuaXetNghiemId": 121,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn120.pdf",
+    "ngayTao": "2025-07-31",
+    "ghiChu": "Tài liệu 120",
+    "createdAt": "2025-10-07T12:10:00.000Z"
+  },
+  {
+    "id": 122,
+    "ketQuaXetNghiemId": 122,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn121.pdf",
+    "ngayTao": "2025-09-10",
+    "ghiChu": "Tài liệu 121",
+    "createdAt": "2025-11-28T06:50:00.000Z"
+  },
+  {
+    "id": 123,
+    "ketQuaXetNghiemId": 123,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn122.pdf",
+    "ngayTao": "2025-10-10",
+    "ghiChu": "Tài liệu 122",
+    "createdAt": "2025-06-22T23:20:00.000Z"
+  },
+  {
+    "id": 124,
+    "ketQuaXetNghiemId": 124,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn123.pdf",
+    "ngayTao": "2025-11-11",
+    "ghiChu": "Tài liệu 123",
+    "createdAt": "2025-07-12T07:25:00.000Z"
+  },
+  {
+    "id": 125,
+    "ketQuaXetNghiemId": 125,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn124.pdf",
+    "ngayTao": "2025-09-14",
+    "ghiChu": "Tài liệu 124",
+    "createdAt": "2025-10-08T01:30:00.000Z"
+  },
+  {
+    "id": 126,
+    "ketQuaXetNghiemId": 126,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn125.pdf",
+    "ngayTao": "2025-09-21",
+    "ghiChu": "Tài liệu 125",
+    "createdAt": "2025-08-20T15:54:00.000Z"
+  },
+  {
+    "id": 127,
+    "ketQuaXetNghiemId": 127,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn126.pdf",
+    "ngayTao": "2025-11-06",
+    "ghiChu": "Tài liệu 126",
+    "createdAt": "2025-12-15T02:19:00.000Z"
+  },
+  {
+    "id": 128,
+    "ketQuaXetNghiemId": 128,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn127.pdf",
+    "ngayTao": "2025-09-20",
+    "ghiChu": "Tài liệu 127",
+    "createdAt": "2025-08-11T05:30:00.000Z"
+  },
+  {
+    "id": 129,
+    "ketQuaXetNghiemId": 129,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn128.pdf",
+    "ngayTao": "2025-08-25",
+    "ghiChu": "Tài liệu 128",
+    "createdAt": "2025-07-13T18:35:00.000Z"
+  },
+  {
+    "id": 130,
+    "ketQuaXetNghiemId": 130,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn129.pdf",
+    "ngayTao": "2025-12-14",
+    "ghiChu": "Tài liệu 129",
+    "createdAt": "2025-12-13T08:07:00.000Z"
+  },
+  {
+    "id": 131,
+    "ketQuaXetNghiemId": 131,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn130.pdf",
+    "ngayTao": "2025-09-15",
+    "ghiChu": "Tài liệu 130",
+    "createdAt": "2025-11-13T10:07:00.000Z"
+  },
+  {
+    "id": 132,
+    "ketQuaXetNghiemId": 132,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn131.pdf",
+    "ngayTao": "2025-08-13",
+    "ghiChu": "Tài liệu 131",
+    "createdAt": "2025-07-06T04:50:00.000Z"
+  },
+  {
+    "id": 133,
+    "ketQuaXetNghiemId": 133,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn132.pdf",
+    "ngayTao": "2025-08-08",
+    "ghiChu": "Tài liệu 132",
+    "createdAt": "2025-07-10T11:47:00.000Z"
+  },
+  {
+    "id": 134,
+    "ketQuaXetNghiemId": 134,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn133.pdf",
+    "ngayTao": "2025-08-31",
+    "ghiChu": "Tài liệu 133",
+    "createdAt": "2025-09-01T06:23:00.000Z"
+  },
+  {
+    "id": 135,
+    "ketQuaXetNghiemId": 135,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn134.pdf",
+    "ngayTao": "2025-12-09",
+    "ghiChu": "Tài liệu 134",
+    "createdAt": "2025-07-22T23:04:00.000Z"
+  },
+  {
+    "id": 136,
+    "ketQuaXetNghiemId": 136,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn135.pdf",
+    "ngayTao": "2025-09-07",
+    "ghiChu": "Tài liệu 135",
+    "createdAt": "2025-07-17T10:14:00.000Z"
+  },
+  {
+    "id": 137,
+    "ketQuaXetNghiemId": 137,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn136.pdf",
+    "ngayTao": "2025-09-09",
+    "ghiChu": "Tài liệu 136",
+    "createdAt": "2025-09-16T04:58:00.000Z"
+  },
+  {
+    "id": 138,
+    "ketQuaXetNghiemId": 138,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn137.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 137",
+    "createdAt": "2025-10-09T07:40:00.000Z"
+  },
+  {
+    "id": 139,
+    "ketQuaXetNghiemId": 139,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn138.pdf",
+    "ngayTao": "2025-10-06",
+    "ghiChu": "Tài liệu 138",
+    "createdAt": "2025-12-15T22:02:00.000Z"
+  },
+  {
+    "id": 140,
+    "ketQuaXetNghiemId": 140,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn139.pdf",
+    "ngayTao": "2025-09-28",
+    "ghiChu": "Tài liệu 139",
+    "createdAt": "2025-10-31T19:36:00.000Z"
+  },
+  {
+    "id": 141,
+    "ketQuaXetNghiemId": 141,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn140.pdf",
+    "ngayTao": "2025-11-13",
+    "ghiChu": "Tài liệu 140",
+    "createdAt": "2025-08-09T08:04:00.000Z"
+  },
+  {
+    "id": 142,
+    "ketQuaXetNghiemId": 142,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn141.pdf",
+    "ngayTao": "2025-12-12",
+    "ghiChu": "Tài liệu 141",
+    "createdAt": "2025-11-23T10:59:00.000Z"
+  },
+  {
+    "id": 143,
+    "ketQuaXetNghiemId": 143,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn142.pdf",
+    "ngayTao": "2025-09-23",
+    "ghiChu": "Tài liệu 142",
+    "createdAt": "2025-06-26T23:55:00.000Z"
+  },
+  {
+    "id": 144,
+    "ketQuaXetNghiemId": 144,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn143.pdf",
+    "ngayTao": "2025-08-21",
+    "ghiChu": "Tài liệu 143",
+    "createdAt": "2025-10-31T16:16:00.000Z"
+  },
+  {
+    "id": 145,
+    "ketQuaXetNghiemId": 145,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn144.pdf",
+    "ngayTao": "2025-10-05",
+    "ghiChu": "Tài liệu 144",
+    "createdAt": "2025-11-04T23:56:00.000Z"
+  },
+  {
+    "id": 146,
+    "ketQuaXetNghiemId": 146,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn145.pdf",
+    "ngayTao": "2025-11-24",
+    "ghiChu": "Tài liệu 145",
+    "createdAt": "2025-08-14T18:38:00.000Z"
+  },
+  {
+    "id": 147,
+    "ketQuaXetNghiemId": 147,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn146.pdf",
+    "ngayTao": "2025-07-12",
+    "ghiChu": "Tài liệu 146",
+    "createdAt": "2025-11-05T18:15:00.000Z"
+  },
+  {
+    "id": 148,
+    "ketQuaXetNghiemId": 148,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn147.pdf",
+    "ngayTao": "2025-10-06",
+    "ghiChu": "Tài liệu 147",
+    "createdAt": "2025-12-18T00:29:00.000Z"
+  },
+  {
+    "id": 149,
+    "ketQuaXetNghiemId": 149,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn148.pdf",
+    "ngayTao": "2025-08-23",
+    "ghiChu": "Tài liệu 148",
+    "createdAt": "2025-07-11T06:03:00.000Z"
+  },
+  {
+    "id": 150,
+    "ketQuaXetNghiemId": 150,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn149.pdf",
+    "ngayTao": "2025-11-22",
+    "ghiChu": "Tài liệu 149",
+    "createdAt": "2025-11-18T22:31:00.000Z"
+  },
+  {
+    "id": 151,
+    "ketQuaXetNghiemId": 151,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn150.pdf",
+    "ngayTao": "2025-12-03",
+    "ghiChu": "Tài liệu 150",
+    "createdAt": "2025-09-01T04:51:00.000Z"
+  },
+  {
+    "id": 152,
+    "ketQuaXetNghiemId": 152,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn151.pdf",
+    "ngayTao": "2025-12-12",
+    "ghiChu": "Tài liệu 151",
+    "createdAt": "2025-09-02T04:35:00.000Z"
+  },
+  {
+    "id": 153,
+    "ketQuaXetNghiemId": 153,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn152.pdf",
+    "ngayTao": "2025-10-15",
+    "ghiChu": "Tài liệu 152",
+    "createdAt": "2025-09-18T14:32:00.000Z"
+  },
+  {
+    "id": 154,
+    "ketQuaXetNghiemId": 154,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn153.pdf",
+    "ngayTao": "2025-09-30",
+    "ghiChu": "Tài liệu 153",
+    "createdAt": "2025-09-02T02:13:00.000Z"
+  },
+  {
+    "id": 155,
+    "ketQuaXetNghiemId": 155,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn154.pdf",
+    "ngayTao": "2025-10-13",
+    "ghiChu": "Tài liệu 154",
+    "createdAt": "2025-10-16T15:20:00.000Z"
+  },
+  {
+    "id": 156,
+    "ketQuaXetNghiemId": 156,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn155.pdf",
+    "ngayTao": "2025-08-25",
+    "ghiChu": "Tài liệu 155",
+    "createdAt": "2025-11-07T02:55:00.000Z"
+  },
+  {
+    "id": 157,
+    "ketQuaXetNghiemId": 157,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn156.pdf",
+    "ngayTao": "2025-08-14",
+    "ghiChu": "Tài liệu 156",
+    "createdAt": "2025-07-25T05:18:00.000Z"
+  },
+  {
+    "id": 158,
+    "ketQuaXetNghiemId": 158,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn157.pdf",
+    "ngayTao": "2025-11-03",
+    "ghiChu": "Tài liệu 157",
+    "createdAt": "2025-10-06T14:48:00.000Z"
+  },
+  {
+    "id": 159,
+    "ketQuaXetNghiemId": 159,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn158.pdf",
+    "ngayTao": "2025-08-25",
+    "ghiChu": "Tài liệu 158",
+    "createdAt": "2025-10-13T12:46:00.000Z"
+  },
+  {
+    "id": 160,
+    "ketQuaXetNghiemId": 160,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn159.pdf",
+    "ngayTao": "2025-09-16",
+    "ghiChu": "Tài liệu 159",
+    "createdAt": "2025-07-30T05:37:00.000Z"
+  },
+  {
+    "id": 161,
+    "ketQuaXetNghiemId": 161,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn160.pdf",
+    "ngayTao": "2025-10-22",
+    "ghiChu": "Tài liệu 160",
+    "createdAt": "2025-10-26T11:37:00.000Z"
+  },
+  {
+    "id": 162,
+    "ketQuaXetNghiemId": 162,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn161.pdf",
+    "ngayTao": "2025-07-07",
+    "ghiChu": "Tài liệu 161",
+    "createdAt": "2025-10-06T15:51:00.000Z"
+  },
+  {
+    "id": 163,
+    "ketQuaXetNghiemId": 163,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn162.pdf",
+    "ngayTao": "2025-12-07",
+    "ghiChu": "Tài liệu 162",
+    "createdAt": "2025-09-22T19:39:00.000Z"
+  },
+  {
+    "id": 164,
+    "ketQuaXetNghiemId": 164,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn163.pdf",
+    "ngayTao": "2025-07-20",
+    "ghiChu": "Tài liệu 163",
+    "createdAt": "2025-08-18T23:30:00.000Z"
+  },
+  {
+    "id": 165,
+    "ketQuaXetNghiemId": 165,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn164.pdf",
+    "ngayTao": "2025-11-28",
+    "ghiChu": "Tài liệu 164",
+    "createdAt": "2025-08-01T20:04:00.000Z"
+  },
+  {
+    "id": 166,
+    "ketQuaXetNghiemId": 166,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn165.pdf",
+    "ngayTao": "2025-11-17",
+    "ghiChu": "Tài liệu 165",
+    "createdAt": "2025-11-02T16:20:00.000Z"
+  },
+  {
+    "id": 167,
+    "ketQuaXetNghiemId": 167,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn166.pdf",
+    "ngayTao": "2025-11-02",
+    "ghiChu": "Tài liệu 166",
+    "createdAt": "2025-09-18T02:53:00.000Z"
+  },
+  {
+    "id": 168,
+    "ketQuaXetNghiemId": 168,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn167.pdf",
+    "ngayTao": "2025-06-26",
+    "ghiChu": "Tài liệu 167",
+    "createdAt": "2025-09-17T14:45:00.000Z"
+  },
+  {
+    "id": 169,
+    "ketQuaXetNghiemId": 169,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn168.pdf",
+    "ngayTao": "2025-08-16",
+    "ghiChu": "Tài liệu 168",
+    "createdAt": "2025-11-02T18:23:00.000Z"
+  },
+  {
+    "id": 170,
+    "ketQuaXetNghiemId": 170,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn169.pdf",
+    "ngayTao": "2025-08-29",
+    "ghiChu": "Tài liệu 169",
+    "createdAt": "2025-10-15T18:43:00.000Z"
+  },
+  {
+    "id": 171,
+    "ketQuaXetNghiemId": 171,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn170.pdf",
+    "ngayTao": "2025-08-19",
+    "ghiChu": "Tài liệu 170",
+    "createdAt": "2025-11-03T12:46:00.000Z"
+  },
+  {
+    "id": 172,
+    "ketQuaXetNghiemId": 172,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn171.pdf",
+    "ngayTao": "2025-08-16",
+    "ghiChu": "Tài liệu 171",
+    "createdAt": "2025-08-10T02:14:00.000Z"
+  },
+  {
+    "id": 173,
+    "ketQuaXetNghiemId": 173,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn172.pdf",
+    "ngayTao": "2025-08-06",
+    "ghiChu": "Tài liệu 172",
+    "createdAt": "2025-11-28T06:43:00.000Z"
+  },
+  {
+    "id": 174,
+    "ketQuaXetNghiemId": 174,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn173.pdf",
+    "ngayTao": "2025-12-12",
+    "ghiChu": "Tài liệu 173",
+    "createdAt": "2025-12-13T20:07:00.000Z"
+  },
+  {
+    "id": 175,
+    "ketQuaXetNghiemId": 175,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn174.pdf",
+    "ngayTao": "2025-11-17",
+    "ghiChu": "Tài liệu 174",
+    "createdAt": "2025-09-04T23:59:00.000Z"
+  },
+  {
+    "id": 176,
+    "ketQuaXetNghiemId": 176,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn175.pdf",
+    "ngayTao": "2025-09-08",
+    "ghiChu": "Tài liệu 175",
+    "createdAt": "2025-11-29T19:54:00.000Z"
+  },
+  {
+    "id": 177,
+    "ketQuaXetNghiemId": 177,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn176.pdf",
+    "ngayTao": "2025-09-27",
+    "ghiChu": "Tài liệu 176",
+    "createdAt": "2025-11-30T10:33:00.000Z"
+  },
+  {
+    "id": 178,
+    "ketQuaXetNghiemId": 178,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn177.pdf",
+    "ngayTao": "2025-09-21",
+    "ghiChu": "Tài liệu 177",
+    "createdAt": "2025-11-27T14:09:00.000Z"
+  },
+  {
+    "id": 179,
+    "ketQuaXetNghiemId": 179,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn178.pdf",
+    "ngayTao": "2025-08-05",
+    "ghiChu": "Tài liệu 178",
+    "createdAt": "2025-08-02T21:33:00.000Z"
+  },
+  {
+    "id": 180,
+    "ketQuaXetNghiemId": 180,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn179.pdf",
+    "ngayTao": "2025-07-13",
+    "ghiChu": "Tài liệu 179",
+    "createdAt": "2025-08-13T05:33:00.000Z"
+  },
+  {
+    "id": 181,
+    "ketQuaXetNghiemId": 181,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn180.pdf",
+    "ngayTao": "2025-10-17",
+    "ghiChu": "Tài liệu 180",
+    "createdAt": "2025-07-26T14:16:00.000Z"
+  },
+  {
+    "id": 182,
+    "ketQuaXetNghiemId": 182,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn181.pdf",
+    "ngayTao": "2025-10-22",
+    "ghiChu": "Tài liệu 181",
+    "createdAt": "2025-12-06T16:59:00.000Z"
+  },
+  {
+    "id": 183,
+    "ketQuaXetNghiemId": 183,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn182.pdf",
+    "ngayTao": "2025-10-16",
+    "ghiChu": "Tài liệu 182",
+    "createdAt": "2025-12-03T08:28:00.000Z"
+  },
+  {
+    "id": 184,
+    "ketQuaXetNghiemId": 184,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn183.pdf",
+    "ngayTao": "2025-06-27",
+    "ghiChu": "Tài liệu 183",
+    "createdAt": "2025-08-18T03:59:00.000Z"
+  },
+  {
+    "id": 185,
+    "ketQuaXetNghiemId": 185,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn184.pdf",
+    "ngayTao": "2025-08-30",
+    "ghiChu": "Tài liệu 184",
+    "createdAt": "2025-10-21T07:01:00.000Z"
+  },
+  {
+    "id": 186,
+    "ketQuaXetNghiemId": 186,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn185.pdf",
+    "ngayTao": "2025-12-04",
+    "ghiChu": "Tài liệu 185",
+    "createdAt": "2025-08-27T15:57:00.000Z"
+  },
+  {
+    "id": 187,
+    "ketQuaXetNghiemId": 187,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn186.pdf",
+    "ngayTao": "2025-08-21",
+    "ghiChu": "Tài liệu 186",
+    "createdAt": "2025-07-11T17:11:00.000Z"
+  },
+  {
+    "id": 188,
+    "ketQuaXetNghiemId": 188,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn187.pdf",
+    "ngayTao": "2025-10-23",
+    "ghiChu": "Tài liệu 187",
+    "createdAt": "2025-12-13T09:57:00.000Z"
+  },
+  {
+    "id": 189,
+    "ketQuaXetNghiemId": 189,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn188.pdf",
+    "ngayTao": "2025-09-20",
+    "ghiChu": "Tài liệu 188",
+    "createdAt": "2025-08-17T05:23:00.000Z"
+  },
+  {
+    "id": 190,
+    "ketQuaXetNghiemId": 190,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn189.pdf",
+    "ngayTao": "2025-08-22",
+    "ghiChu": "Tài liệu 189",
+    "createdAt": "2025-10-02T03:06:00.000Z"
+  },
+  {
+    "id": 191,
+    "ketQuaXetNghiemId": 191,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn190.pdf",
+    "ngayTao": "2025-08-10",
+    "ghiChu": "Tài liệu 190",
+    "createdAt": "2025-10-31T14:58:00.000Z"
+  },
+  {
+    "id": 192,
+    "ketQuaXetNghiemId": 192,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn191.pdf",
+    "ngayTao": "2025-10-15",
+    "ghiChu": "Tài liệu 191",
+    "createdAt": "2025-11-14T14:34:00.000Z"
+  },
+  {
+    "id": 193,
+    "ketQuaXetNghiemId": 193,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn192.pdf",
+    "ngayTao": "2025-09-24",
+    "ghiChu": "Tài liệu 192",
+    "createdAt": "2025-08-23T03:06:00.000Z"
+  },
+  {
+    "id": 194,
+    "ketQuaXetNghiemId": 194,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn193.pdf",
+    "ngayTao": "2025-09-05",
+    "ghiChu": "Tài liệu 193",
+    "createdAt": "2025-10-29T16:43:00.000Z"
+  },
+  {
+    "id": 195,
+    "ketQuaXetNghiemId": 195,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn194.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 194",
+    "createdAt": "2025-10-29T18:41:00.000Z"
+  },
+  {
+    "id": 196,
+    "ketQuaXetNghiemId": 196,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn195.pdf",
+    "ngayTao": "2025-10-02",
+    "ghiChu": "Tài liệu 195",
+    "createdAt": "2025-06-30T22:28:00.000Z"
+  },
+  {
+    "id": 197,
+    "ketQuaXetNghiemId": 197,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn196.pdf",
+    "ngayTao": "2025-08-08",
+    "ghiChu": "Tài liệu 196",
+    "createdAt": "2025-12-11T21:24:00.000Z"
+  },
+  {
+    "id": 198,
+    "ketQuaXetNghiemId": 198,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn197.pdf",
+    "ngayTao": "2025-09-24",
+    "ghiChu": "Tài liệu 197",
+    "createdAt": "2025-09-15T06:09:00.000Z"
+  },
+  {
+    "id": 199,
+    "ketQuaXetNghiemId": 199,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn198.pdf",
+    "ngayTao": "2025-11-04",
+    "ghiChu": "Tài liệu 198",
+    "createdAt": "2025-08-30T11:42:00.000Z"
+  },
+  {
+    "id": 200,
+    "ketQuaXetNghiemId": 200,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn199.pdf",
+    "ngayTao": "2025-10-11",
+    "ghiChu": "Tài liệu 199",
+    "createdAt": "2025-11-12T07:07:00.000Z"
+  },
+  {
+    "id": 201,
+    "ketQuaXetNghiemId": 201,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn200.pdf",
+    "ngayTao": "2025-07-15",
+    "ghiChu": "Tài liệu 200",
+    "createdAt": "2025-11-21T16:01:00.000Z"
+  },
+  {
+    "id": 202,
+    "ketQuaXetNghiemId": 202,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn201.pdf",
+    "ngayTao": "2025-08-29",
+    "ghiChu": "Tài liệu 201",
+    "createdAt": "2025-07-30T05:04:00.000Z"
+  },
+  {
+    "id": 203,
+    "ketQuaXetNghiemId": 203,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn202.pdf",
+    "ngayTao": "2025-08-13",
+    "ghiChu": "Tài liệu 202",
+    "createdAt": "2025-12-11T11:31:00.000Z"
+  },
+  {
+    "id": 204,
+    "ketQuaXetNghiemId": 204,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn203.pdf",
+    "ngayTao": "2025-10-26",
+    "ghiChu": "Tài liệu 203",
+    "createdAt": "2025-12-07T23:40:00.000Z"
+  },
+  {
+    "id": 205,
+    "ketQuaXetNghiemId": 205,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn204.pdf",
+    "ngayTao": "2025-07-19",
+    "ghiChu": "Tài liệu 204",
+    "createdAt": "2025-08-03T13:43:00.000Z"
+  },
+  {
+    "id": 206,
+    "ketQuaXetNghiemId": 206,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn205.pdf",
+    "ngayTao": "2025-11-16",
+    "ghiChu": "Tài liệu 205",
+    "createdAt": "2025-12-02T07:11:00.000Z"
+  },
+  {
+    "id": 207,
+    "ketQuaXetNghiemId": 207,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn206.pdf",
+    "ngayTao": "2025-07-19",
+    "ghiChu": "Tài liệu 206",
+    "createdAt": "2025-08-16T14:28:00.000Z"
+  },
+  {
+    "id": 208,
+    "ketQuaXetNghiemId": 208,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn207.pdf",
+    "ngayTao": "2025-09-22",
+    "ghiChu": "Tài liệu 207",
+    "createdAt": "2025-09-18T21:39:00.000Z"
+  },
+  {
+    "id": 209,
+    "ketQuaXetNghiemId": 209,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn208.pdf",
+    "ngayTao": "2025-11-01",
+    "ghiChu": "Tài liệu 208",
+    "createdAt": "2025-09-07T23:57:00.000Z"
+  },
+  {
+    "id": 210,
+    "ketQuaXetNghiemId": 210,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn209.pdf",
+    "ngayTao": "2025-12-06",
+    "ghiChu": "Tài liệu 209",
+    "createdAt": "2025-07-26T20:45:00.000Z"
+  },
+  {
+    "id": 211,
+    "ketQuaXetNghiemId": 211,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn210.pdf",
+    "ngayTao": "2025-07-11",
+    "ghiChu": "Tài liệu 210",
+    "createdAt": "2025-06-25T07:06:00.000Z"
+  },
+  {
+    "id": 212,
+    "ketQuaXetNghiemId": 212,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn211.pdf",
+    "ngayTao": "2025-11-18",
+    "ghiChu": "Tài liệu 211",
+    "createdAt": "2025-12-16T19:18:00.000Z"
+  },
+  {
+    "id": 213,
+    "ketQuaXetNghiemId": 213,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn212.pdf",
+    "ngayTao": "2025-10-27",
+    "ghiChu": "Tài liệu 212",
+    "createdAt": "2025-08-12T03:44:00.000Z"
+  },
+  {
+    "id": 214,
+    "ketQuaXetNghiemId": 214,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn213.pdf",
+    "ngayTao": "2025-08-18",
+    "ghiChu": "Tài liệu 213",
+    "createdAt": "2025-11-04T04:42:00.000Z"
+  },
+  {
+    "id": 215,
+    "ketQuaXetNghiemId": 215,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn214.pdf",
+    "ngayTao": "2025-12-10",
+    "ghiChu": "Tài liệu 214",
+    "createdAt": "2025-09-27T04:46:00.000Z"
+  },
+  {
+    "id": 216,
+    "ketQuaXetNghiemId": 216,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn215.pdf",
+    "ngayTao": "2025-11-12",
+    "ghiChu": "Tài liệu 215",
+    "createdAt": "2025-07-29T12:03:00.000Z"
+  },
+  {
+    "id": 217,
+    "ketQuaXetNghiemId": 217,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn216.pdf",
+    "ngayTao": "2025-10-30",
+    "ghiChu": "Tài liệu 216",
+    "createdAt": "2025-11-24T22:11:00.000Z"
+  },
+  {
+    "id": 218,
+    "ketQuaXetNghiemId": 218,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn217.pdf",
+    "ngayTao": "2025-11-25",
+    "ghiChu": "Tài liệu 217",
+    "createdAt": "2025-10-13T20:17:00.000Z"
+  },
+  {
+    "id": 219,
+    "ketQuaXetNghiemId": 219,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn218.pdf",
+    "ngayTao": "2025-08-04",
+    "ghiChu": "Tài liệu 218",
+    "createdAt": "2025-09-22T21:16:00.000Z"
+  },
+  {
+    "id": 220,
+    "ketQuaXetNghiemId": 220,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn219.pdf",
+    "ngayTao": "2025-09-02",
+    "ghiChu": "Tài liệu 219",
+    "createdAt": "2025-11-03T05:13:00.000Z"
+  },
+  {
+    "id": 221,
+    "ketQuaXetNghiemId": 221,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn220.pdf",
+    "ngayTao": "2025-08-18",
+    "ghiChu": "Tài liệu 220",
+    "createdAt": "2025-06-26T10:52:00.000Z"
+  },
+  {
+    "id": 222,
+    "ketQuaXetNghiemId": 222,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn221.pdf",
+    "ngayTao": "2025-07-11",
+    "ghiChu": "Tài liệu 221",
+    "createdAt": "2025-11-29T14:08:00.000Z"
+  },
+  {
+    "id": 223,
+    "ketQuaXetNghiemId": 223,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn222.pdf",
+    "ngayTao": "2025-09-19",
+    "ghiChu": "Tài liệu 222",
+    "createdAt": "2025-10-21T03:37:00.000Z"
+  },
+  {
+    "id": 224,
+    "ketQuaXetNghiemId": 224,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn223.pdf",
+    "ngayTao": "2025-08-22",
+    "ghiChu": "Tài liệu 223",
+    "createdAt": "2025-08-01T09:23:00.000Z"
+  },
+  {
+    "id": 225,
+    "ketQuaXetNghiemId": 225,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn224.pdf",
+    "ngayTao": "2025-10-27",
+    "ghiChu": "Tài liệu 224",
+    "createdAt": "2025-09-21T14:42:00.000Z"
+  },
+  {
+    "id": 226,
+    "ketQuaXetNghiemId": 226,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn225.pdf",
+    "ngayTao": "2025-09-04",
+    "ghiChu": "Tài liệu 225",
+    "createdAt": "2025-09-04T00:43:00.000Z"
+  },
+  {
+    "id": 227,
+    "ketQuaXetNghiemId": 227,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn226.pdf",
+    "ngayTao": "2025-11-29",
+    "ghiChu": "Tài liệu 226",
+    "createdAt": "2025-11-15T00:21:00.000Z"
+  },
+  {
+    "id": 228,
+    "ketQuaXetNghiemId": 228,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn227.pdf",
+    "ngayTao": "2025-11-13",
+    "ghiChu": "Tài liệu 227",
+    "createdAt": "2025-11-30T05:44:00.000Z"
+  },
+  {
+    "id": 229,
+    "ketQuaXetNghiemId": 229,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn228.pdf",
+    "ngayTao": "2025-10-22",
+    "ghiChu": "Tài liệu 228",
+    "createdAt": "2025-08-28T23:46:00.000Z"
+  },
+  {
+    "id": 230,
+    "ketQuaXetNghiemId": 230,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn229.pdf",
+    "ngayTao": "2025-08-28",
+    "ghiChu": "Tài liệu 229",
+    "createdAt": "2025-07-19T02:50:00.000Z"
+  },
+  {
+    "id": 231,
+    "ketQuaXetNghiemId": 231,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn230.pdf",
+    "ngayTao": "2025-09-22",
+    "ghiChu": "Tài liệu 230",
+    "createdAt": "2025-09-16T03:45:00.000Z"
+  },
+  {
+    "id": 232,
+    "ketQuaXetNghiemId": 232,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn231.pdf",
+    "ngayTao": "2025-11-27",
+    "ghiChu": "Tài liệu 231",
+    "createdAt": "2025-12-03T02:36:00.000Z"
+  },
+  {
+    "id": 233,
+    "ketQuaXetNghiemId": 233,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn232.pdf",
+    "ngayTao": "2025-07-31",
+    "ghiChu": "Tài liệu 232",
+    "createdAt": "2025-06-26T15:35:00.000Z"
+  },
+  {
+    "id": 234,
+    "ketQuaXetNghiemId": 234,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn233.pdf",
+    "ngayTao": "2025-07-25",
+    "ghiChu": "Tài liệu 233",
+    "createdAt": "2025-08-24T23:22:00.000Z"
+  },
+  {
+    "id": 235,
+    "ketQuaXetNghiemId": 235,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn234.pdf",
+    "ngayTao": "2025-06-30",
+    "ghiChu": "Tài liệu 234",
+    "createdAt": "2025-10-17T05:34:00.000Z"
+  },
+  {
+    "id": 236,
+    "ketQuaXetNghiemId": 236,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn235.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 235",
+    "createdAt": "2025-11-08T21:37:00.000Z"
+  },
+  {
+    "id": 237,
+    "ketQuaXetNghiemId": 237,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn236.pdf",
+    "ngayTao": "2025-12-18",
+    "ghiChu": "Tài liệu 236",
+    "createdAt": "2025-06-27T06:32:00.000Z"
+  },
+  {
+    "id": 238,
+    "ketQuaXetNghiemId": 238,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn237.pdf",
+    "ngayTao": "2025-10-23",
+    "ghiChu": "Tài liệu 237",
+    "createdAt": "2025-12-05T11:51:00.000Z"
+  },
+  {
+    "id": 239,
+    "ketQuaXetNghiemId": 239,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn238.pdf",
+    "ngayTao": "2025-11-05",
+    "ghiChu": "Tài liệu 238",
+    "createdAt": "2025-08-04T03:35:00.000Z"
+  },
+  {
+    "id": 240,
+    "ketQuaXetNghiemId": 240,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn239.pdf",
+    "ngayTao": "2025-10-19",
+    "ghiChu": "Tài liệu 239",
+    "createdAt": "2025-10-16T22:33:00.000Z"
+  },
+  {
+    "id": 241,
+    "ketQuaXetNghiemId": 241,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn240.pdf",
+    "ngayTao": "2025-07-12",
+    "ghiChu": "Tài liệu 240",
+    "createdAt": "2025-09-14T00:42:00.000Z"
+  },
+  {
+    "id": 242,
+    "ketQuaXetNghiemId": 242,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn241.pdf",
+    "ngayTao": "2025-11-17",
+    "ghiChu": "Tài liệu 241",
+    "createdAt": "2025-11-20T15:40:00.000Z"
+  },
+  {
+    "id": 243,
+    "ketQuaXetNghiemId": 243,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn242.pdf",
+    "ngayTao": "2025-09-03",
+    "ghiChu": "Tài liệu 242",
+    "createdAt": "2025-07-27T17:16:00.000Z"
+  },
+  {
+    "id": 244,
+    "ketQuaXetNghiemId": 244,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn243.pdf",
+    "ngayTao": "2025-07-29",
+    "ghiChu": "Tài liệu 243",
+    "createdAt": "2025-07-08T19:55:00.000Z"
+  },
+  {
+    "id": 245,
+    "ketQuaXetNghiemId": 245,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn244.pdf",
+    "ngayTao": "2025-12-10",
+    "ghiChu": "Tài liệu 244",
+    "createdAt": "2025-12-03T20:04:00.000Z"
+  },
+  {
+    "id": 246,
+    "ketQuaXetNghiemId": 246,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn245.pdf",
+    "ngayTao": "2025-08-24",
+    "ghiChu": "Tài liệu 245",
+    "createdAt": "2025-12-06T05:21:00.000Z"
+  },
+  {
+    "id": 247,
+    "ketQuaXetNghiemId": 247,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn246.pdf",
+    "ngayTao": "2025-08-18",
+    "ghiChu": "Tài liệu 246",
+    "createdAt": "2025-07-23T11:53:00.000Z"
+  },
+  {
+    "id": 248,
+    "ketQuaXetNghiemId": 248,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn247.pdf",
+    "ngayTao": "2025-08-12",
+    "ghiChu": "Tài liệu 247",
+    "createdAt": "2025-08-30T02:51:00.000Z"
+  },
+  {
+    "id": 249,
+    "ketQuaXetNghiemId": 249,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn248.pdf",
+    "ngayTao": "2025-10-25",
+    "ghiChu": "Tài liệu 248",
+    "createdAt": "2025-12-16T10:42:00.000Z"
+  },
+  {
+    "id": 250,
+    "ketQuaXetNghiemId": 250,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn249.pdf",
+    "ngayTao": "2025-08-30",
+    "ghiChu": "Tài liệu 249",
+    "createdAt": "2025-09-02T06:40:00.000Z"
+  },
+  {
+    "id": 251,
+    "ketQuaXetNghiemId": 251,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn250.pdf",
+    "ngayTao": "2025-10-20",
+    "ghiChu": "Tài liệu 250",
+    "createdAt": "2025-11-12T04:57:00.000Z"
+  },
+  {
+    "id": 252,
+    "ketQuaXetNghiemId": 252,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn251.pdf",
+    "ngayTao": "2025-11-18",
+    "ghiChu": "Tài liệu 251",
+    "createdAt": "2025-08-24T19:58:00.000Z"
+  },
+  {
+    "id": 253,
+    "ketQuaXetNghiemId": 253,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn252.pdf",
+    "ngayTao": "2025-10-13",
+    "ghiChu": "Tài liệu 252",
+    "createdAt": "2025-10-02T13:45:00.000Z"
+  },
+  {
+    "id": 254,
+    "ketQuaXetNghiemId": 254,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn253.pdf",
+    "ngayTao": "2025-09-26",
+    "ghiChu": "Tài liệu 253",
+    "createdAt": "2025-09-21T01:58:00.000Z"
+  },
+  {
+    "id": 255,
+    "ketQuaXetNghiemId": 255,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn254.pdf",
+    "ngayTao": "2025-08-14",
+    "ghiChu": "Tài liệu 254",
+    "createdAt": "2025-11-19T13:35:00.000Z"
+  },
+  {
+    "id": 256,
+    "ketQuaXetNghiemId": 256,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn255.pdf",
+    "ngayTao": "2025-07-13",
+    "ghiChu": "Tài liệu 255",
+    "createdAt": "2025-12-14T09:51:00.000Z"
+  },
+  {
+    "id": 257,
+    "ketQuaXetNghiemId": 257,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn256.pdf",
+    "ngayTao": "2025-11-07",
+    "ghiChu": "Tài liệu 256",
+    "createdAt": "2025-08-06T20:12:00.000Z"
+  },
+  {
+    "id": 258,
+    "ketQuaXetNghiemId": 258,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn257.pdf",
+    "ngayTao": "2025-08-14",
+    "ghiChu": "Tài liệu 257",
+    "createdAt": "2025-12-10T11:32:00.000Z"
+  },
+  {
+    "id": 259,
+    "ketQuaXetNghiemId": 259,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn258.pdf",
+    "ngayTao": "2025-12-12",
+    "ghiChu": "Tài liệu 258",
+    "createdAt": "2025-08-08T18:32:00.000Z"
+  },
+  {
+    "id": 260,
+    "ketQuaXetNghiemId": 260,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn259.pdf",
+    "ngayTao": "2025-12-01",
+    "ghiChu": "Tài liệu 259",
+    "createdAt": "2025-09-22T13:53:00.000Z"
+  },
+  {
+    "id": 261,
+    "ketQuaXetNghiemId": 261,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn260.pdf",
+    "ngayTao": "2025-08-05",
+    "ghiChu": "Tài liệu 260",
+    "createdAt": "2025-08-02T18:51:00.000Z"
+  },
+  {
+    "id": 262,
+    "ketQuaXetNghiemId": 262,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn261.pdf",
+    "ngayTao": "2025-11-19",
+    "ghiChu": "Tài liệu 261",
+    "createdAt": "2025-12-02T08:37:00.000Z"
+  },
+  {
+    "id": 263,
+    "ketQuaXetNghiemId": 263,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn262.pdf",
+    "ngayTao": "2025-08-07",
+    "ghiChu": "Tài liệu 262",
+    "createdAt": "2025-09-17T13:56:00.000Z"
+  },
+  {
+    "id": 264,
+    "ketQuaXetNghiemId": 264,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn263.pdf",
+    "ngayTao": "2025-10-13",
+    "ghiChu": "Tài liệu 263",
+    "createdAt": "2025-07-19T02:11:00.000Z"
+  },
+  {
+    "id": 265,
+    "ketQuaXetNghiemId": 265,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn264.pdf",
+    "ngayTao": "2025-12-04",
+    "ghiChu": "Tài liệu 264",
+    "createdAt": "2025-12-01T17:02:00.000Z"
+  },
+  {
+    "id": 266,
+    "ketQuaXetNghiemId": 266,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn265.pdf",
+    "ngayTao": "2025-11-06",
+    "ghiChu": "Tài liệu 265",
+    "createdAt": "2025-11-06T08:56:00.000Z"
+  },
+  {
+    "id": 267,
+    "ketQuaXetNghiemId": 267,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn266.pdf",
+    "ngayTao": "2025-08-14",
+    "ghiChu": "Tài liệu 266",
+    "createdAt": "2025-10-14T10:08:00.000Z"
+  },
+  {
+    "id": 268,
+    "ketQuaXetNghiemId": 268,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn267.pdf",
+    "ngayTao": "2025-10-29",
+    "ghiChu": "Tài liệu 267",
+    "createdAt": "2025-10-25T22:11:00.000Z"
+  },
+  {
+    "id": 269,
+    "ketQuaXetNghiemId": 269,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn268.pdf",
+    "ngayTao": "2025-10-25",
+    "ghiChu": "Tài liệu 268",
+    "createdAt": "2025-08-18T10:38:00.000Z"
+  },
+  {
+    "id": 270,
+    "ketQuaXetNghiemId": 270,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn269.pdf",
+    "ngayTao": "2025-11-04",
+    "ghiChu": "Tài liệu 269",
+    "createdAt": "2025-07-08T14:57:00.000Z"
+  },
+  {
+    "id": 271,
+    "ketQuaXetNghiemId": 271,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn270.pdf",
+    "ngayTao": "2025-11-27",
+    "ghiChu": "Tài liệu 270",
+    "createdAt": "2025-09-08T04:57:00.000Z"
+  },
+  {
+    "id": 272,
+    "ketQuaXetNghiemId": 272,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn271.pdf",
+    "ngayTao": "2025-10-06",
+    "ghiChu": "Tài liệu 271",
+    "createdAt": "2025-07-28T13:04:00.000Z"
+  },
+  {
+    "id": 273,
+    "ketQuaXetNghiemId": 273,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn272.pdf",
+    "ngayTao": "2025-09-09",
+    "ghiChu": "Tài liệu 272",
+    "createdAt": "2025-10-07T01:04:00.000Z"
+  },
+  {
+    "id": 274,
+    "ketQuaXetNghiemId": 274,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn273.pdf",
+    "ngayTao": "2025-09-29",
+    "ghiChu": "Tài liệu 273",
+    "createdAt": "2025-10-05T04:27:00.000Z"
+  },
+  {
+    "id": 275,
+    "ketQuaXetNghiemId": 275,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn274.pdf",
+    "ngayTao": "2025-10-28",
+    "ghiChu": "Tài liệu 274",
+    "createdAt": "2025-10-06T05:26:00.000Z"
+  },
+  {
+    "id": 276,
+    "ketQuaXetNghiemId": 276,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn275.pdf",
+    "ngayTao": "2025-11-06",
+    "ghiChu": "Tài liệu 275",
+    "createdAt": "2025-06-25T04:31:00.000Z"
+  },
+  {
+    "id": 277,
+    "ketQuaXetNghiemId": 277,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn276.pdf",
+    "ngayTao": "2025-12-11",
+    "ghiChu": "Tài liệu 276",
+    "createdAt": "2025-08-09T18:37:00.000Z"
+  },
+  {
+    "id": 278,
+    "ketQuaXetNghiemId": 278,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn277.pdf",
+    "ngayTao": "2025-10-01",
+    "ghiChu": "Tài liệu 277",
+    "createdAt": "2025-07-11T07:59:00.000Z"
+  },
+  {
+    "id": 279,
+    "ketQuaXetNghiemId": 279,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn278.pdf",
+    "ngayTao": "2025-09-08",
+    "ghiChu": "Tài liệu 278",
+    "createdAt": "2025-11-10T20:38:00.000Z"
+  },
+  {
+    "id": 280,
+    "ketQuaXetNghiemId": 280,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn279.pdf",
+    "ngayTao": "2025-06-27",
+    "ghiChu": "Tài liệu 279",
+    "createdAt": "2025-07-24T16:29:00.000Z"
+  },
+  {
+    "id": 281,
+    "ketQuaXetNghiemId": 281,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn280.pdf",
+    "ngayTao": "2025-09-22",
+    "ghiChu": "Tài liệu 280",
+    "createdAt": "2025-07-07T21:19:00.000Z"
+  },
+  {
+    "id": 282,
+    "ketQuaXetNghiemId": 282,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn281.pdf",
+    "ngayTao": "2025-08-25",
+    "ghiChu": "Tài liệu 281",
+    "createdAt": "2025-10-26T21:20:00.000Z"
+  },
+  {
+    "id": 283,
+    "ketQuaXetNghiemId": 283,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn282.pdf",
+    "ngayTao": "2025-11-21",
+    "ghiChu": "Tài liệu 282",
+    "createdAt": "2025-10-15T09:20:00.000Z"
+  },
+  {
+    "id": 284,
+    "ketQuaXetNghiemId": 284,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn283.pdf",
+    "ngayTao": "2025-11-06",
+    "ghiChu": "Tài liệu 283",
+    "createdAt": "2025-10-08T14:32:00.000Z"
+  },
+  {
+    "id": 285,
+    "ketQuaXetNghiemId": 285,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn284.pdf",
+    "ngayTao": "2025-09-21",
+    "ghiChu": "Tài liệu 284",
+    "createdAt": "2025-08-21T04:58:00.000Z"
+  },
+  {
+    "id": 286,
+    "ketQuaXetNghiemId": 286,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn285.pdf",
+    "ngayTao": "2025-09-19",
+    "ghiChu": "Tài liệu 285",
+    "createdAt": "2025-09-20T11:56:00.000Z"
+  },
+  {
+    "id": 287,
+    "ketQuaXetNghiemId": 287,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn286.pdf",
+    "ngayTao": "2025-10-18",
+    "ghiChu": "Tài liệu 286",
+    "createdAt": "2025-09-25T21:03:00.000Z"
+  },
+  {
+    "id": 288,
+    "ketQuaXetNghiemId": 288,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn287.pdf",
+    "ngayTao": "2025-08-02",
+    "ghiChu": "Tài liệu 287",
+    "createdAt": "2025-11-26T02:19:00.000Z"
+  },
+  {
+    "id": 289,
+    "ketQuaXetNghiemId": 289,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn288.pdf",
+    "ngayTao": "2025-08-03",
+    "ghiChu": "Tài liệu 288",
+    "createdAt": "2025-10-04T12:44:00.000Z"
+  },
+  {
+    "id": 290,
+    "ketQuaXetNghiemId": 290,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn289.pdf",
+    "ngayTao": "2025-08-07",
+    "ghiChu": "Tài liệu 289",
+    "createdAt": "2025-08-28T17:30:00.000Z"
+  },
+  {
+    "id": 291,
+    "ketQuaXetNghiemId": 291,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn290.pdf",
+    "ngayTao": "2025-09-28",
+    "ghiChu": "Tài liệu 290",
+    "createdAt": "2025-07-02T05:48:00.000Z"
+  },
+  {
+    "id": 292,
+    "ketQuaXetNghiemId": 292,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn291.pdf",
+    "ngayTao": "2025-08-24",
+    "ghiChu": "Tài liệu 291",
+    "createdAt": "2025-12-02T02:55:00.000Z"
+  },
+  {
+    "id": 293,
+    "ketQuaXetNghiemId": 293,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn292.pdf",
+    "ngayTao": "2025-07-10",
+    "ghiChu": "Tài liệu 292",
+    "createdAt": "2025-12-03T16:29:00.000Z"
+  },
+  {
+    "id": 294,
+    "ketQuaXetNghiemId": 294,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn293.pdf",
+    "ngayTao": "2025-08-25",
+    "ghiChu": "Tài liệu 293",
+    "createdAt": "2025-06-26T15:54:00.000Z"
+  },
+  {
+    "id": 295,
+    "ketQuaXetNghiemId": 295,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn294.pdf",
+    "ngayTao": "2025-12-10",
+    "ghiChu": "Tài liệu 294",
+    "createdAt": "2025-11-07T19:38:00.000Z"
+  },
+  {
+    "id": 296,
+    "ketQuaXetNghiemId": 296,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn295.pdf",
+    "ngayTao": "2025-07-28",
+    "ghiChu": "Tài liệu 295",
+    "createdAt": "2025-10-12T02:06:00.000Z"
+  },
+  {
+    "id": 297,
+    "ketQuaXetNghiemId": 297,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn296.pdf",
+    "ngayTao": "2025-09-29",
+    "ghiChu": "Tài liệu 296",
+    "createdAt": "2025-07-15T05:02:00.000Z"
+  },
+  {
+    "id": 298,
+    "ketQuaXetNghiemId": 298,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn297.pdf",
+    "ngayTao": "2025-10-06",
+    "ghiChu": "Tài liệu 297",
+    "createdAt": "2025-09-05T02:36:00.000Z"
+  },
+  {
+    "id": 299,
+    "ketQuaXetNghiemId": 299,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn298.pdf",
+    "ngayTao": "2025-12-12",
+    "ghiChu": "Tài liệu 298",
+    "createdAt": "2025-08-02T19:09:00.000Z"
+  },
+  {
+    "id": 300,
+    "ketQuaXetNghiemId": 300,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn299.pdf",
+    "ngayTao": "2025-06-25",
+    "ghiChu": "Tài liệu 299",
+    "createdAt": "2025-09-18T13:59:00.000Z"
+  },
+  {
+    "id": 301,
+    "ketQuaXetNghiemId": 301,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn300.pdf",
+    "ngayTao": "2025-07-30",
+    "ghiChu": "Tài liệu 300",
+    "createdAt": "2025-11-13T02:23:00.000Z"
+  },
+  {
+    "id": 302,
+    "ketQuaXetNghiemId": 302,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn301.pdf",
+    "ngayTao": "2025-07-02",
+    "ghiChu": "Tài liệu 301",
+    "createdAt": "2025-09-13T14:52:00.000Z"
+  },
+  {
+    "id": 303,
+    "ketQuaXetNghiemId": 303,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn302.pdf",
+    "ngayTao": "2025-08-14",
+    "ghiChu": "Tài liệu 302",
+    "createdAt": "2025-11-03T01:05:00.000Z"
+  },
+  {
+    "id": 304,
+    "ketQuaXetNghiemId": 304,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn303.pdf",
+    "ngayTao": "2025-09-27",
+    "ghiChu": "Tài liệu 303",
+    "createdAt": "2025-09-05T02:37:00.000Z"
+  },
+  {
+    "id": 305,
+    "ketQuaXetNghiemId": 305,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn304.pdf",
+    "ngayTao": "2025-08-22",
+    "ghiChu": "Tài liệu 304",
+    "createdAt": "2025-08-31T08:11:00.000Z"
+  },
+  {
+    "id": 306,
+    "ketQuaXetNghiemId": 306,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn305.pdf",
+    "ngayTao": "2025-09-04",
+    "ghiChu": "Tài liệu 305",
+    "createdAt": "2025-11-13T10:16:00.000Z"
+  },
+  {
+    "id": 307,
+    "ketQuaXetNghiemId": 307,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn306.pdf",
+    "ngayTao": "2025-08-25",
+    "ghiChu": "Tài liệu 306",
+    "createdAt": "2025-08-02T20:45:00.000Z"
+  },
+  {
+    "id": 308,
+    "ketQuaXetNghiemId": 308,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn307.pdf",
+    "ngayTao": "2025-10-18",
+    "ghiChu": "Tài liệu 307",
+    "createdAt": "2025-08-02T05:47:00.000Z"
+  },
+  {
+    "id": 309,
+    "ketQuaXetNghiemId": 309,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn308.pdf",
+    "ngayTao": "2025-11-07",
+    "ghiChu": "Tài liệu 308",
+    "createdAt": "2025-07-17T04:16:00.000Z"
+  },
+  {
+    "id": 310,
+    "ketQuaXetNghiemId": 310,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn309.pdf",
+    "ngayTao": "2025-07-19",
+    "ghiChu": "Tài liệu 309",
+    "createdAt": "2025-11-13T13:01:00.000Z"
+  },
+  {
+    "id": 311,
+    "ketQuaXetNghiemId": 311,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn310.pdf",
+    "ngayTao": "2025-08-28",
+    "ghiChu": "Tài liệu 310",
+    "createdAt": "2025-07-27T04:31:00.000Z"
+  },
+  {
+    "id": 312,
+    "ketQuaXetNghiemId": 312,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn311.pdf",
+    "ngayTao": "2025-09-26",
+    "ghiChu": "Tài liệu 311",
+    "createdAt": "2025-08-02T20:49:00.000Z"
+  },
+  {
+    "id": 313,
+    "ketQuaXetNghiemId": 313,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn312.pdf",
+    "ngayTao": "2025-11-01",
+    "ghiChu": "Tài liệu 312",
+    "createdAt": "2025-10-26T03:33:00.000Z"
+  },
+  {
+    "id": 314,
+    "ketQuaXetNghiemId": 314,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn313.pdf",
+    "ngayTao": "2025-09-16",
+    "ghiChu": "Tài liệu 313",
+    "createdAt": "2025-10-08T22:09:00.000Z"
+  },
+  {
+    "id": 315,
+    "ketQuaXetNghiemId": 315,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn314.pdf",
+    "ngayTao": "2025-12-11",
+    "ghiChu": "Tài liệu 314",
+    "createdAt": "2025-08-11T03:13:00.000Z"
+  },
+  {
+    "id": 316,
+    "ketQuaXetNghiemId": 316,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn315.pdf",
+    "ngayTao": "2025-10-11",
+    "ghiChu": "Tài liệu 315",
+    "createdAt": "2025-12-03T06:22:00.000Z"
+  },
+  {
+    "id": 317,
+    "ketQuaXetNghiemId": 317,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn316.pdf",
+    "ngayTao": "2025-08-01",
+    "ghiChu": "Tài liệu 316",
+    "createdAt": "2025-11-25T18:28:00.000Z"
+  },
+  {
+    "id": 318,
+    "ketQuaXetNghiemId": 318,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn317.pdf",
+    "ngayTao": "2025-08-17",
+    "ghiChu": "Tài liệu 317",
+    "createdAt": "2025-07-09T14:16:00.000Z"
+  },
+  {
+    "id": 319,
+    "ketQuaXetNghiemId": 319,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn318.pdf",
+    "ngayTao": "2025-11-10",
+    "ghiChu": "Tài liệu 318",
+    "createdAt": "2025-06-28T03:24:00.000Z"
+  },
+  {
+    "id": 320,
+    "ketQuaXetNghiemId": 320,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn319.pdf",
+    "ngayTao": "2025-09-09",
+    "ghiChu": "Tài liệu 319",
+    "createdAt": "2025-09-17T08:40:00.000Z"
+  },
+  {
+    "id": 321,
+    "ketQuaXetNghiemId": 321,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn320.pdf",
+    "ngayTao": "2025-11-17",
+    "ghiChu": "Tài liệu 320",
+    "createdAt": "2025-09-25T06:31:00.000Z"
+  },
+  {
+    "id": 322,
+    "ketQuaXetNghiemId": 322,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn321.pdf",
+    "ngayTao": "2025-08-31",
+    "ghiChu": "Tài liệu 321",
+    "createdAt": "2025-10-31T15:02:00.000Z"
+  },
+  {
+    "id": 323,
+    "ketQuaXetNghiemId": 323,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn322.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 322",
+    "createdAt": "2025-12-01T09:41:00.000Z"
+  },
+  {
+    "id": 324,
+    "ketQuaXetNghiemId": 324,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn323.pdf",
+    "ngayTao": "2025-11-25",
+    "ghiChu": "Tài liệu 323",
+    "createdAt": "2025-07-22T16:20:00.000Z"
+  },
+  {
+    "id": 325,
+    "ketQuaXetNghiemId": 325,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn324.pdf",
+    "ngayTao": "2025-11-24",
+    "ghiChu": "Tài liệu 324",
+    "createdAt": "2025-07-11T15:58:00.000Z"
+  },
+  {
+    "id": 326,
+    "ketQuaXetNghiemId": 326,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn325.pdf",
+    "ngayTao": "2025-09-10",
+    "ghiChu": "Tài liệu 325",
+    "createdAt": "2025-10-27T04:22:00.000Z"
+  },
+  {
+    "id": 327,
+    "ketQuaXetNghiemId": 327,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn326.pdf",
+    "ngayTao": "2025-10-26",
+    "ghiChu": "Tài liệu 326",
+    "createdAt": "2025-07-25T19:37:00.000Z"
+  },
+  {
+    "id": 328,
+    "ketQuaXetNghiemId": 328,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn327.pdf",
+    "ngayTao": "2025-07-07",
+    "ghiChu": "Tài liệu 327",
+    "createdAt": "2025-11-30T02:48:00.000Z"
+  },
+  {
+    "id": 329,
+    "ketQuaXetNghiemId": 329,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn328.pdf",
+    "ngayTao": "2025-10-05",
+    "ghiChu": "Tài liệu 328",
+    "createdAt": "2025-12-09T13:13:00.000Z"
+  },
+  {
+    "id": 330,
+    "ketQuaXetNghiemId": 330,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn329.pdf",
+    "ngayTao": "2025-11-16",
+    "ghiChu": "Tài liệu 329",
+    "createdAt": "2025-12-02T09:57:00.000Z"
+  },
+  {
+    "id": 331,
+    "ketQuaXetNghiemId": 331,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn330.pdf",
+    "ngayTao": "2025-09-02",
+    "ghiChu": "Tài liệu 330",
+    "createdAt": "2025-12-09T07:09:00.000Z"
+  },
+  {
+    "id": 332,
+    "ketQuaXetNghiemId": 332,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn331.pdf",
+    "ngayTao": "2025-12-11",
+    "ghiChu": "Tài liệu 331",
+    "createdAt": "2025-08-19T15:22:00.000Z"
+  },
+  {
+    "id": 333,
+    "ketQuaXetNghiemId": 333,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn332.pdf",
+    "ngayTao": "2025-09-04",
+    "ghiChu": "Tài liệu 332",
+    "createdAt": "2025-11-27T15:38:00.000Z"
+  },
+  {
+    "id": 334,
+    "ketQuaXetNghiemId": 334,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn333.pdf",
+    "ngayTao": "2025-07-21",
+    "ghiChu": "Tài liệu 333",
+    "createdAt": "2025-08-13T00:32:00.000Z"
+  },
+  {
+    "id": 335,
+    "ketQuaXetNghiemId": 335,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn334.pdf",
+    "ngayTao": "2025-09-12",
+    "ghiChu": "Tài liệu 334",
+    "createdAt": "2025-10-17T00:50:00.000Z"
+  },
+  {
+    "id": 336,
+    "ketQuaXetNghiemId": 336,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn335.pdf",
+    "ngayTao": "2025-07-17",
+    "ghiChu": "Tài liệu 335",
+    "createdAt": "2025-06-30T18:05:00.000Z"
+  },
+  {
+    "id": 337,
+    "ketQuaXetNghiemId": 337,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn336.pdf",
+    "ngayTao": "2025-08-12",
+    "ghiChu": "Tài liệu 336",
+    "createdAt": "2025-07-24T01:57:00.000Z"
+  },
+  {
+    "id": 338,
+    "ketQuaXetNghiemId": 338,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn337.pdf",
+    "ngayTao": "2025-08-06",
+    "ghiChu": "Tài liệu 337",
+    "createdAt": "2025-07-06T12:30:00.000Z"
+  },
+  {
+    "id": 339,
+    "ketQuaXetNghiemId": 339,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn338.pdf",
+    "ngayTao": "2025-09-08",
+    "ghiChu": "Tài liệu 338",
+    "createdAt": "2025-11-04T19:20:00.000Z"
+  },
+  {
+    "id": 340,
+    "ketQuaXetNghiemId": 340,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn339.pdf",
+    "ngayTao": "2025-07-24",
+    "ghiChu": "Tài liệu 339",
+    "createdAt": "2025-11-30T10:23:00.000Z"
+  },
+  {
+    "id": 341,
+    "ketQuaXetNghiemId": 341,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn340.pdf",
+    "ngayTao": "2025-08-16",
+    "ghiChu": "Tài liệu 340",
+    "createdAt": "2025-07-18T22:15:00.000Z"
+  },
+  {
+    "id": 342,
+    "ketQuaXetNghiemId": 342,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn341.pdf",
+    "ngayTao": "2025-11-26",
+    "ghiChu": "Tài liệu 341",
+    "createdAt": "2025-07-17T22:53:00.000Z"
+  },
+  {
+    "id": 343,
+    "ketQuaXetNghiemId": 343,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn342.pdf",
+    "ngayTao": "2025-10-28",
+    "ghiChu": "Tài liệu 342",
+    "createdAt": "2025-07-19T15:17:00.000Z"
+  },
+  {
+    "id": 344,
+    "ketQuaXetNghiemId": 344,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn343.pdf",
+    "ngayTao": "2025-10-13",
+    "ghiChu": "Tài liệu 343",
+    "createdAt": "2025-09-14T14:08:00.000Z"
+  },
+  {
+    "id": 345,
+    "ketQuaXetNghiemId": 345,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn344.pdf",
+    "ngayTao": "2025-07-07",
+    "ghiChu": "Tài liệu 344",
+    "createdAt": "2025-09-28T01:15:00.000Z"
+  },
+  {
+    "id": 346,
+    "ketQuaXetNghiemId": 346,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn345.pdf",
+    "ngayTao": "2025-12-03",
+    "ghiChu": "Tài liệu 345",
+    "createdAt": "2025-09-13T09:27:00.000Z"
+  },
+  {
+    "id": 347,
+    "ketQuaXetNghiemId": 347,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn346.pdf",
+    "ngayTao": "2025-11-25",
+    "ghiChu": "Tài liệu 346",
+    "createdAt": "2025-12-16T12:46:00.000Z"
+  },
+  {
+    "id": 348,
+    "ketQuaXetNghiemId": 348,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn347.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 347",
+    "createdAt": "2025-10-27T08:42:00.000Z"
+  },
+  {
+    "id": 349,
+    "ketQuaXetNghiemId": 349,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn348.pdf",
+    "ngayTao": "2025-08-13",
+    "ghiChu": "Tài liệu 348",
+    "createdAt": "2025-07-18T04:34:00.000Z"
+  },
+  {
+    "id": 350,
+    "ketQuaXetNghiemId": 350,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn349.pdf",
+    "ngayTao": "2025-08-06",
+    "ghiChu": "Tài liệu 349",
+    "createdAt": "2025-08-30T20:08:00.000Z"
+  },
+  {
+    "id": 351,
+    "ketQuaXetNghiemId": 351,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn350.pdf",
+    "ngayTao": "2025-11-18",
+    "ghiChu": "Tài liệu 350",
+    "createdAt": "2025-07-24T10:00:00.000Z"
+  },
+  {
+    "id": 352,
+    "ketQuaXetNghiemId": 352,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn351.pdf",
+    "ngayTao": "2025-09-21",
+    "ghiChu": "Tài liệu 351",
+    "createdAt": "2025-07-02T07:44:00.000Z"
+  },
+  {
+    "id": 353,
+    "ketQuaXetNghiemId": 353,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn352.pdf",
+    "ngayTao": "2025-12-18",
+    "ghiChu": "Tài liệu 352",
+    "createdAt": "2025-10-28T03:41:00.000Z"
+  },
+  {
+    "id": 354,
+    "ketQuaXetNghiemId": 354,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn353.pdf",
+    "ngayTao": "2025-07-29",
+    "ghiChu": "Tài liệu 353",
+    "createdAt": "2025-10-21T23:21:00.000Z"
+  },
+  {
+    "id": 355,
+    "ketQuaXetNghiemId": 355,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn354.pdf",
+    "ngayTao": "2025-10-18",
+    "ghiChu": "Tài liệu 354",
+    "createdAt": "2025-09-19T23:21:00.000Z"
+  },
+  {
+    "id": 356,
+    "ketQuaXetNghiemId": 356,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn355.pdf",
+    "ngayTao": "2025-07-16",
+    "ghiChu": "Tài liệu 355",
+    "createdAt": "2025-12-05T22:24:00.000Z"
+  },
+  {
+    "id": 357,
+    "ketQuaXetNghiemId": 357,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn356.pdf",
+    "ngayTao": "2025-12-15",
+    "ghiChu": "Tài liệu 356",
+    "createdAt": "2025-11-05T11:29:00.000Z"
+  },
+  {
+    "id": 358,
+    "ketQuaXetNghiemId": 358,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn357.pdf",
+    "ngayTao": "2025-10-10",
+    "ghiChu": "Tài liệu 357",
+    "createdAt": "2025-10-21T00:09:00.000Z"
+  },
+  {
+    "id": 359,
+    "ketQuaXetNghiemId": 359,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn358.pdf",
+    "ngayTao": "2025-08-08",
+    "ghiChu": "Tài liệu 358",
+    "createdAt": "2025-10-05T22:07:00.000Z"
+  },
+  {
+    "id": 360,
+    "ketQuaXetNghiemId": 360,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn359.pdf",
+    "ngayTao": "2025-08-06",
+    "ghiChu": "Tài liệu 359",
+    "createdAt": "2025-10-06T14:09:00.000Z"
+  },
+  {
+    "id": 361,
+    "ketQuaXetNghiemId": 361,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn360.pdf",
+    "ngayTao": "2025-06-28",
+    "ghiChu": "Tài liệu 360",
+    "createdAt": "2025-08-04T19:03:00.000Z"
+  },
+  {
+    "id": 362,
+    "ketQuaXetNghiemId": 362,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn361.pdf",
+    "ngayTao": "2025-07-01",
+    "ghiChu": "Tài liệu 361",
+    "createdAt": "2025-09-04T09:23:00.000Z"
+  },
+  {
+    "id": 363,
+    "ketQuaXetNghiemId": 363,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn362.pdf",
+    "ngayTao": "2025-12-15",
+    "ghiChu": "Tài liệu 362",
+    "createdAt": "2025-07-08T21:46:00.000Z"
+  },
+  {
+    "id": 364,
+    "ketQuaXetNghiemId": 364,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn363.pdf",
+    "ngayTao": "2025-10-02",
+    "ghiChu": "Tài liệu 363",
+    "createdAt": "2025-07-21T17:13:00.000Z"
+  },
+  {
+    "id": 365,
+    "ketQuaXetNghiemId": 365,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn364.pdf",
+    "ngayTao": "2025-07-25",
+    "ghiChu": "Tài liệu 364",
+    "createdAt": "2025-10-09T19:47:00.000Z"
+  },
+  {
+    "id": 366,
+    "ketQuaXetNghiemId": 366,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn365.pdf",
+    "ngayTao": "2025-10-03",
+    "ghiChu": "Tài liệu 365",
+    "createdAt": "2025-12-13T01:55:00.000Z"
+  },
+  {
+    "id": 367,
+    "ketQuaXetNghiemId": 367,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn366.pdf",
+    "ngayTao": "2025-10-02",
+    "ghiChu": "Tài liệu 366",
+    "createdAt": "2025-10-30T19:52:00.000Z"
+  },
+  {
+    "id": 368,
+    "ketQuaXetNghiemId": 368,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn367.pdf",
+    "ngayTao": "2025-11-20",
+    "ghiChu": "Tài liệu 367",
+    "createdAt": "2025-07-20T15:38:00.000Z"
+  },
+  {
+    "id": 369,
+    "ketQuaXetNghiemId": 369,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn368.pdf",
+    "ngayTao": "2025-08-15",
+    "ghiChu": "Tài liệu 368",
+    "createdAt": "2025-12-16T08:24:00.000Z"
+  },
+  {
+    "id": 370,
+    "ketQuaXetNghiemId": 370,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn369.pdf",
+    "ngayTao": "2025-06-28",
+    "ghiChu": "Tài liệu 369",
+    "createdAt": "2025-10-07T01:14:00.000Z"
+  },
+  {
+    "id": 371,
+    "ketQuaXetNghiemId": 371,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn370.pdf",
+    "ngayTao": "2025-09-11",
+    "ghiChu": "Tài liệu 370",
+    "createdAt": "2025-10-26T19:06:00.000Z"
+  },
+  {
+    "id": 372,
+    "ketQuaXetNghiemId": 372,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn371.pdf",
+    "ngayTao": "2025-12-16",
+    "ghiChu": "Tài liệu 371",
+    "createdAt": "2025-12-04T14:43:00.000Z"
+  },
+  {
+    "id": 373,
+    "ketQuaXetNghiemId": 373,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn372.pdf",
+    "ngayTao": "2025-11-27",
+    "ghiChu": "Tài liệu 372",
+    "createdAt": "2025-12-02T16:22:00.000Z"
+  },
+  {
+    "id": 374,
+    "ketQuaXetNghiemId": 374,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn373.pdf",
+    "ngayTao": "2025-09-28",
+    "ghiChu": "Tài liệu 373",
+    "createdAt": "2025-11-12T14:27:00.000Z"
+  },
+  {
+    "id": 375,
+    "ketQuaXetNghiemId": 375,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn374.pdf",
+    "ngayTao": "2025-11-24",
+    "ghiChu": "Tài liệu 374",
+    "createdAt": "2025-09-16T00:04:00.000Z"
+  },
+  {
+    "id": 376,
+    "ketQuaXetNghiemId": 376,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn375.pdf",
+    "ngayTao": "2025-09-21",
+    "ghiChu": "Tài liệu 375",
+    "createdAt": "2025-11-21T11:14:00.000Z"
+  },
+  {
+    "id": 377,
+    "ketQuaXetNghiemId": 377,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn376.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 376",
+    "createdAt": "2025-12-02T02:51:00.000Z"
+  },
+  {
+    "id": 378,
+    "ketQuaXetNghiemId": 378,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn377.pdf",
+    "ngayTao": "2025-11-10",
+    "ghiChu": "Tài liệu 377",
+    "createdAt": "2025-12-14T20:34:00.000Z"
+  },
+  {
+    "id": 379,
+    "ketQuaXetNghiemId": 379,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn378.pdf",
+    "ngayTao": "2025-07-18",
+    "ghiChu": "Tài liệu 378",
+    "createdAt": "2025-09-04T07:08:00.000Z"
+  },
+  {
+    "id": 380,
+    "ketQuaXetNghiemId": 380,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn379.pdf",
+    "ngayTao": "2025-11-19",
+    "ghiChu": "Tài liệu 379",
+    "createdAt": "2025-12-04T14:33:00.000Z"
+  },
+  {
+    "id": 381,
+    "ketQuaXetNghiemId": 381,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn380.pdf",
+    "ngayTao": "2025-11-12",
+    "ghiChu": "Tài liệu 380",
+    "createdAt": "2025-12-10T14:37:00.000Z"
+  },
+  {
+    "id": 382,
+    "ketQuaXetNghiemId": 382,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn381.pdf",
+    "ngayTao": "2025-09-16",
+    "ghiChu": "Tài liệu 381",
+    "createdAt": "2025-12-18T06:40:00.000Z"
+  },
+  {
+    "id": 383,
+    "ketQuaXetNghiemId": 383,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn382.pdf",
+    "ngayTao": "2025-11-12",
+    "ghiChu": "Tài liệu 382",
+    "createdAt": "2025-10-10T01:31:00.000Z"
+  },
+  {
+    "id": 384,
+    "ketQuaXetNghiemId": 384,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn383.pdf",
+    "ngayTao": "2025-08-07",
+    "ghiChu": "Tài liệu 383",
+    "createdAt": "2025-06-27T07:57:00.000Z"
+  },
+  {
+    "id": 385,
+    "ketQuaXetNghiemId": 385,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn384.pdf",
+    "ngayTao": "2025-07-16",
+    "ghiChu": "Tài liệu 384",
+    "createdAt": "2025-06-24T10:03:00.000Z"
+  },
+  {
+    "id": 386,
+    "ketQuaXetNghiemId": 386,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn385.pdf",
+    "ngayTao": "2025-07-15",
+    "ghiChu": "Tài liệu 385",
+    "createdAt": "2025-07-12T18:25:00.000Z"
+  },
+  {
+    "id": 387,
+    "ketQuaXetNghiemId": 387,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn386.pdf",
+    "ngayTao": "2025-09-28",
+    "ghiChu": "Tài liệu 386",
+    "createdAt": "2025-10-06T06:57:00.000Z"
+  },
+  {
+    "id": 388,
+    "ketQuaXetNghiemId": 388,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn387.pdf",
+    "ngayTao": "2025-07-28",
+    "ghiChu": "Tài liệu 387",
+    "createdAt": "2025-09-08T16:35:00.000Z"
+  },
+  {
+    "id": 389,
+    "ketQuaXetNghiemId": 389,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn388.pdf",
+    "ngayTao": "2025-09-13",
+    "ghiChu": "Tài liệu 388",
+    "createdAt": "2025-08-14T13:09:00.000Z"
+  },
+  {
+    "id": 390,
+    "ketQuaXetNghiemId": 390,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn389.pdf",
+    "ngayTao": "2025-08-16",
+    "ghiChu": "Tài liệu 389",
+    "createdAt": "2025-07-19T13:37:00.000Z"
+  },
+  {
+    "id": 391,
+    "ketQuaXetNghiemId": 391,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn390.pdf",
+    "ngayTao": "2025-08-13",
+    "ghiChu": "Tài liệu 390",
+    "createdAt": "2025-09-04T00:56:00.000Z"
+  },
+  {
+    "id": 392,
+    "ketQuaXetNghiemId": 392,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn391.pdf",
+    "ngayTao": "2025-07-13",
+    "ghiChu": "Tài liệu 391",
+    "createdAt": "2025-11-15T10:40:00.000Z"
+  },
+  {
+    "id": 393,
+    "ketQuaXetNghiemId": 393,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn392.pdf",
+    "ngayTao": "2025-10-18",
+    "ghiChu": "Tài liệu 392",
+    "createdAt": "2025-11-23T15:53:00.000Z"
+  },
+  {
+    "id": 394,
+    "ketQuaXetNghiemId": 394,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn393.pdf",
+    "ngayTao": "2025-11-24",
+    "ghiChu": "Tài liệu 393",
+    "createdAt": "2025-09-30T06:48:00.000Z"
+  },
+  {
+    "id": 395,
+    "ketQuaXetNghiemId": 395,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn394.pdf",
+    "ngayTao": "2025-10-09",
+    "ghiChu": "Tài liệu 394",
+    "createdAt": "2025-09-23T01:09:00.000Z"
+  },
+  {
+    "id": 396,
+    "ketQuaXetNghiemId": 396,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn395.pdf",
+    "ngayTao": "2025-10-22",
+    "ghiChu": "Tài liệu 395",
+    "createdAt": "2025-10-19T19:06:00.000Z"
+  },
+  {
+    "id": 397,
+    "ketQuaXetNghiemId": 397,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn396.pdf",
+    "ngayTao": "2025-08-02",
+    "ghiChu": "Tài liệu 396",
+    "createdAt": "2025-10-03T06:01:00.000Z"
+  },
+  {
+    "id": 398,
+    "ketQuaXetNghiemId": 398,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn397.pdf",
+    "ngayTao": "2025-11-19",
+    "ghiChu": "Tài liệu 397",
+    "createdAt": "2025-10-25T13:59:00.000Z"
+  },
+  {
+    "id": 399,
+    "ketQuaXetNghiemId": 399,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn398.pdf",
+    "ngayTao": "2025-11-29",
+    "ghiChu": "Tài liệu 398",
+    "createdAt": "2025-09-07T16:25:00.000Z"
+  },
+  {
+    "id": 400,
+    "ketQuaXetNghiemId": 400,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn399.pdf",
+    "ngayTao": "2025-12-04",
+    "ghiChu": "Tài liệu 399",
+    "createdAt": "2025-10-03T03:22:00.000Z"
+  },
+  {
+    "id": 401,
+    "ketQuaXetNghiemId": 401,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn400.pdf",
+    "ngayTao": "2025-10-16",
+    "ghiChu": "Tài liệu 400",
+    "createdAt": "2025-08-06T23:44:00.000Z"
+  },
+  {
+    "id": 402,
+    "ketQuaXetNghiemId": 402,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn401.pdf",
+    "ngayTao": "2025-07-29",
+    "ghiChu": "Tài liệu 401",
+    "createdAt": "2025-07-17T02:23:00.000Z"
+  },
+  {
+    "id": 403,
+    "ketQuaXetNghiemId": 403,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn402.pdf",
+    "ngayTao": "2025-08-04",
+    "ghiChu": "Tài liệu 402",
+    "createdAt": "2025-10-13T21:59:00.000Z"
+  },
+  {
+    "id": 404,
+    "ketQuaXetNghiemId": 404,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn403.pdf",
+    "ngayTao": "2025-08-11",
+    "ghiChu": "Tài liệu 403",
+    "createdAt": "2025-12-13T07:42:00.000Z"
+  },
+  {
+    "id": 405,
+    "ketQuaXetNghiemId": 405,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn404.pdf",
+    "ngayTao": "2025-12-12",
+    "ghiChu": "Tài liệu 404",
+    "createdAt": "2025-12-03T21:34:00.000Z"
+  },
+  {
+    "id": 406,
+    "ketQuaXetNghiemId": 406,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn405.pdf",
+    "ngayTao": "2025-08-25",
+    "ghiChu": "Tài liệu 405",
+    "createdAt": "2025-07-22T09:06:00.000Z"
+  },
+  {
+    "id": 407,
+    "ketQuaXetNghiemId": 407,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn406.pdf",
+    "ngayTao": "2025-09-06",
+    "ghiChu": "Tài liệu 406",
+    "createdAt": "2025-10-08T18:45:00.000Z"
+  },
+  {
+    "id": 408,
+    "ketQuaXetNghiemId": 408,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn407.pdf",
+    "ngayTao": "2025-10-11",
+    "ghiChu": "Tài liệu 407",
+    "createdAt": "2025-11-19T04:40:00.000Z"
+  },
+  {
+    "id": 409,
+    "ketQuaXetNghiemId": 409,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn408.pdf",
+    "ngayTao": "2025-08-11",
+    "ghiChu": "Tài liệu 408",
+    "createdAt": "2025-06-23T07:31:00.000Z"
+  },
+  {
+    "id": 410,
+    "ketQuaXetNghiemId": 410,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn409.pdf",
+    "ngayTao": "2025-10-12",
+    "ghiChu": "Tài liệu 409",
+    "createdAt": "2025-09-16T00:37:00.000Z"
+  },
+  {
+    "id": 411,
+    "ketQuaXetNghiemId": 411,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn410.pdf",
+    "ngayTao": "2025-08-08",
+    "ghiChu": "Tài liệu 410",
+    "createdAt": "2025-12-11T12:37:00.000Z"
+  },
+  {
+    "id": 412,
+    "ketQuaXetNghiemId": 412,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn411.pdf",
+    "ngayTao": "2025-08-04",
+    "ghiChu": "Tài liệu 411",
+    "createdAt": "2025-12-17T15:09:00.000Z"
+  },
+  {
+    "id": 413,
+    "ketQuaXetNghiemId": 413,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn412.pdf",
+    "ngayTao": "2025-10-29",
+    "ghiChu": "Tài liệu 412",
+    "createdAt": "2025-07-27T04:22:00.000Z"
+  },
+  {
+    "id": 414,
+    "ketQuaXetNghiemId": 414,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn413.pdf",
+    "ngayTao": "2025-11-26",
+    "ghiChu": "Tài liệu 413",
+    "createdAt": "2025-08-18T08:10:00.000Z"
+  },
+  {
+    "id": 415,
+    "ketQuaXetNghiemId": 415,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn414.pdf",
+    "ngayTao": "2025-11-06",
+    "ghiChu": "Tài liệu 414",
+    "createdAt": "2025-10-29T11:42:00.000Z"
+  },
+  {
+    "id": 416,
+    "ketQuaXetNghiemId": 416,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn415.pdf",
+    "ngayTao": "2025-11-17",
+    "ghiChu": "Tài liệu 415",
+    "createdAt": "2025-07-20T12:19:00.000Z"
+  },
+  {
+    "id": 417,
+    "ketQuaXetNghiemId": 417,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn416.pdf",
+    "ngayTao": "2025-07-06",
+    "ghiChu": "Tài liệu 416",
+    "createdAt": "2025-08-23T21:30:00.000Z"
+  },
+  {
+    "id": 418,
+    "ketQuaXetNghiemId": 418,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn417.pdf",
+    "ngayTao": "2025-11-29",
+    "ghiChu": "Tài liệu 417",
+    "createdAt": "2025-07-15T20:05:00.000Z"
+  },
+  {
+    "id": 419,
+    "ketQuaXetNghiemId": 419,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn418.pdf",
+    "ngayTao": "2025-08-29",
+    "ghiChu": "Tài liệu 418",
+    "createdAt": "2025-10-16T11:25:00.000Z"
+  },
+  {
+    "id": 420,
+    "ketQuaXetNghiemId": 420,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn419.pdf",
+    "ngayTao": "2025-09-13",
+    "ghiChu": "Tài liệu 419",
+    "createdAt": "2025-07-22T23:06:00.000Z"
+  },
+  {
+    "id": 421,
+    "ketQuaXetNghiemId": 421,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn420.pdf",
+    "ngayTao": "2025-09-20",
+    "ghiChu": "Tài liệu 420",
+    "createdAt": "2025-11-23T23:56:00.000Z"
+  },
+  {
+    "id": 422,
+    "ketQuaXetNghiemId": 422,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn421.pdf",
+    "ngayTao": "2025-10-12",
+    "ghiChu": "Tài liệu 421",
+    "createdAt": "2025-07-01T04:55:00.000Z"
+  },
+  {
+    "id": 423,
+    "ketQuaXetNghiemId": 423,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn422.pdf",
+    "ngayTao": "2025-11-08",
+    "ghiChu": "Tài liệu 422",
+    "createdAt": "2025-12-11T10:55:00.000Z"
+  },
+  {
+    "id": 424,
+    "ketQuaXetNghiemId": 424,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn423.pdf",
+    "ngayTao": "2025-11-22",
+    "ghiChu": "Tài liệu 423",
+    "createdAt": "2025-08-02T17:46:00.000Z"
+  },
+  {
+    "id": 425,
+    "ketQuaXetNghiemId": 425,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn424.pdf",
+    "ngayTao": "2025-08-01",
+    "ghiChu": "Tài liệu 424",
+    "createdAt": "2025-12-10T10:16:00.000Z"
+  },
+  {
+    "id": 426,
+    "ketQuaXetNghiemId": 426,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn425.pdf",
+    "ngayTao": "2025-11-20",
+    "ghiChu": "Tài liệu 425",
+    "createdAt": "2025-10-27T08:53:00.000Z"
+  },
+  {
+    "id": 427,
+    "ketQuaXetNghiemId": 427,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn426.pdf",
+    "ngayTao": "2025-11-23",
+    "ghiChu": "Tài liệu 426",
+    "createdAt": "2025-07-02T08:55:00.000Z"
+  },
+  {
+    "id": 428,
+    "ketQuaXetNghiemId": 428,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn427.pdf",
+    "ngayTao": "2025-09-20",
+    "ghiChu": "Tài liệu 427",
+    "createdAt": "2025-08-28T13:43:00.000Z"
+  },
+  {
+    "id": 429,
+    "ketQuaXetNghiemId": 429,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn428.pdf",
+    "ngayTao": "2025-08-28",
+    "ghiChu": "Tài liệu 428",
+    "createdAt": "2025-12-18T07:44:00.000Z"
+  },
+  {
+    "id": 430,
+    "ketQuaXetNghiemId": 430,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn429.pdf",
+    "ngayTao": "2025-10-11",
+    "ghiChu": "Tài liệu 429",
+    "createdAt": "2025-09-01T13:42:00.000Z"
+  },
+  {
+    "id": 431,
+    "ketQuaXetNghiemId": 431,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn430.pdf",
+    "ngayTao": "2025-08-30",
+    "ghiChu": "Tài liệu 430",
+    "createdAt": "2025-06-28T06:18:00.000Z"
+  },
+  {
+    "id": 432,
+    "ketQuaXetNghiemId": 432,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn431.pdf",
+    "ngayTao": "2025-07-14",
+    "ghiChu": "Tài liệu 431",
+    "createdAt": "2025-11-29T23:33:00.000Z"
+  },
+  {
+    "id": 433,
+    "ketQuaXetNghiemId": 433,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn432.pdf",
+    "ngayTao": "2025-08-12",
+    "ghiChu": "Tài liệu 432",
+    "createdAt": "2025-07-19T05:49:00.000Z"
+  },
+  {
+    "id": 434,
+    "ketQuaXetNghiemId": 434,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn433.pdf",
+    "ngayTao": "2025-11-29",
+    "ghiChu": "Tài liệu 433",
+    "createdAt": "2025-09-12T10:05:00.000Z"
+  },
+  {
+    "id": 435,
+    "ketQuaXetNghiemId": 435,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn434.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 434",
+    "createdAt": "2025-07-30T15:23:00.000Z"
+  },
+  {
+    "id": 436,
+    "ketQuaXetNghiemId": 436,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn435.pdf",
+    "ngayTao": "2025-07-06",
+    "ghiChu": "Tài liệu 435",
+    "createdAt": "2025-12-12T22:00:00.000Z"
+  },
+  {
+    "id": 437,
+    "ketQuaXetNghiemId": 437,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn436.pdf",
+    "ngayTao": "2025-12-13",
+    "ghiChu": "Tài liệu 436",
+    "createdAt": "2025-07-24T18:16:00.000Z"
+  },
+  {
+    "id": 438,
+    "ketQuaXetNghiemId": 438,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn437.pdf",
+    "ngayTao": "2025-08-21",
+    "ghiChu": "Tài liệu 437",
+    "createdAt": "2025-09-11T03:07:00.000Z"
+  },
+  {
+    "id": 439,
+    "ketQuaXetNghiemId": 439,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn438.pdf",
+    "ngayTao": "2025-09-10",
+    "ghiChu": "Tài liệu 438",
+    "createdAt": "2025-09-22T12:54:00.000Z"
+  },
+  {
+    "id": 440,
+    "ketQuaXetNghiemId": 440,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn439.pdf",
+    "ngayTao": "2025-10-01",
+    "ghiChu": "Tài liệu 439",
+    "createdAt": "2025-06-23T12:09:00.000Z"
+  },
+  {
+    "id": 441,
+    "ketQuaXetNghiemId": 441,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn440.pdf",
+    "ngayTao": "2025-12-14",
+    "ghiChu": "Tài liệu 440",
+    "createdAt": "2025-12-01T18:09:00.000Z"
+  },
+  {
+    "id": 442,
+    "ketQuaXetNghiemId": 442,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn441.pdf",
+    "ngayTao": "2025-09-26",
+    "ghiChu": "Tài liệu 441",
+    "createdAt": "2025-09-30T18:17:00.000Z"
+  },
+  {
+    "id": 443,
+    "ketQuaXetNghiemId": 443,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn442.pdf",
+    "ngayTao": "2025-09-09",
+    "ghiChu": "Tài liệu 442",
+    "createdAt": "2025-11-25T01:08:00.000Z"
+  },
+  {
+    "id": 444,
+    "ketQuaXetNghiemId": 444,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn443.pdf",
+    "ngayTao": "2025-12-12",
+    "ghiChu": "Tài liệu 443",
+    "createdAt": "2025-07-05T19:48:00.000Z"
+  },
+  {
+    "id": 445,
+    "ketQuaXetNghiemId": 445,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn444.pdf",
+    "ngayTao": "2025-08-17",
+    "ghiChu": "Tài liệu 444",
+    "createdAt": "2025-09-12T11:56:00.000Z"
+  },
+  {
+    "id": 446,
+    "ketQuaXetNghiemId": 446,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn445.pdf",
+    "ngayTao": "2025-10-22",
+    "ghiChu": "Tài liệu 445",
+    "createdAt": "2025-10-05T08:53:00.000Z"
+  },
+  {
+    "id": 447,
+    "ketQuaXetNghiemId": 447,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn446.pdf",
+    "ngayTao": "2025-08-06",
+    "ghiChu": "Tài liệu 446",
+    "createdAt": "2025-06-28T22:39:00.000Z"
+  },
+  {
+    "id": 448,
+    "ketQuaXetNghiemId": 448,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn447.pdf",
+    "ngayTao": "2025-09-14",
+    "ghiChu": "Tài liệu 447",
+    "createdAt": "2025-09-06T11:39:00.000Z"
+  },
+  {
+    "id": 449,
+    "ketQuaXetNghiemId": 449,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn448.pdf",
+    "ngayTao": "2025-08-16",
+    "ghiChu": "Tài liệu 448",
+    "createdAt": "2025-08-22T15:33:00.000Z"
+  },
+  {
+    "id": 450,
+    "ketQuaXetNghiemId": 450,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn449.pdf",
+    "ngayTao": "2025-12-16",
+    "ghiChu": "Tài liệu 449",
+    "createdAt": "2025-08-01T12:07:00.000Z"
+  },
+  {
+    "id": 451,
+    "ketQuaXetNghiemId": 451,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn450.pdf",
+    "ngayTao": "2025-10-03",
+    "ghiChu": "Tài liệu 450",
+    "createdAt": "2025-11-15T21:07:00.000Z"
+  },
+  {
+    "id": 452,
+    "ketQuaXetNghiemId": 452,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn451.pdf",
+    "ngayTao": "2025-09-26",
+    "ghiChu": "Tài liệu 451",
+    "createdAt": "2025-06-24T07:32:00.000Z"
+  },
+  {
+    "id": 453,
+    "ketQuaXetNghiemId": 453,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn452.pdf",
+    "ngayTao": "2025-12-17",
+    "ghiChu": "Tài liệu 452",
+    "createdAt": "2025-07-22T14:44:00.000Z"
+  },
+  {
+    "id": 454,
+    "ketQuaXetNghiemId": 454,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn453.pdf",
+    "ngayTao": "2025-10-17",
+    "ghiChu": "Tài liệu 453",
+    "createdAt": "2025-09-24T05:39:00.000Z"
+  },
+  {
+    "id": 455,
+    "ketQuaXetNghiemId": 455,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn454.pdf",
+    "ngayTao": "2025-09-06",
+    "ghiChu": "Tài liệu 454",
+    "createdAt": "2025-11-05T14:34:00.000Z"
+  },
+  {
+    "id": 456,
+    "ketQuaXetNghiemId": 456,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn455.pdf",
+    "ngayTao": "2025-09-02",
+    "ghiChu": "Tài liệu 455",
+    "createdAt": "2025-11-05T18:02:00.000Z"
+  },
+  {
+    "id": 457,
+    "ketQuaXetNghiemId": 457,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn456.pdf",
+    "ngayTao": "2025-11-19",
+    "ghiChu": "Tài liệu 456",
+    "createdAt": "2025-10-25T12:25:00.000Z"
+  },
+  {
+    "id": 458,
+    "ketQuaXetNghiemId": 458,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn457.pdf",
+    "ngayTao": "2025-09-05",
+    "ghiChu": "Tài liệu 457",
+    "createdAt": "2025-12-10T00:55:00.000Z"
+  },
+  {
+    "id": 459,
+    "ketQuaXetNghiemId": 459,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn458.pdf",
+    "ngayTao": "2025-10-10",
+    "ghiChu": "Tài liệu 458",
+    "createdAt": "2025-10-13T22:44:00.000Z"
+  },
+  {
+    "id": 460,
+    "ketQuaXetNghiemId": 460,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn459.pdf",
+    "ngayTao": "2025-08-18",
+    "ghiChu": "Tài liệu 459",
+    "createdAt": "2025-08-01T17:12:00.000Z"
+  },
+  {
+    "id": 461,
+    "ketQuaXetNghiemId": 461,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn460.pdf",
+    "ngayTao": "2025-12-12",
+    "ghiChu": "Tài liệu 460",
+    "createdAt": "2025-11-15T05:22:00.000Z"
+  },
+  {
+    "id": 462,
+    "ketQuaXetNghiemId": 462,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn461.pdf",
+    "ngayTao": "2025-08-21",
+    "ghiChu": "Tài liệu 461",
+    "createdAt": "2025-09-26T09:31:00.000Z"
+  },
+  {
+    "id": 463,
+    "ketQuaXetNghiemId": 463,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn462.pdf",
+    "ngayTao": "2025-11-08",
+    "ghiChu": "Tài liệu 462",
+    "createdAt": "2025-08-06T07:51:00.000Z"
+  },
+  {
+    "id": 464,
+    "ketQuaXetNghiemId": 464,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn463.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 463",
+    "createdAt": "2025-07-28T21:50:00.000Z"
+  },
+  {
+    "id": 465,
+    "ketQuaXetNghiemId": 465,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn464.pdf",
+    "ngayTao": "2025-11-30",
+    "ghiChu": "Tài liệu 464",
+    "createdAt": "2025-12-12T00:19:00.000Z"
+  },
+  {
+    "id": 466,
+    "ketQuaXetNghiemId": 466,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn465.pdf",
+    "ngayTao": "2025-08-20",
+    "ghiChu": "Tài liệu 465",
+    "createdAt": "2025-07-14T00:23:00.000Z"
+  },
+  {
+    "id": 467,
+    "ketQuaXetNghiemId": 467,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn466.pdf",
+    "ngayTao": "2025-12-13",
+    "ghiChu": "Tài liệu 466",
+    "createdAt": "2025-10-25T14:30:00.000Z"
+  },
+  {
+    "id": 468,
+    "ketQuaXetNghiemId": 468,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn467.pdf",
+    "ngayTao": "2025-10-13",
+    "ghiChu": "Tài liệu 467",
+    "createdAt": "2025-06-30T19:23:00.000Z"
+  },
+  {
+    "id": 469,
+    "ketQuaXetNghiemId": 469,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn468.pdf",
+    "ngayTao": "2025-07-31",
+    "ghiChu": "Tài liệu 468",
+    "createdAt": "2025-09-17T22:22:00.000Z"
+  },
+  {
+    "id": 470,
+    "ketQuaXetNghiemId": 470,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn469.pdf",
+    "ngayTao": "2025-10-21",
+    "ghiChu": "Tài liệu 469",
+    "createdAt": "2025-07-16T05:52:00.000Z"
+  },
+  {
+    "id": 471,
+    "ketQuaXetNghiemId": 471,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn470.pdf",
+    "ngayTao": "2025-07-24",
+    "ghiChu": "Tài liệu 470",
+    "createdAt": "2025-10-31T12:34:00.000Z"
+  },
+  {
+    "id": 472,
+    "ketQuaXetNghiemId": 472,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn471.pdf",
+    "ngayTao": "2025-09-03",
+    "ghiChu": "Tài liệu 471",
+    "createdAt": "2025-10-18T03:18:00.000Z"
+  },
+  {
+    "id": 473,
+    "ketQuaXetNghiemId": 473,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn472.pdf",
+    "ngayTao": "2025-08-20",
+    "ghiChu": "Tài liệu 472",
+    "createdAt": "2025-07-25T05:42:00.000Z"
+  },
+  {
+    "id": 474,
+    "ketQuaXetNghiemId": 474,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn473.pdf",
+    "ngayTao": "2025-07-15",
+    "ghiChu": "Tài liệu 473",
+    "createdAt": "2025-07-02T16:53:00.000Z"
+  },
+  {
+    "id": 475,
+    "ketQuaXetNghiemId": 475,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn474.pdf",
+    "ngayTao": "2025-07-13",
+    "ghiChu": "Tài liệu 474",
+    "createdAt": "2025-08-03T17:41:00.000Z"
+  },
+  {
+    "id": 476,
+    "ketQuaXetNghiemId": 476,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn475.pdf",
+    "ngayTao": "2025-09-15",
+    "ghiChu": "Tài liệu 475",
+    "createdAt": "2025-09-13T07:29:00.000Z"
+  },
+  {
+    "id": 477,
+    "ketQuaXetNghiemId": 477,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn476.pdf",
+    "ngayTao": "2025-12-06",
+    "ghiChu": "Tài liệu 476",
+    "createdAt": "2025-09-02T06:33:00.000Z"
+  },
+  {
+    "id": 478,
+    "ketQuaXetNghiemId": 478,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn477.pdf",
+    "ngayTao": "2025-07-09",
+    "ghiChu": "Tài liệu 477",
+    "createdAt": "2025-06-23T07:20:00.000Z"
+  },
+  {
+    "id": 479,
+    "ketQuaXetNghiemId": 479,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn478.pdf",
+    "ngayTao": "2025-10-30",
+    "ghiChu": "Tài liệu 478",
+    "createdAt": "2025-06-26T20:06:00.000Z"
+  },
+  {
+    "id": 480,
+    "ketQuaXetNghiemId": 480,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn479.pdf",
+    "ngayTao": "2025-12-03",
+    "ghiChu": "Tài liệu 479",
+    "createdAt": "2025-07-02T07:33:00.000Z"
+  },
+  {
+    "id": 481,
+    "ketQuaXetNghiemId": 481,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn480.pdf",
+    "ngayTao": "2025-10-25",
+    "ghiChu": "Tài liệu 480",
+    "createdAt": "2025-11-11T22:55:00.000Z"
+  },
+  {
+    "id": 482,
+    "ketQuaXetNghiemId": 482,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn481.pdf",
+    "ngayTao": "2025-09-05",
+    "ghiChu": "Tài liệu 481",
+    "createdAt": "2025-08-08T20:41:00.000Z"
+  },
+  {
+    "id": 483,
+    "ketQuaXetNghiemId": 483,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn482.pdf",
+    "ngayTao": "2025-12-13",
+    "ghiChu": "Tài liệu 482",
+    "createdAt": "2025-10-01T21:09:00.000Z"
+  },
+  {
+    "id": 484,
+    "ketQuaXetNghiemId": 484,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn483.pdf",
+    "ngayTao": "2025-07-01",
+    "ghiChu": "Tài liệu 483",
+    "createdAt": "2025-06-28T04:57:00.000Z"
+  },
+  {
+    "id": 485,
+    "ketQuaXetNghiemId": 485,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn484.pdf",
+    "ngayTao": "2025-09-28",
+    "ghiChu": "Tài liệu 484",
+    "createdAt": "2025-12-06T18:17:00.000Z"
+  },
+  {
+    "id": 486,
+    "ketQuaXetNghiemId": 486,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn485.pdf",
+    "ngayTao": "2025-09-19",
+    "ghiChu": "Tài liệu 485",
+    "createdAt": "2025-10-21T07:19:00.000Z"
+  },
+  {
+    "id": 487,
+    "ketQuaXetNghiemId": 487,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn486.pdf",
+    "ngayTao": "2025-07-26",
+    "ghiChu": "Tài liệu 486",
+    "createdAt": "2025-06-30T08:27:00.000Z"
+  },
+  {
+    "id": 488,
+    "ketQuaXetNghiemId": 488,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn487.pdf",
+    "ngayTao": "2025-11-13",
+    "ghiChu": "Tài liệu 487",
+    "createdAt": "2025-10-08T21:59:00.000Z"
+  },
+  {
+    "id": 489,
+    "ketQuaXetNghiemId": 489,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn488.pdf",
+    "ngayTao": "2025-09-24",
+    "ghiChu": "Tài liệu 488",
+    "createdAt": "2025-06-25T14:33:00.000Z"
+  },
+  {
+    "id": 490,
+    "ketQuaXetNghiemId": 490,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn489.pdf",
+    "ngayTao": "2025-08-19",
+    "ghiChu": "Tài liệu 489",
+    "createdAt": "2025-08-30T14:21:00.000Z"
+  },
+  {
+    "id": 491,
+    "ketQuaXetNghiemId": 491,
+    "loaiTaiLieu": "Hình ảnh MRI",
+    "duongDan": "/files/xn490.pdf",
+    "ngayTao": "2025-09-07",
+    "ghiChu": "Tài liệu 490",
+    "createdAt": "2025-10-22T19:48:00.000Z"
+  },
+  {
+    "id": 492,
+    "ketQuaXetNghiemId": 492,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn491.pdf",
+    "ngayTao": "2025-07-28",
+    "ghiChu": "Tài liệu 491",
+    "createdAt": "2025-08-13T18:50:00.000Z"
+  },
+  {
+    "id": 493,
+    "ketQuaXetNghiemId": 493,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn492.pdf",
+    "ngayTao": "2025-11-01",
+    "ghiChu": "Tài liệu 492",
+    "createdAt": "2025-10-22T08:47:00.000Z"
+  },
+  {
+    "id": 494,
+    "ketQuaXetNghiemId": 494,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn493.pdf",
+    "ngayTao": "2025-08-05",
+    "ghiChu": "Tài liệu 493",
+    "createdAt": "2025-09-03T19:29:00.000Z"
+  },
+  {
+    "id": 495,
+    "ketQuaXetNghiemId": 495,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn494.pdf",
+    "ngayTao": "2025-08-06",
+    "ghiChu": "Tài liệu 494",
+    "createdAt": "2025-08-11T05:09:00.000Z"
+  },
+  {
+    "id": 496,
+    "ketQuaXetNghiemId": 496,
+    "loaiTaiLieu": "Hình ảnh CT",
+    "duongDan": "/files/xn495.pdf",
+    "ngayTao": "2025-11-16",
+    "ghiChu": "Tài liệu 495",
+    "createdAt": "2025-07-27T22:26:00.000Z"
+  },
+  {
+    "id": 497,
+    "ketQuaXetNghiemId": 497,
+    "loaiTaiLieu": "Báo cáo xét nghiệm",
+    "duongDan": "/files/xn496.pdf",
+    "ngayTao": "2025-12-18",
+    "ghiChu": "Tài liệu 496",
+    "createdAt": "2025-08-15T18:06:00.000Z"
+  },
+  {
+    "id": 498,
+    "ketQuaXetNghiemId": 498,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn497.pdf",
+    "ngayTao": "2025-12-15",
+    "ghiChu": "Tài liệu 497",
+    "createdAt": "2025-11-14T03:06:00.000Z"
+  },
+  {
+    "id": 499,
+    "ketQuaXetNghiemId": 499,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn498.pdf",
+    "ngayTao": "2025-10-23",
+    "ghiChu": "Tài liệu 498",
+    "createdAt": "2025-07-12T00:16:00.000Z"
+  },
+  {
+    "id": 500,
+    "ketQuaXetNghiemId": 500,
+    "loaiTaiLieu": "Hình ảnh X-quang",
+    "duongDan": "/files/xn499.pdf",
+    "ngayTao": "2025-09-12",
+    "ghiChu": "Tài liệu 499",
+    "createdAt": "2025-11-05T02:33:00.000Z"
+  }
+]

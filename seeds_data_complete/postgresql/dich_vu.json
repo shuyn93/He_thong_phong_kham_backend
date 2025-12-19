@@ -1,0 +1,2002 @@
+[
+  {
+    "id": 1,
+    "code": "DV00001",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 0",
+    "price": 1801532,
+    "chuyenKhoaId": 1,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-19T04:02:00.000Z"
+  },
+  {
+    "id": 2,
+    "code": "DV00002",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Dịch vụ 1",
+    "price": 4425898,
+    "chuyenKhoaId": 2,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-27T13:09:00.000Z"
+  },
+  {
+    "id": 3,
+    "code": "DV00003",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 2",
+    "price": 2817332,
+    "chuyenKhoaId": 3,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-30T13:07:00.000Z"
+  },
+  {
+    "id": 4,
+    "code": "DV00004",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 3",
+    "price": 1253134,
+    "chuyenKhoaId": 4,
+    "status": "AVAILABLE",
+    "createdAt": "2025-03-28T10:12:00.000Z"
+  },
+  {
+    "id": 5,
+    "code": "DV00005",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 4",
+    "price": 2850616,
+    "chuyenKhoaId": 5,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-04T08:58:00.000Z"
+  },
+  {
+    "id": 6,
+    "code": "DV00006",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 5",
+    "price": 960854,
+    "chuyenKhoaId": 6,
+    "status": "AVAILABLE",
+    "createdAt": "2023-10-08T01:19:00.000Z"
+  },
+  {
+    "id": 7,
+    "code": "DV00007",
+    "name": "ECG",
+    "description": "Dịch vụ 6",
+    "price": 4376040,
+    "chuyenKhoaId": 7,
+    "status": "AVAILABLE",
+    "createdAt": "2024-08-11T11:05:00.000Z"
+  },
+  {
+    "id": 8,
+    "code": "DV00008",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 7",
+    "price": 1720295,
+    "chuyenKhoaId": 8,
+    "status": "AVAILABLE",
+    "createdAt": "2025-09-26T08:52:00.000Z"
+  },
+  {
+    "id": 9,
+    "code": "DV00009",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 8",
+    "price": 1225716,
+    "chuyenKhoaId": 9,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-13T16:19:00.000Z"
+  },
+  {
+    "id": 10,
+    "code": "DV00010",
+    "name": "Rút máu",
+    "description": "Dịch vụ 9",
+    "price": 234919,
+    "chuyenKhoaId": 10,
+    "status": "AVAILABLE",
+    "createdAt": "2025-11-26T03:20:00.000Z"
+  },
+  {
+    "id": 11,
+    "code": "DV00011",
+    "name": "ECG",
+    "description": "Dịch vụ 10",
+    "price": 2636634,
+    "chuyenKhoaId": 11,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-15T10:16:00.000Z"
+  },
+  {
+    "id": 12,
+    "code": "DV00012",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 11",
+    "price": 2025368,
+    "chuyenKhoaId": 12,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-11T12:56:00.000Z"
+  },
+  {
+    "id": 13,
+    "code": "DV00013",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 12",
+    "price": 5088210,
+    "chuyenKhoaId": 13,
+    "status": "AVAILABLE",
+    "createdAt": "2025-02-07T08:29:00.000Z"
+  },
+  {
+    "id": 14,
+    "code": "DV00014",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 13",
+    "price": 828475,
+    "chuyenKhoaId": 14,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-29T11:15:00.000Z"
+  },
+  {
+    "id": 15,
+    "code": "DV00015",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 14",
+    "price": 758076,
+    "chuyenKhoaId": 15,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-19T09:39:00.000Z"
+  },
+  {
+    "id": 16,
+    "code": "DV00016",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 15",
+    "price": 2200946,
+    "chuyenKhoaId": 16,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-07T18:33:00.000Z"
+  },
+  {
+    "id": 17,
+    "code": "DV00017",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 16",
+    "price": 2634853,
+    "chuyenKhoaId": 17,
+    "status": "AVAILABLE",
+    "createdAt": "2023-12-12T22:31:00.000Z"
+  },
+  {
+    "id": 18,
+    "code": "DV00018",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 17",
+    "price": 3312485,
+    "chuyenKhoaId": 18,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-04T06:39:00.000Z"
+  },
+  {
+    "id": 19,
+    "code": "DV00019",
+    "name": "Siêu âm bụng",
+    "description": "Dịch vụ 18",
+    "price": 4172011,
+    "chuyenKhoaId": 19,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-23T16:33:00.000Z"
+  },
+  {
+    "id": 20,
+    "code": "DV00020",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 19",
+    "price": 350594,
+    "chuyenKhoaId": 20,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-23T11:37:00.000Z"
+  },
+  {
+    "id": 21,
+    "code": "DV00021",
+    "name": "Rút máu",
+    "description": "Dịch vụ 20",
+    "price": 3583911,
+    "chuyenKhoaId": 21,
+    "status": "AVAILABLE",
+    "createdAt": "2023-02-12T01:16:00.000Z"
+  },
+  {
+    "id": 22,
+    "code": "DV00022",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 21",
+    "price": 3075337,
+    "chuyenKhoaId": 22,
+    "status": "AVAILABLE",
+    "createdAt": "2023-02-23T18:02:00.000Z"
+  },
+  {
+    "id": 23,
+    "code": "DV00023",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 22",
+    "price": 2188312,
+    "chuyenKhoaId": 23,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-29T15:36:00.000Z"
+  },
+  {
+    "id": 24,
+    "code": "DV00024",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 23",
+    "price": 427508,
+    "chuyenKhoaId": 1,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-10T17:16:00.000Z"
+  },
+  {
+    "id": 25,
+    "code": "DV00025",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 24",
+    "price": 3599737,
+    "chuyenKhoaId": 2,
+    "status": "AVAILABLE",
+    "createdAt": "2025-06-26T18:09:00.000Z"
+  },
+  {
+    "id": 26,
+    "code": "DV00026",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 25",
+    "price": 5028460,
+    "chuyenKhoaId": 3,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-14T04:01:00.000Z"
+  },
+  {
+    "id": 27,
+    "code": "DV00027",
+    "name": "ECG",
+    "description": "Dịch vụ 26",
+    "price": 322577,
+    "chuyenKhoaId": 4,
+    "status": "AVAILABLE",
+    "createdAt": "2024-04-06T00:32:00.000Z"
+  },
+  {
+    "id": 28,
+    "code": "DV00028",
+    "name": "ECG",
+    "description": "Dịch vụ 27",
+    "price": 2661989,
+    "chuyenKhoaId": 5,
+    "status": "AVAILABLE",
+    "createdAt": "2024-04-20T16:06:00.000Z"
+  },
+  {
+    "id": 29,
+    "code": "DV00029",
+    "name": "ECG",
+    "description": "Dịch vụ 28",
+    "price": 2563316,
+    "chuyenKhoaId": 6,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-30T07:18:00.000Z"
+  },
+  {
+    "id": 30,
+    "code": "DV00030",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 29",
+    "price": 230968,
+    "chuyenKhoaId": 7,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-10T07:59:00.000Z"
+  },
+  {
+    "id": 31,
+    "code": "DV00031",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 30",
+    "price": 4605148,
+    "chuyenKhoaId": 8,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-08T13:34:00.000Z"
+  },
+  {
+    "id": 32,
+    "code": "DV00032",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 31",
+    "price": 370488,
+    "chuyenKhoaId": 9,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-04T22:29:00.000Z"
+  },
+  {
+    "id": 33,
+    "code": "DV00033",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 32",
+    "price": 3784636,
+    "chuyenKhoaId": 10,
+    "status": "AVAILABLE",
+    "createdAt": "2025-03-31T13:46:00.000Z"
+  },
+  {
+    "id": 34,
+    "code": "DV00034",
+    "name": "Siêu âm bụng",
+    "description": "Dịch vụ 33",
+    "price": 4181236,
+    "chuyenKhoaId": 11,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-24T11:35:00.000Z"
+  },
+  {
+    "id": 35,
+    "code": "DV00035",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 34",
+    "price": 4203999,
+    "chuyenKhoaId": 12,
+    "status": "AVAILABLE",
+    "createdAt": "2024-02-16T13:19:00.000Z"
+  },
+  {
+    "id": 36,
+    "code": "DV00036",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 35",
+    "price": 175092,
+    "chuyenKhoaId": 13,
+    "status": "AVAILABLE",
+    "createdAt": "2023-11-21T08:58:00.000Z"
+  },
+  {
+    "id": 37,
+    "code": "DV00037",
+    "name": "Rút máu",
+    "description": "Dịch vụ 36",
+    "price": 4025783,
+    "chuyenKhoaId": 14,
+    "status": "AVAILABLE",
+    "createdAt": "2024-12-17T17:28:00.000Z"
+  },
+  {
+    "id": 38,
+    "code": "DV00038",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 37",
+    "price": 4150640,
+    "chuyenKhoaId": 15,
+    "status": "AVAILABLE",
+    "createdAt": "2024-12-23T19:56:00.000Z"
+  },
+  {
+    "id": 39,
+    "code": "DV00039",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 38",
+    "price": 1946560,
+    "chuyenKhoaId": 16,
+    "status": "AVAILABLE",
+    "createdAt": "2023-12-19T23:01:00.000Z"
+  },
+  {
+    "id": 40,
+    "code": "DV00040",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 39",
+    "price": 3115116,
+    "chuyenKhoaId": 17,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-05T10:34:00.000Z"
+  },
+  {
+    "id": 41,
+    "code": "DV00041",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 40",
+    "price": 728709,
+    "chuyenKhoaId": 18,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-01T15:30:00.000Z"
+  },
+  {
+    "id": 42,
+    "code": "DV00042",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 41",
+    "price": 1539115,
+    "chuyenKhoaId": 19,
+    "status": "AVAILABLE",
+    "createdAt": "2024-10-06T03:39:00.000Z"
+  },
+  {
+    "id": 43,
+    "code": "DV00043",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 42",
+    "price": 2328792,
+    "chuyenKhoaId": 20,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-22T16:43:00.000Z"
+  },
+  {
+    "id": 44,
+    "code": "DV00044",
+    "name": "ECG",
+    "description": "Dịch vụ 43",
+    "price": 318056,
+    "chuyenKhoaId": 21,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-15T11:00:00.000Z"
+  },
+  {
+    "id": 45,
+    "code": "DV00045",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 44",
+    "price": 4632305,
+    "chuyenKhoaId": 22,
+    "status": "AVAILABLE",
+    "createdAt": "2023-12-02T09:21:00.000Z"
+  },
+  {
+    "id": 46,
+    "code": "DV00046",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 45",
+    "price": 2369006,
+    "chuyenKhoaId": 23,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-27T05:15:00.000Z"
+  },
+  {
+    "id": 47,
+    "code": "DV00047",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 46",
+    "price": 4516677,
+    "chuyenKhoaId": 1,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-26T13:55:00.000Z"
+  },
+  {
+    "id": 48,
+    "code": "DV00048",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 47",
+    "price": 1887704,
+    "chuyenKhoaId": 2,
+    "status": "AVAILABLE",
+    "createdAt": "2025-08-26T13:49:00.000Z"
+  },
+  {
+    "id": 49,
+    "code": "DV00049",
+    "name": "Siêu âm bụng",
+    "description": "Dịch vụ 48",
+    "price": 3738851,
+    "chuyenKhoaId": 3,
+    "status": "AVAILABLE",
+    "createdAt": "2023-12-03T02:33:00.000Z"
+  },
+  {
+    "id": 50,
+    "code": "DV00050",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 49",
+    "price": 3740415,
+    "chuyenKhoaId": 4,
+    "status": "AVAILABLE",
+    "createdAt": "2023-11-24T20:04:00.000Z"
+  },
+  {
+    "id": 51,
+    "code": "DV00051",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 50",
+    "price": 4508744,
+    "chuyenKhoaId": 5,
+    "status": "AVAILABLE",
+    "createdAt": "2022-12-25T00:08:00.000Z"
+  },
+  {
+    "id": 52,
+    "code": "DV00052",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 51",
+    "price": 1365801,
+    "chuyenKhoaId": 6,
+    "status": "AVAILABLE",
+    "createdAt": "2023-07-13T03:33:00.000Z"
+  },
+  {
+    "id": 53,
+    "code": "DV00053",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 52",
+    "price": 1884427,
+    "chuyenKhoaId": 7,
+    "status": "AVAILABLE",
+    "createdAt": "2025-08-04T21:03:00.000Z"
+  },
+  {
+    "id": 54,
+    "code": "DV00054",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Dịch vụ 53",
+    "price": 984180,
+    "chuyenKhoaId": 8,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-25T06:44:00.000Z"
+  },
+  {
+    "id": 55,
+    "code": "DV00055",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 54",
+    "price": 3756278,
+    "chuyenKhoaId": 9,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-29T10:48:00.000Z"
+  },
+  {
+    "id": 56,
+    "code": "DV00056",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 55",
+    "price": 3738475,
+    "chuyenKhoaId": 10,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-08T09:28:00.000Z"
+  },
+  {
+    "id": 57,
+    "code": "DV00057",
+    "name": "Rút máu",
+    "description": "Dịch vụ 56",
+    "price": 1063625,
+    "chuyenKhoaId": 11,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-05T19:16:00.000Z"
+  },
+  {
+    "id": 58,
+    "code": "DV00058",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 57",
+    "price": 1887594,
+    "chuyenKhoaId": 12,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-10T00:46:00.000Z"
+  },
+  {
+    "id": 59,
+    "code": "DV00059",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 58",
+    "price": 1257207,
+    "chuyenKhoaId": 13,
+    "status": "AVAILABLE",
+    "createdAt": "2024-03-06T16:11:00.000Z"
+  },
+  {
+    "id": 60,
+    "code": "DV00060",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 59",
+    "price": 3480181,
+    "chuyenKhoaId": 14,
+    "status": "AVAILABLE",
+    "createdAt": "2025-09-04T18:29:00.000Z"
+  },
+  {
+    "id": 61,
+    "code": "DV00061",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 60",
+    "price": 2467152,
+    "chuyenKhoaId": 15,
+    "status": "AVAILABLE",
+    "createdAt": "2024-07-08T08:10:00.000Z"
+  },
+  {
+    "id": 62,
+    "code": "DV00062",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 61",
+    "price": 1140131,
+    "chuyenKhoaId": 16,
+    "status": "AVAILABLE",
+    "createdAt": "2025-11-30T11:12:00.000Z"
+  },
+  {
+    "id": 63,
+    "code": "DV00063",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 62",
+    "price": 3051970,
+    "chuyenKhoaId": 17,
+    "status": "AVAILABLE",
+    "createdAt": "2023-09-06T14:54:00.000Z"
+  },
+  {
+    "id": 64,
+    "code": "DV00064",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 63",
+    "price": 3381938,
+    "chuyenKhoaId": 18,
+    "status": "AVAILABLE",
+    "createdAt": "2023-03-02T03:59:00.000Z"
+  },
+  {
+    "id": 65,
+    "code": "DV00065",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 64",
+    "price": 4543059,
+    "chuyenKhoaId": 19,
+    "status": "AVAILABLE",
+    "createdAt": "2023-12-29T03:20:00.000Z"
+  },
+  {
+    "id": 66,
+    "code": "DV00066",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 65",
+    "price": 3662143,
+    "chuyenKhoaId": 20,
+    "status": "AVAILABLE",
+    "createdAt": "2024-03-07T18:45:00.000Z"
+  },
+  {
+    "id": 67,
+    "code": "DV00067",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 66",
+    "price": 1082999,
+    "chuyenKhoaId": 21,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-08T07:54:00.000Z"
+  },
+  {
+    "id": 68,
+    "code": "DV00068",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 67",
+    "price": 3715320,
+    "chuyenKhoaId": 22,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-06T18:50:00.000Z"
+  },
+  {
+    "id": 69,
+    "code": "DV00069",
+    "name": "ECG",
+    "description": "Dịch vụ 68",
+    "price": 3888075,
+    "chuyenKhoaId": 23,
+    "status": "AVAILABLE",
+    "createdAt": "2023-06-28T14:55:00.000Z"
+  },
+  {
+    "id": 70,
+    "code": "DV00070",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 69",
+    "price": 914822,
+    "chuyenKhoaId": 1,
+    "status": "AVAILABLE",
+    "createdAt": "2024-04-12T07:45:00.000Z"
+  },
+  {
+    "id": 71,
+    "code": "DV00071",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 70",
+    "price": 552887,
+    "chuyenKhoaId": 2,
+    "status": "AVAILABLE",
+    "createdAt": "2023-07-25T23:01:00.000Z"
+  },
+  {
+    "id": 72,
+    "code": "DV00072",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 71",
+    "price": 3759038,
+    "chuyenKhoaId": 3,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-11T21:29:00.000Z"
+  },
+  {
+    "id": 73,
+    "code": "DV00073",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 72",
+    "price": 3167260,
+    "chuyenKhoaId": 4,
+    "status": "AVAILABLE",
+    "createdAt": "2025-08-25T23:42:00.000Z"
+  },
+  {
+    "id": 74,
+    "code": "DV00074",
+    "name": "Rút máu",
+    "description": "Dịch vụ 73",
+    "price": 3549344,
+    "chuyenKhoaId": 5,
+    "status": "AVAILABLE",
+    "createdAt": "2025-09-08T17:32:00.000Z"
+  },
+  {
+    "id": 75,
+    "code": "DV00075",
+    "name": "ECG",
+    "description": "Dịch vụ 74",
+    "price": 505355,
+    "chuyenKhoaId": 6,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-14T09:30:00.000Z"
+  },
+  {
+    "id": 76,
+    "code": "DV00076",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 75",
+    "price": 4755007,
+    "chuyenKhoaId": 7,
+    "status": "AVAILABLE",
+    "createdAt": "2025-02-22T20:07:00.000Z"
+  },
+  {
+    "id": 77,
+    "code": "DV00077",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 76",
+    "price": 2579907,
+    "chuyenKhoaId": 8,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-14T08:33:00.000Z"
+  },
+  {
+    "id": 78,
+    "code": "DV00078",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 77",
+    "price": 669294,
+    "chuyenKhoaId": 9,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-30T03:08:00.000Z"
+  },
+  {
+    "id": 79,
+    "code": "DV00079",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 78",
+    "price": 395980,
+    "chuyenKhoaId": 10,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-12T12:59:00.000Z"
+  },
+  {
+    "id": 80,
+    "code": "DV00080",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 79",
+    "price": 1680411,
+    "chuyenKhoaId": 11,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-09T01:31:00.000Z"
+  },
+  {
+    "id": 81,
+    "code": "DV00081",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 80",
+    "price": 2689254,
+    "chuyenKhoaId": 12,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-17T22:35:00.000Z"
+  },
+  {
+    "id": 82,
+    "code": "DV00082",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 81",
+    "price": 3665820,
+    "chuyenKhoaId": 13,
+    "status": "AVAILABLE",
+    "createdAt": "2023-03-27T00:40:00.000Z"
+  },
+  {
+    "id": 83,
+    "code": "DV00083",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 82",
+    "price": 4169141,
+    "chuyenKhoaId": 14,
+    "status": "AVAILABLE",
+    "createdAt": "2024-08-24T19:32:00.000Z"
+  },
+  {
+    "id": 84,
+    "code": "DV00084",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 83",
+    "price": 3339966,
+    "chuyenKhoaId": 15,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-03T19:08:00.000Z"
+  },
+  {
+    "id": 85,
+    "code": "DV00085",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 84",
+    "price": 1200539,
+    "chuyenKhoaId": 16,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-26T08:43:00.000Z"
+  },
+  {
+    "id": 86,
+    "code": "DV00086",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 85",
+    "price": 1809082,
+    "chuyenKhoaId": 17,
+    "status": "AVAILABLE",
+    "createdAt": "2024-08-27T01:12:00.000Z"
+  },
+  {
+    "id": 87,
+    "code": "DV00087",
+    "name": "Rút máu",
+    "description": "Dịch vụ 86",
+    "price": 3402191,
+    "chuyenKhoaId": 18,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-16T00:59:00.000Z"
+  },
+  {
+    "id": 88,
+    "code": "DV00088",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Dịch vụ 87",
+    "price": 3967504,
+    "chuyenKhoaId": 19,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-24T18:48:00.000Z"
+  },
+  {
+    "id": 89,
+    "code": "DV00089",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 88",
+    "price": 1990549,
+    "chuyenKhoaId": 20,
+    "status": "AVAILABLE",
+    "createdAt": "2023-07-25T05:18:00.000Z"
+  },
+  {
+    "id": 90,
+    "code": "DV00090",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 89",
+    "price": 876365,
+    "chuyenKhoaId": 21,
+    "status": "AVAILABLE",
+    "createdAt": "2024-03-28T00:33:00.000Z"
+  },
+  {
+    "id": 91,
+    "code": "DV00091",
+    "name": "ECG",
+    "description": "Dịch vụ 90",
+    "price": 640505,
+    "chuyenKhoaId": 22,
+    "status": "AVAILABLE",
+    "createdAt": "2024-09-17T20:58:00.000Z"
+  },
+  {
+    "id": 92,
+    "code": "DV00092",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 91",
+    "price": 4956029,
+    "chuyenKhoaId": 23,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-10T11:09:00.000Z"
+  },
+  {
+    "id": 93,
+    "code": "DV00093",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 92",
+    "price": 5041958,
+    "chuyenKhoaId": 1,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-01T08:56:00.000Z"
+  },
+  {
+    "id": 94,
+    "code": "DV00094",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 93",
+    "price": 287471,
+    "chuyenKhoaId": 2,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-05T23:14:00.000Z"
+  },
+  {
+    "id": 95,
+    "code": "DV00095",
+    "name": "Siêu âm bụng",
+    "description": "Dịch vụ 94",
+    "price": 4629715,
+    "chuyenKhoaId": 3,
+    "status": "AVAILABLE",
+    "createdAt": "2024-04-18T20:40:00.000Z"
+  },
+  {
+    "id": 96,
+    "code": "DV00096",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 95",
+    "price": 2326683,
+    "chuyenKhoaId": 4,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-24T13:36:00.000Z"
+  },
+  {
+    "id": 97,
+    "code": "DV00097",
+    "name": "Rút máu",
+    "description": "Dịch vụ 96",
+    "price": 2650482,
+    "chuyenKhoaId": 5,
+    "status": "AVAILABLE",
+    "createdAt": "2024-10-04T19:08:00.000Z"
+  },
+  {
+    "id": 98,
+    "code": "DV00098",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 97",
+    "price": 3602815,
+    "chuyenKhoaId": 6,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-10T20:02:00.000Z"
+  },
+  {
+    "id": 99,
+    "code": "DV00099",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 98",
+    "price": 1803524,
+    "chuyenKhoaId": 7,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-12T19:04:00.000Z"
+  },
+  {
+    "id": 100,
+    "code": "DV00100",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 99",
+    "price": 3069970,
+    "chuyenKhoaId": 8,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-01T10:45:00.000Z"
+  },
+  {
+    "id": 101,
+    "code": "DV00101",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 100",
+    "price": 2844655,
+    "chuyenKhoaId": 9,
+    "status": "AVAILABLE",
+    "createdAt": "2023-02-11T23:25:00.000Z"
+  },
+  {
+    "id": 102,
+    "code": "DV00102",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 101",
+    "price": 1391797,
+    "chuyenKhoaId": 10,
+    "status": "AVAILABLE",
+    "createdAt": "2024-03-06T08:21:00.000Z"
+  },
+  {
+    "id": 103,
+    "code": "DV00103",
+    "name": "ECG",
+    "description": "Dịch vụ 102",
+    "price": 3022396,
+    "chuyenKhoaId": 11,
+    "status": "AVAILABLE",
+    "createdAt": "2023-02-26T15:39:00.000Z"
+  },
+  {
+    "id": 104,
+    "code": "DV00104",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 103",
+    "price": 4180236,
+    "chuyenKhoaId": 12,
+    "status": "AVAILABLE",
+    "createdAt": "2024-08-12T08:19:00.000Z"
+  },
+  {
+    "id": 105,
+    "code": "DV00105",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 104",
+    "price": 4418313,
+    "chuyenKhoaId": 13,
+    "status": "AVAILABLE",
+    "createdAt": "2024-08-12T06:23:00.000Z"
+  },
+  {
+    "id": 106,
+    "code": "DV00106",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 105",
+    "price": 704715,
+    "chuyenKhoaId": 14,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-26T03:56:00.000Z"
+  },
+  {
+    "id": 107,
+    "code": "DV00107",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 106",
+    "price": 766945,
+    "chuyenKhoaId": 15,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-24T15:01:00.000Z"
+  },
+  {
+    "id": 108,
+    "code": "DV00108",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 107",
+    "price": 4134272,
+    "chuyenKhoaId": 16,
+    "status": "AVAILABLE",
+    "createdAt": "2023-03-07T14:31:00.000Z"
+  },
+  {
+    "id": 109,
+    "code": "DV00109",
+    "name": "ECG",
+    "description": "Dịch vụ 108",
+    "price": 4122155,
+    "chuyenKhoaId": 17,
+    "status": "AVAILABLE",
+    "createdAt": "2025-06-21T10:28:00.000Z"
+  },
+  {
+    "id": 110,
+    "code": "DV00110",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 109",
+    "price": 2478800,
+    "chuyenKhoaId": 18,
+    "status": "AVAILABLE",
+    "createdAt": "2024-10-13T10:20:00.000Z"
+  },
+  {
+    "id": 111,
+    "code": "DV00111",
+    "name": "Rút máu",
+    "description": "Dịch vụ 110",
+    "price": 4369527,
+    "chuyenKhoaId": 19,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-07T23:10:00.000Z"
+  },
+  {
+    "id": 112,
+    "code": "DV00112",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 111",
+    "price": 4595115,
+    "chuyenKhoaId": 20,
+    "status": "AVAILABLE",
+    "createdAt": "2024-04-14T03:25:00.000Z"
+  },
+  {
+    "id": 113,
+    "code": "DV00113",
+    "name": "ECG",
+    "description": "Dịch vụ 112",
+    "price": 4767972,
+    "chuyenKhoaId": 21,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-04T21:17:00.000Z"
+  },
+  {
+    "id": 114,
+    "code": "DV00114",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 113",
+    "price": 3702925,
+    "chuyenKhoaId": 22,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-19T08:28:00.000Z"
+  },
+  {
+    "id": 115,
+    "code": "DV00115",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 114",
+    "price": 2943023,
+    "chuyenKhoaId": 23,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-21T04:21:00.000Z"
+  },
+  {
+    "id": 116,
+    "code": "DV00116",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 115",
+    "price": 1147290,
+    "chuyenKhoaId": 1,
+    "status": "AVAILABLE",
+    "createdAt": "2024-10-20T22:44:00.000Z"
+  },
+  {
+    "id": 117,
+    "code": "DV00117",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 116",
+    "price": 199128,
+    "chuyenKhoaId": 2,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-29T13:55:00.000Z"
+  },
+  {
+    "id": 118,
+    "code": "DV00118",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 117",
+    "price": 2632416,
+    "chuyenKhoaId": 3,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-04T07:51:00.000Z"
+  },
+  {
+    "id": 119,
+    "code": "DV00119",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 118",
+    "price": 188721,
+    "chuyenKhoaId": 4,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-10T19:02:00.000Z"
+  },
+  {
+    "id": 120,
+    "code": "DV00120",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 119",
+    "price": 3619178,
+    "chuyenKhoaId": 5,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-16T12:04:00.000Z"
+  },
+  {
+    "id": 121,
+    "code": "DV00121",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 120",
+    "price": 4513765,
+    "chuyenKhoaId": 6,
+    "status": "AVAILABLE",
+    "createdAt": "2023-06-27T06:55:00.000Z"
+  },
+  {
+    "id": 122,
+    "code": "DV00122",
+    "name": "ECG",
+    "description": "Dịch vụ 121",
+    "price": 390597,
+    "chuyenKhoaId": 7,
+    "status": "AVAILABLE",
+    "createdAt": "2023-02-22T18:31:00.000Z"
+  },
+  {
+    "id": 123,
+    "code": "DV00123",
+    "name": "Rút máu",
+    "description": "Dịch vụ 122",
+    "price": 364651,
+    "chuyenKhoaId": 8,
+    "status": "AVAILABLE",
+    "createdAt": "2024-09-09T05:12:00.000Z"
+  },
+  {
+    "id": 124,
+    "code": "DV00124",
+    "name": "ECG",
+    "description": "Dịch vụ 123",
+    "price": 352128,
+    "chuyenKhoaId": 9,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-10T09:04:00.000Z"
+  },
+  {
+    "id": 125,
+    "code": "DV00125",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 124",
+    "price": 2472647,
+    "chuyenKhoaId": 10,
+    "status": "AVAILABLE",
+    "createdAt": "2025-11-30T14:26:00.000Z"
+  },
+  {
+    "id": 126,
+    "code": "DV00126",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 125",
+    "price": 3053385,
+    "chuyenKhoaId": 11,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-11T16:05:00.000Z"
+  },
+  {
+    "id": 127,
+    "code": "DV00127",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 126",
+    "price": 2960612,
+    "chuyenKhoaId": 12,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-01T18:47:00.000Z"
+  },
+  {
+    "id": 128,
+    "code": "DV00128",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 127",
+    "price": 3709762,
+    "chuyenKhoaId": 13,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-24T08:37:00.000Z"
+  },
+  {
+    "id": 129,
+    "code": "DV00129",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 128",
+    "price": 1508291,
+    "chuyenKhoaId": 14,
+    "status": "AVAILABLE",
+    "createdAt": "2025-11-13T08:58:00.000Z"
+  },
+  {
+    "id": 130,
+    "code": "DV00130",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 129",
+    "price": 4781994,
+    "chuyenKhoaId": 15,
+    "status": "AVAILABLE",
+    "createdAt": "2025-08-24T06:31:00.000Z"
+  },
+  {
+    "id": 131,
+    "code": "DV00131",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 130",
+    "price": 2594940,
+    "chuyenKhoaId": 16,
+    "status": "AVAILABLE",
+    "createdAt": "2023-01-23T04:19:00.000Z"
+  },
+  {
+    "id": 132,
+    "code": "DV00132",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Dịch vụ 131",
+    "price": 4721796,
+    "chuyenKhoaId": 17,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-03T16:18:00.000Z"
+  },
+  {
+    "id": 133,
+    "code": "DV00133",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Dịch vụ 132",
+    "price": 1738553,
+    "chuyenKhoaId": 18,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-19T12:30:00.000Z"
+  },
+  {
+    "id": 134,
+    "code": "DV00134",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 133",
+    "price": 391879,
+    "chuyenKhoaId": 19,
+    "status": "AVAILABLE",
+    "createdAt": "2024-04-09T03:05:00.000Z"
+  },
+  {
+    "id": 135,
+    "code": "DV00135",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 134",
+    "price": 2018553,
+    "chuyenKhoaId": 20,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-21T07:58:00.000Z"
+  },
+  {
+    "id": 136,
+    "code": "DV00136",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 135",
+    "price": 4717131,
+    "chuyenKhoaId": 21,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-06T00:02:00.000Z"
+  },
+  {
+    "id": 137,
+    "code": "DV00137",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 136",
+    "price": 4359838,
+    "chuyenKhoaId": 22,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-26T13:13:00.000Z"
+  },
+  {
+    "id": 138,
+    "code": "DV00138",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 137",
+    "price": 1684094,
+    "chuyenKhoaId": 23,
+    "status": "AVAILABLE",
+    "createdAt": "2024-10-13T22:25:00.000Z"
+  },
+  {
+    "id": 139,
+    "code": "DV00139",
+    "name": "Siêu âm bụng",
+    "description": "Dịch vụ 138",
+    "price": 2898040,
+    "chuyenKhoaId": 1,
+    "status": "AVAILABLE",
+    "createdAt": "2025-09-23T11:36:00.000Z"
+  },
+  {
+    "id": 140,
+    "code": "DV00140",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 139",
+    "price": 1389964,
+    "chuyenKhoaId": 2,
+    "status": "AVAILABLE",
+    "createdAt": "2025-11-15T12:26:00.000Z"
+  },
+  {
+    "id": 141,
+    "code": "DV00141",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 140",
+    "price": 2691653,
+    "chuyenKhoaId": 3,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-18T02:53:00.000Z"
+  },
+  {
+    "id": 142,
+    "code": "DV00142",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 141",
+    "price": 4507812,
+    "chuyenKhoaId": 4,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-20T07:13:00.000Z"
+  },
+  {
+    "id": 143,
+    "code": "DV00143",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 142",
+    "price": 3056359,
+    "chuyenKhoaId": 5,
+    "status": "AVAILABLE",
+    "createdAt": "2025-07-29T18:21:00.000Z"
+  },
+  {
+    "id": 144,
+    "code": "DV00144",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 143",
+    "price": 671109,
+    "chuyenKhoaId": 6,
+    "status": "AVAILABLE",
+    "createdAt": "2025-11-22T11:01:00.000Z"
+  },
+  {
+    "id": 145,
+    "code": "DV00145",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 144",
+    "price": 3057817,
+    "chuyenKhoaId": 7,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-13T06:06:00.000Z"
+  },
+  {
+    "id": 146,
+    "code": "DV00146",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 145",
+    "price": 1148534,
+    "chuyenKhoaId": 8,
+    "status": "AVAILABLE",
+    "createdAt": "2023-12-06T21:40:00.000Z"
+  },
+  {
+    "id": 147,
+    "code": "DV00147",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 146",
+    "price": 1591440,
+    "chuyenKhoaId": 9,
+    "status": "AVAILABLE",
+    "createdAt": "2024-08-10T09:51:00.000Z"
+  },
+  {
+    "id": 148,
+    "code": "DV00148",
+    "name": "Siêu âm bụng",
+    "description": "Dịch vụ 147",
+    "price": 3346935,
+    "chuyenKhoaId": 10,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-15T13:45:00.000Z"
+  },
+  {
+    "id": 149,
+    "code": "DV00149",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 148",
+    "price": 4990025,
+    "chuyenKhoaId": 11,
+    "status": "AVAILABLE",
+    "createdAt": "2023-03-03T10:47:00.000Z"
+  },
+  {
+    "id": 150,
+    "code": "DV00150",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 149",
+    "price": 4445097,
+    "chuyenKhoaId": 12,
+    "status": "AVAILABLE",
+    "createdAt": "2025-12-18T14:59:00.000Z"
+  },
+  {
+    "id": 151,
+    "code": "DV00151",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 150",
+    "price": 697103,
+    "chuyenKhoaId": 13,
+    "status": "AVAILABLE",
+    "createdAt": "2024-02-23T04:12:00.000Z"
+  },
+  {
+    "id": 152,
+    "code": "DV00152",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Dịch vụ 151",
+    "price": 4132321,
+    "chuyenKhoaId": 14,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-30T04:49:00.000Z"
+  },
+  {
+    "id": 153,
+    "code": "DV00153",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 152",
+    "price": 3964372,
+    "chuyenKhoaId": 15,
+    "status": "AVAILABLE",
+    "createdAt": "2025-08-15T00:45:00.000Z"
+  },
+  {
+    "id": 154,
+    "code": "DV00154",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 153",
+    "price": 2761970,
+    "chuyenKhoaId": 16,
+    "status": "AVAILABLE",
+    "createdAt": "2023-12-27T14:07:00.000Z"
+  },
+  {
+    "id": 155,
+    "code": "DV00155",
+    "name": "ECG",
+    "description": "Dịch vụ 154",
+    "price": 1574735,
+    "chuyenKhoaId": 17,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-10T03:22:00.000Z"
+  },
+  {
+    "id": 156,
+    "code": "DV00156",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 155",
+    "price": 3301805,
+    "chuyenKhoaId": 18,
+    "status": "AVAILABLE",
+    "createdAt": "2024-03-09T16:48:00.000Z"
+  },
+  {
+    "id": 157,
+    "code": "DV00157",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 156",
+    "price": 166835,
+    "chuyenKhoaId": 19,
+    "status": "AVAILABLE",
+    "createdAt": "2025-03-01T06:38:00.000Z"
+  },
+  {
+    "id": 158,
+    "code": "DV00158",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 157",
+    "price": 921429,
+    "chuyenKhoaId": 20,
+    "status": "AVAILABLE",
+    "createdAt": "2023-06-19T08:47:00.000Z"
+  },
+  {
+    "id": 159,
+    "code": "DV00159",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 158",
+    "price": 2580001,
+    "chuyenKhoaId": 21,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-14T01:57:00.000Z"
+  },
+  {
+    "id": 160,
+    "code": "DV00160",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Dịch vụ 159",
+    "price": 3725171,
+    "chuyenKhoaId": 22,
+    "status": "AVAILABLE",
+    "createdAt": "2023-03-28T18:30:00.000Z"
+  },
+  {
+    "id": 161,
+    "code": "DV00161",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 160",
+    "price": 1674669,
+    "chuyenKhoaId": 23,
+    "status": "AVAILABLE",
+    "createdAt": "2025-06-17T10:04:00.000Z"
+  },
+  {
+    "id": 162,
+    "code": "DV00162",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 161",
+    "price": 1122850,
+    "chuyenKhoaId": 1,
+    "status": "AVAILABLE",
+    "createdAt": "2024-05-04T15:09:00.000Z"
+  },
+  {
+    "id": 163,
+    "code": "DV00163",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 162",
+    "price": 407500,
+    "chuyenKhoaId": 2,
+    "status": "AVAILABLE",
+    "createdAt": "2024-04-02T04:54:00.000Z"
+  },
+  {
+    "id": 164,
+    "code": "DV00164",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 163",
+    "price": 2158291,
+    "chuyenKhoaId": 3,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-02T01:52:00.000Z"
+  },
+  {
+    "id": 165,
+    "code": "DV00165",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 164",
+    "price": 111271,
+    "chuyenKhoaId": 4,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-18T08:47:00.000Z"
+  },
+  {
+    "id": 166,
+    "code": "DV00166",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 165",
+    "price": 1220032,
+    "chuyenKhoaId": 5,
+    "status": "AVAILABLE",
+    "createdAt": "2024-12-24T19:50:00.000Z"
+  },
+  {
+    "id": 167,
+    "code": "DV00167",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 166",
+    "price": 5013800,
+    "chuyenKhoaId": 6,
+    "status": "AVAILABLE",
+    "createdAt": "2025-05-25T01:17:00.000Z"
+  },
+  {
+    "id": 168,
+    "code": "DV00168",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 167",
+    "price": 4579005,
+    "chuyenKhoaId": 7,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-20T16:51:00.000Z"
+  },
+  {
+    "id": 169,
+    "code": "DV00169",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 168",
+    "price": 323868,
+    "chuyenKhoaId": 8,
+    "status": "AVAILABLE",
+    "createdAt": "2023-03-20T06:34:00.000Z"
+  },
+  {
+    "id": 170,
+    "code": "DV00170",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 169",
+    "price": 2924626,
+    "chuyenKhoaId": 9,
+    "status": "AVAILABLE",
+    "createdAt": "2023-06-17T13:51:00.000Z"
+  },
+  {
+    "id": 171,
+    "code": "DV00171",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 170",
+    "price": 2250446,
+    "chuyenKhoaId": 10,
+    "status": "AVAILABLE",
+    "createdAt": "2025-03-09T19:20:00.000Z"
+  },
+  {
+    "id": 172,
+    "code": "DV00172",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 171",
+    "price": 4803266,
+    "chuyenKhoaId": 11,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-07T14:43:00.000Z"
+  },
+  {
+    "id": 173,
+    "code": "DV00173",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 172",
+    "price": 2074899,
+    "chuyenKhoaId": 12,
+    "status": "AVAILABLE",
+    "createdAt": "2023-11-02T06:32:00.000Z"
+  },
+  {
+    "id": 174,
+    "code": "DV00174",
+    "name": "Siêu âm bụng",
+    "description": "Dịch vụ 173",
+    "price": 854062,
+    "chuyenKhoaId": 13,
+    "status": "AVAILABLE",
+    "createdAt": "2025-02-10T01:57:00.000Z"
+  },
+  {
+    "id": 175,
+    "code": "DV00175",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 174",
+    "price": 1627154,
+    "chuyenKhoaId": 14,
+    "status": "AVAILABLE",
+    "createdAt": "2024-09-08T03:52:00.000Z"
+  },
+  {
+    "id": 176,
+    "code": "DV00176",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 175",
+    "price": 3730876,
+    "chuyenKhoaId": 15,
+    "status": "AVAILABLE",
+    "createdAt": "2025-06-05T00:26:00.000Z"
+  },
+  {
+    "id": 177,
+    "code": "DV00177",
+    "name": "Khâu vết mổ",
+    "description": "Dịch vụ 176",
+    "price": 916044,
+    "chuyenKhoaId": 16,
+    "status": "AVAILABLE",
+    "createdAt": "2025-08-19T09:33:00.000Z"
+  },
+  {
+    "id": 178,
+    "code": "DV00178",
+    "name": "Siêu âm phụ khoa",
+    "description": "Dịch vụ 177",
+    "price": 4583225,
+    "chuyenKhoaId": 17,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-13T13:35:00.000Z"
+  },
+  {
+    "id": 179,
+    "code": "DV00179",
+    "name": "Lấy mẫu",
+    "description": "Dịch vụ 178",
+    "price": 3030006,
+    "chuyenKhoaId": 18,
+    "status": "AVAILABLE",
+    "createdAt": "2025-09-29T01:55:00.000Z"
+  },
+  {
+    "id": 180,
+    "code": "DV00180",
+    "name": "Xét nghiệm nước tiểu",
+    "description": "Dịch vụ 179",
+    "price": 4344574,
+    "chuyenKhoaId": 19,
+    "status": "AVAILABLE",
+    "createdAt": "2023-03-23T16:38:00.000Z"
+  },
+  {
+    "id": 181,
+    "code": "DV00181",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 180",
+    "price": 4435442,
+    "chuyenKhoaId": 20,
+    "status": "AVAILABLE",
+    "createdAt": "2024-09-24T21:31:00.000Z"
+  },
+  {
+    "id": 182,
+    "code": "DV00182",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 181",
+    "price": 2872189,
+    "chuyenKhoaId": 21,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-30T03:34:00.000Z"
+  },
+  {
+    "id": 183,
+    "code": "DV00183",
+    "name": "Chụp X-quang",
+    "description": "Dịch vụ 182",
+    "price": 851016,
+    "chuyenKhoaId": 22,
+    "status": "AVAILABLE",
+    "createdAt": "2023-05-08T23:50:00.000Z"
+  },
+  {
+    "id": 184,
+    "code": "DV00184",
+    "name": "Chụp CT",
+    "description": "Dịch vụ 183",
+    "price": 3082629,
+    "chuyenKhoaId": 23,
+    "status": "AVAILABLE",
+    "createdAt": "2023-07-14T04:20:00.000Z"
+  },
+  {
+    "id": 185,
+    "code": "DV00185",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 184",
+    "price": 842356,
+    "chuyenKhoaId": 1,
+    "status": "AVAILABLE",
+    "createdAt": "2025-09-04T08:57:00.000Z"
+  },
+  {
+    "id": 186,
+    "code": "DV00186",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 185",
+    "price": 2394501,
+    "chuyenKhoaId": 2,
+    "status": "AVAILABLE",
+    "createdAt": "2024-09-07T06:51:00.000Z"
+  },
+  {
+    "id": 187,
+    "code": "DV00187",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 186",
+    "price": 3821254,
+    "chuyenKhoaId": 3,
+    "status": "AVAILABLE",
+    "createdAt": "2025-04-06T09:33:00.000Z"
+  },
+  {
+    "id": 188,
+    "code": "DV00188",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 187",
+    "price": 1699324,
+    "chuyenKhoaId": 4,
+    "status": "AVAILABLE",
+    "createdAt": "2023-03-12T12:51:00.000Z"
+  },
+  {
+    "id": 189,
+    "code": "DV00189",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 188",
+    "price": 2954531,
+    "chuyenKhoaId": 5,
+    "status": "AVAILABLE",
+    "createdAt": "2025-11-14T22:07:00.000Z"
+  },
+  {
+    "id": 190,
+    "code": "DV00190",
+    "name": "Rút máu",
+    "description": "Dịch vụ 189",
+    "price": 3384604,
+    "chuyenKhoaId": 6,
+    "status": "AVAILABLE",
+    "createdAt": "2025-12-14T20:18:00.000Z"
+  },
+  {
+    "id": 191,
+    "code": "DV00191",
+    "name": "Nội soi dạ dày",
+    "description": "Dịch vụ 190",
+    "price": 2263544,
+    "chuyenKhoaId": 7,
+    "status": "AVAILABLE",
+    "createdAt": "2024-01-24T13:09:00.000Z"
+  },
+  {
+    "id": 192,
+    "code": "DV00192",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 191",
+    "price": 3132969,
+    "chuyenKhoaId": 8,
+    "status": "AVAILABLE",
+    "createdAt": "2025-06-25T01:33:00.000Z"
+  },
+  {
+    "id": 193,
+    "code": "DV00193",
+    "name": "Siêu âm tim",
+    "description": "Dịch vụ 192",
+    "price": 2109617,
+    "chuyenKhoaId": 9,
+    "status": "AVAILABLE",
+    "createdAt": "2025-01-03T19:16:00.000Z"
+  },
+  {
+    "id": 194,
+    "code": "DV00194",
+    "name": "ECG",
+    "description": "Dịch vụ 193",
+    "price": 3019219,
+    "chuyenKhoaId": 10,
+    "status": "AVAILABLE",
+    "createdAt": "2025-10-19T23:00:00.000Z"
+  },
+  {
+    "id": 195,
+    "code": "DV00195",
+    "name": "Chụp MRI",
+    "description": "Dịch vụ 194",
+    "price": 4912915,
+    "chuyenKhoaId": 11,
+    "status": "AVAILABLE",
+    "createdAt": "2023-04-28T23:37:00.000Z"
+  },
+  {
+    "id": 196,
+    "code": "DV00196",
+    "name": "Xét nghiệm phân",
+    "description": "Dịch vụ 195",
+    "price": 4298755,
+    "chuyenKhoaId": 12,
+    "status": "AVAILABLE",
+    "createdAt": "2024-11-08T21:01:00.000Z"
+  },
+  {
+    "id": 197,
+    "code": "DV00197",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 196",
+    "price": 1668162,
+    "chuyenKhoaId": 13,
+    "status": "AVAILABLE",
+    "createdAt": "2025-02-04T16:45:00.000Z"
+  },
+  {
+    "id": 198,
+    "code": "DV00198",
+    "name": "Xét nghiệm máu",
+    "description": "Dịch vụ 197",
+    "price": 1418535,
+    "chuyenKhoaId": 14,
+    "status": "AVAILABLE",
+    "createdAt": "2023-08-26T10:57:00.000Z"
+  },
+  {
+    "id": 199,
+    "code": "DV00199",
+    "name": "Cắt nốt ruồi",
+    "description": "Dịch vụ 198",
+    "price": 1653666,
+    "chuyenKhoaId": 15,
+    "status": "AVAILABLE",
+    "createdAt": "2023-11-13T10:55:00.000Z"
+  },
+  {
+    "id": 200,
+    "code": "DV00200",
+    "name": "Tiêm vaccine",
+    "description": "Dịch vụ 199",
+    "price": 4322594,
+    "chuyenKhoaId": 16,
+    "status": "AVAILABLE",
+    "createdAt": "2024-06-26T07:59:00.000Z"
+  }
+]

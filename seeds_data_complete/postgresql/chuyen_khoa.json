@@ -1,0 +1,117 @@
+[
+  {
+    "id": 1,
+    "name": "Tim Mạch",
+    "description": "Chuyên khoa Tim Mạch"
+  },
+  {
+    "id": 2,
+    "name": "Ngoại Khoa Tổng Hợp",
+    "description": "Chuyên khoa Ngoại Khoa Tổng Hợp"
+  },
+  {
+    "id": 3,
+    "name": "Nội Khoa Tổng Hợp",
+    "description": "Chuyên khoa Nội Khoa Tổng Hợp"
+  },
+  {
+    "id": 4,
+    "name": "Nhi Khoa",
+    "description": "Chuyên khoa Nhi Khoa"
+  },
+  {
+    "id": 5,
+    "name": "Phụ Sản",
+    "description": "Chuyên khoa Phụ Sản"
+  },
+  {
+    "id": 6,
+    "name": "Tâm Thần Kinh",
+    "description": "Chuyên khoa Tâm Thần Kinh"
+  },
+  {
+    "id": 7,
+    "name": "Ung Thư - Xạ Trị",
+    "description": "Chuyên khoa Ung Thư - Xạ Trị"
+  },
+  {
+    "id": 8,
+    "name": "Tai Mũi Họng",
+    "description": "Chuyên khoa Tai Mũi Họng"
+  },
+  {
+    "id": 9,
+    "name": "Nhãn Khoa",
+    "description": "Chuyên khoa Nhãn Khoa"
+  },
+  {
+    "id": 10,
+    "name": "Nha Khoa",
+    "description": "Chuyên khoa Nha Khoa"
+  },
+  {
+    "id": 11,
+    "name": "Da Liễu",
+    "description": "Chuyên khoa Da Liễu"
+  },
+  {
+    "id": 12,
+    "name": "Tiêu Hóa - Gan Mật",
+    "description": "Chuyên khoa Tiêu Hóa - Gan Mật"
+  },
+  {
+    "id": 13,
+    "name": "Hô Hấp - Phổi",
+    "description": "Chuyên khoa Hô Hấp - Phổi"
+  },
+  {
+    "id": 14,
+    "name": "Thận Tiết Niệu",
+    "description": "Chuyên khoa Thận Tiết Niệu"
+  },
+  {
+    "id": 15,
+    "name": "Cơ Xương Khớp",
+    "description": "Chuyên khoa Cơ Xương Khớp"
+  },
+  {
+    "id": 16,
+    "name": "Y Học Phục Hồi Chức Năng",
+    "description": "Chuyên khoa Y Học Phục Hồi Chức Năng"
+  },
+  {
+    "id": 17,
+    "name": "Phẫu Thuật Tim Mạch",
+    "description": "Chuyên khoa Phẫu Thuật Tim Mạch"
+  },
+  {
+    "id": 18,
+    "name": "Phẫu Thuật Thần Kinh",
+    "description": "Chuyên khoa Phẫu Thuật Thần Kinh"
+  },
+  {
+    "id": 19,
+    "name": "Chẩn Đoán Hình Ảnh",
+    "description": "Chuyên khoa Chẩn Đoán Hình Ảnh"
+  },
+  {
+    "id": 20,
+    "name": "Y Học Hạt Nhân",
+    "description": "Chuyên khoa Y Học Hạt Nhân"
+  },
+  {
+    "id": 21,
+    "name": "Xét Nghiệm - Huyết Học",
+    "description": "Chuyên khoa Xét Nghiệm - Huyết Học"
+  },
+  {
+    "id": 22,
+    "name": "Gây Mê - Hồi Sức",
+    "description": "Chuyên khoa Gây Mê - Hồi Sức"
+  },
+  {
+    "id": 23,
+    "name": "Cấp Cứu - Chống Độc",
+    "description": "Chuyên khoa Cấp Cứu - Chống Độc"
+  }
+]
