@@ -1,7 +1,11 @@
-import { IsString, IsOptional, IsPhoneNumber } from 'class-validator';
+import { IsString, IsOptional, IsPhoneNumber, IsBoolean } from 'class-validator';
 import { ApiProperty } from '@nestjs/swagger';
 
 export class CreateMedicalFacilityDto {
+  @ApiProperty()
+  @IsString()
+  maCsyt: string;
+
   @ApiProperty()
   @IsString()
   tenCsyt: string;
@@ -23,6 +27,36 @@ export class CreateMedicalFacilityDto {
   @IsOptional()
   @IsString()
   website?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  hotline?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  giamDoc?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  truongPhong?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  moTa?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  loaiHinh?: string;
+
+  @ApiProperty({ required: false, default: true })
+  @IsOptional()
+  @IsBoolean()
+  isActive?: boolean;
 }
 
 export class UpdateMedicalFacilityDto {
@@ -50,6 +84,36 @@ export class UpdateMedicalFacilityDto {
   @IsOptional()
   @IsString()
   website?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  hotline?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  giamDoc?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  truongPhong?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  moTa?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  loaiHinh?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsBoolean()
+  isActive?: boolean;
 }
 
 export class SetCurrentFacilityDto {
@@ -60,9 +124,18 @@ export class SetCurrentFacilityDto {
 
 export class MedicalFacilityResponseDto {
   id: string;
+  maCsyt: string;
   tenCsyt: string;
   diaChi: string;
   soDienThoai: string;
   email?: string;
   website?: string;
+  hotline?: string;
+  giamDoc?: string;
+  truongPhong?: string;
+  moTa?: string;
+  loaiHinh?: string;
+  isActive: boolean;
+  createdAt: Date;
+  updatedAt: Date;
 }
