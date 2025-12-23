@@ -499,7 +499,7 @@ function generateMedicalRecordsDoc(count: number = 1000) {
       maBenhNhan: Math.floor(Math.random() * 1000) + 1,
       maLuotKham: Math.floor(Math.random() * 1500) + 1,
       ngayKham: generateDateTime(),
-      chiSoSuc Khoe: {
+      chiSoSucKhoe: {
         nhipMach: Math.floor(Math.random() * 40) + 60,
         nhipTho: Math.floor(Math.random() * 10) + 15,
         nhietDo: parseFloat((Math.random() * 2 + 36.5).toFixed(1)),
@@ -529,7 +529,7 @@ function generateExaminationNotesDoc(count: number = 1500) {
       maLuotKham: (i % 1500) + 1,
       maBacSi: Math.floor(Math.random() * 1000) + 1,
       ngayGio: generateDateTime(),
-      ghi ChúChungChỉ: `Ghi chú chung chỉ ${i}`,
+      ghiChuChungChi: `Ghi chú chung chỉ ${i}`,
       trieuChungKham: getRandomElement(symptoms),
       phuongPhapDieuTri: 'Điều trị ${i}',
       ketQuaKham: {
