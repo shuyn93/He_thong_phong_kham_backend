@@ -212,7 +212,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
 - [ ] Security audit hoàn tất
 
 ### Ngày Kiểm Thử
-23:16:16 19/12/2025
+13:29:35 23/12/2025
 
 ---
 
@@ -223,7 +223,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
 {
   "phase1": [
     {
-      "timestamp": "2025-12-19T16:16:16.640Z",
+      "timestamp": "2025-12-23T06:29:35.952Z",
       "test": "GET / - API Root Information",
       "method": "GET",
       "path": "/",
@@ -233,7 +233,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.641Z",
+      "timestamp": "2025-12-23T06:29:35.955Z",
       "test": "GET /dashboard/metrics",
       "method": "GET",
       "path": "/dashboard/metrics",
@@ -243,7 +243,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.642Z",
+      "timestamp": "2025-12-23T06:29:35.956Z",
       "test": "GET /dashboard/overview",
       "method": "GET",
       "path": "/dashboard/overview",
@@ -253,7 +253,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.643Z",
+      "timestamp": "2025-12-23T06:29:35.957Z",
       "test": "GET /dashboard/prescription-count",
       "method": "GET",
       "path": "/dashboard/prescription-count",
@@ -263,7 +263,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.644Z",
+      "timestamp": "2025-12-23T06:29:35.958Z",
       "test": "GET /docs - Swagger Documentation",
       "method": "GET",
       "path": "/docs",
@@ -275,7 +275,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
   ],
   "phase2": [
     {
-      "timestamp": "2025-12-19T16:16:16.645Z",
+      "timestamp": "2025-12-23T06:29:35.959Z",
       "test": "POST /auth/login - Invalid Credentials",
       "method": "POST",
       "path": "/auth/login",
@@ -285,7 +285,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.646Z",
+      "timestamp": "2025-12-23T06:29:35.960Z",
       "test": "POST /auth/login - Missing Password",
       "method": "POST",
       "path": "/auth/login",
@@ -295,7 +295,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.647Z",
+      "timestamp": "2025-12-23T06:29:35.961Z",
       "test": "POST /auth/login - Invalid Email Format",
       "method": "POST",
       "path": "/auth/login",
@@ -305,7 +305,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.648Z",
+      "timestamp": "2025-12-23T06:29:35.962Z",
       "test": "GET /users/profile - No Token",
       "method": "GET",
       "path": "/users/profile",
@@ -315,7 +315,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.650Z",
+      "timestamp": "2025-12-23T06:29:35.963Z",
       "test": "GET /users/profile - Invalid Token",
       "method": "GET",
       "path": "/users/profile",
@@ -327,7 +327,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
   ],
   "phase3": [
     {
-      "timestamp": "2025-12-19T16:16:16.651Z",
+      "timestamp": "2025-12-23T06:29:35.964Z",
       "test": "Database Response Format Valid",
       "method": "GET",
       "path": "/dashboard/overview",
@@ -337,7 +337,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.652Z",
+      "timestamp": "2025-12-23T06:29:35.966Z",
       "test": "SQL Injection Prevention",
       "method": "GET",
       "path": "/dashboard/metrics",
@@ -347,7 +347,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.652Z",
+      "timestamp": "2025-12-23T06:29:35.966Z",
       "test": "Response Data Type Consistency",
       "method": "GET",
       "path": "/dashboard/metrics",
@@ -359,7 +359,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
   ],
   "phase4": [
     {
-      "timestamp": "2025-12-19T16:16:16.653Z",
+      "timestamp": "2025-12-23T06:29:35.967Z",
       "test": "Dashboard Data Consistency",
       "method": "GET",
       "path": "/dashboard/overview",
@@ -369,7 +369,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.653Z",
+      "timestamp": "2025-12-23T06:29:35.968Z",
       "test": "Metrics Data Structure Valid",
       "method": "GET",
       "path": "/dashboard/metrics",
@@ -381,7 +381,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
   ],
   "phase5": [
     {
-      "timestamp": "2025-12-19T16:16:16.654Z",
+      "timestamp": "2025-12-23T06:29:35.969Z",
       "test": "404 Error Handling",
       "method": "GET",
       "path": "/nonexistent-endpoint",
@@ -391,7 +391,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.654Z",
+      "timestamp": "2025-12-23T06:29:35.969Z",
       "test": "Empty Body Validation",
       "method": "POST",
       "path": "/auth/login",
@@ -401,7 +401,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.655Z",
+      "timestamp": "2025-12-23T06:29:35.970Z",
       "test": "Malformed JSON Handling",
       "method": "POST",
       "path": "/auth/login",
@@ -413,7 +413,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
   ],
   "phase6": [
     {
-      "timestamp": "2025-12-19T16:16:16.656Z",
+      "timestamp": "2025-12-23T06:29:35.971Z",
       "test": "Single Request Response Time (<1s)",
       "method": "GET",
       "path": "/",
@@ -423,7 +423,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.657Z",
+      "timestamp": "2025-12-23T06:29:35.973Z",
       "test": "Concurrent Requests (10)",
       "method": "GET",
       "path": "/dashboard/metrics",
@@ -433,7 +433,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.667Z",
+      "timestamp": "2025-12-23T06:29:35.983Z",
       "test": "Concurrent Requests (50)",
       "method": "GET",
       "path": "/dashboard/overview",
@@ -443,7 +443,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.668Z",
+      "timestamp": "2025-12-23T06:29:35.985Z",
       "test": "Server Still Responsive After Load",
       "method": "GET",
       "path": "/",
@@ -455,7 +455,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
   ],
   "phase7": [
     {
-      "timestamp": "2025-12-19T16:16:16.669Z",
+      "timestamp": "2025-12-23T06:29:35.986Z",
       "test": "XSS Attack Prevention",
       "method": "POST",
       "path": "/auth/login",
@@ -465,7 +465,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.669Z",
+      "timestamp": "2025-12-23T06:29:35.987Z",
       "test": "CORS Configuration",
       "method": "GET",
       "path": "/",
@@ -475,7 +475,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.670Z",
+      "timestamp": "2025-12-23T06:29:35.988Z",
       "test": "Security Headers Present (Helmet)",
       "method": "GET",
       "path": "/",
@@ -485,7 +485,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.671Z",
+      "timestamp": "2025-12-23T06:29:35.988Z",
       "test": "SQL Injection Prevention",
       "method": "POST",
       "path": "/auth/login",
@@ -495,7 +495,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "PASS"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.671Z",
+      "timestamp": "2025-12-23T06:29:35.989Z",
       "test": "NoSQL Injection Prevention",
       "method": "POST",
       "path": "/auth/login",
@@ -505,7 +505,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "PASS"
     },
     {
-      "timestamp": "2025-12-19T16:16:16.676Z",
+      "timestamp": "2025-12-23T06:29:35.994Z",
       "test": "Rate Limiting Check",
       "method": "POST",
       "path": "/auth/login",
