@@ -270,6 +270,6 @@ For support, please send your email to us or open an issue in the repository.
 
 ## 📞 Contact
 
-- **Project Lead**: Your Name
+- **Project Lead**: Phuong Nguyen Thu
 - **Email**: shuynparson12022004@gmail.com
 - **Repository**: https://github.com/kidokyubi/He_thong_phong_kham.git
