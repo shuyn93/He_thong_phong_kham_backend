@@ -89,7 +89,7 @@ export class PatientsService {
     };
   }
 
-  async findOne(id: number) {
+  async findOne(id: string) {
     const patient = await this.patientRepository.findOne({
       where: { id },
       relations: ['user'],
@@ -102,7 +102,7 @@ export class PatientsService {
     return patient;
   }
 
-  async findByUserId(userId: number) {
+  async findByUserId(userId: string) {
     const patient = await this.patientRepository.findOne({
       where: { userId },
       relations: ['user'],
@@ -115,7 +115,7 @@ export class PatientsService {
     return patient;
   }
 
-  async update(id: number, updatePatientDto: UpdatePatientDto) {
+  async update(id: string, updatePatientDto: UpdatePatientDto) {
     const patient = await this.findOne(id);
 
     const { fullName, phone, email, ...patientData } = updatePatientDto;
@@ -142,7 +142,7 @@ export class PatientsService {
     return this.findOne(id);
   }
 
-  async remove(id: number) {
+  async remove(id: string) {
     const patient = await this.findOne(id);
     await this.patientRepository.softDelete(id);
     await this.userRepository.softDelete(patient.userId);
@@ -150,7 +150,7 @@ export class PatientsService {
     return { message: 'Patient deleted successfully' };
   }
 
-  async getMedicalHistory(id: number) {
+  async getMedicalHistory(id: string) {
     const patient = await this.findOne(id);
     return {
       patientId: patient.id,

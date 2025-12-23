@@ -26,6 +26,18 @@ export class Patient {
   @Column({ nullable: true })
   healthInsuranceNumber: string;
 
+  @Column({ nullable: true })
+  bloodType: string;
+
+  @Column({ type: 'text', nullable: true })
+  medicalHistory: string;
+
+  @Column({ type: 'text', nullable: true })
+  allergies: string;
+
+  @Column({ type: 'text', nullable: true })
+  currentMedications: string;
+
   @CreateDateColumn()
   createdAt: Date;
 

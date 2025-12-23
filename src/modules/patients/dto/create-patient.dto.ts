@@ -6,4 +6,9 @@ export class CreatePatientDto {
   dateOfBirth?: Date;
   gender?: string;
   healthInsuranceNumber?: string;
+  bloodType?: string;
+  medicalHistory?: string;
+  allergies?: string;
+  currentMedications?: string;
+  password: string;
 }
