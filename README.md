@@ -266,10 +266,10 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 🆘 Support
 
-For support, email support@clinic.com or open an issue in the repository.
+For support, please send your email to us or open an issue in the repository.
 
 ## 📞 Contact
 
 - **Project Lead**: Your Name
-- **Email**: your.email@clinic.com
-- **Repository**: [GitHub Repository Link]
+- **Email**: shuynparson12022004@gmail.com
+- **Repository**: https://github.com/kidokyubi/He_thong_phong_kham.git

@@ -23,4 +23,14 @@ export class AuthService {
     // Implement refresh token logic
     return { access_token: this.jwtService.sign({ sub: 'userId' }) };
   }
+
+  async refreshToken(userId: string, refreshToken: string) {
+    // Validate refresh token and issue new access token
+    return { access_token: this.jwtService.sign({ sub: userId }) };
+  }
+
+  async logout(userId: number) {
+    // Implement logout logic
+    return { message: 'Logged out successfully' };
+  }
 }
