@@ -14,6 +14,9 @@ export class Appointment {
   @Column()
   appointmentDate: Date;
 
+  @Column({ nullable: true })
+  duration: number;
+
   @Column()
   status: string;
 

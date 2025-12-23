@@ -2,6 +2,8 @@ export class CreateAppointmentDto {
   patientId: string;
   doctorId: string;
   appointmentDate: Date;
-  status: string;
+  duration?: number;
+  status?: string;
   notes?: string;
 }
+

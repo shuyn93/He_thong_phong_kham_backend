@@ -26,10 +26,10 @@ export class Invoice {
   invoiceNumber: string;
 
   @Column({ name: 'patient_id' })
-  patientId: number;
+  patientId: string;
 
   @Column({ name: 'appointment_id', nullable: true })
-  appointmentId: number;
+  appointmentId: string;
 
   @Column({ type: 'decimal', precision: 10, scale: 2 })
   amount: number;
@@ -77,11 +77,11 @@ export class Invoice {
   deletedAt: Date;
 
   // Relations
-  @ManyToOne(() => Patient, (patient) => patient.invoices)
-  @JoinColumn({ name: 'patient_id' })
-  patient: Patient;
+  // @ManyToOne(() => Patient, (patient) => patient.invoices)
+  // @JoinColumn({ name: 'patient_id' })
+  // patient: Patient;
 
-  @OneToOne(() => Appointment, (appointment) => appointment.invoice)
-  @JoinColumn({ name: 'appointment_id' })
-  appointment: Appointment;
+  // @OneToOne(() => Appointment, (appointment) => appointment.invoice)
+  // @JoinColumn({ name: 'appointment_id' })
+  // appointment: Appointment;
 }

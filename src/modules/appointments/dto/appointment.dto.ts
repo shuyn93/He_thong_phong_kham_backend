@@ -1,4 +1,4 @@
-import { IsString, IsOptional, IsDateString, IsEnum } from 'class-validator';
+import { IsString, IsOptional, IsDateString, IsEnum, IsNumber } from 'class-validator';
 import { ApiProperty } from '@nestjs/swagger';
 
 export enum AppointmentStatus {
@@ -7,6 +7,8 @@ export enum AppointmentStatus {
   COMPLETED = 'COMPLETED',
   CANCELLED = 'CANCELLED',
   NO_SHOW = 'NO_SHOW',
+  SCHEDULED = 'SCHEDULED',
+  IN_PROGRESS = 'IN_PROGRESS',
 }
 
 export class CreateAppointmentDto {
@@ -20,37 +22,34 @@ export class CreateAppointmentDto {
 
   @ApiProperty()
   @IsDateString()
-  ngayKham: string;
+  appointmentDate: string;
 
-  @ApiProperty()
-  @IsString()
-  gioKham: string;
-
-  @ApiProperty()
-  @IsString()
-  phongKham: string;
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsNumber()
+  duration?: number;
 
   @ApiProperty({ required: false })
   @IsOptional()
   @IsString()
-  lyDoCham?: string;
+  status?: string;
+
+  @ApiProperty({ required: false })
+  @IsOptional()
+  @IsString()
+  notes?: string;
 }
 
 export class UpdateAppointmentDto {
   @ApiProperty({ required: false })
   @IsOptional()
   @IsDateString()
-  ngayKham?: string;
+  appointmentDate?: string;
 
   @ApiProperty({ required: false })
   @IsOptional()
-  @IsString()
-  gioKham?: string;
-
-  @ApiProperty({ required: false })
-  @IsOptional()
-  @IsString()
-  phongKham?: string;
+  @IsNumber()
+  duration?: number;
 
   @ApiProperty({ required: false })
   @IsOptional()
@@ -60,32 +59,60 @@ export class UpdateAppointmentDto {
   @ApiProperty({ required: false })
   @IsOptional()
   @IsString()
-  lyDoCham?: string;
+  notes?: string;
+}
+
+export class AppointmentQueryDto {
+  @ApiProperty({ required: false })
+  page?: number;
+
+  @ApiProperty({ required: false })
+  limit?: number;
+
+  @ApiProperty({ required: false })
+  patientId?: string;
+
+  @ApiProperty({ required: false })
+  doctorId?: string;
+
+  @ApiProperty({ required: false })
+  status?: string;
+
+  @ApiProperty({ required: false })
+  startDate?: string;
+
+  @ApiProperty({ required: false })
+  endDate?: string;
+
+  @ApiProperty({ required: false })
+  sortBy?: string;
+
+  @ApiProperty({ required: false })
+  sortOrder?: 'ASC' | 'DESC';
 }
 
 export class AppointmentResponseDto {
   id: string;
   patient: {
     id: string;
-    hoTen: string;
+    fullName: string;
   };
   doctor: {
     id: string;
-    hoTen: string;
+    fullName: string;
   };
-  ngayKham: string;
-  gioKham: string;
-  phongKham: string;
+  appointmentDate: Date;
+  duration: number;
   status: AppointmentStatus;
-  lyDoCham?: string;
+  notes?: string;
 }
 
 export class AppointmentHistoryDto {
   id: string;
-  ngayKham: string;
-  bacSi: {
-    hoTen: string;
+  appointmentDate: Date;
+  doctor: {
+    fullName: string;
   };
-  chanDoan: string;
-  donThuocId: string;
+  notes: string;
 }
+

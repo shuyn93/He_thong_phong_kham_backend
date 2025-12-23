@@ -38,14 +38,16 @@ export class PatientsService {
       password: hashedPassword,
       fullName,
       phone,
-      role: 'PATIENT',
+      role: 'PATIENT' as any,
       isActive: true,
     });
 
     const savedUser = await this.userRepository.save(user);
 
     const patient = this.patientRepository.create({
-      userId: savedUser.id,
+      fullName,
+      phone,
+      email,
       ...patientData,
     });
 
@@ -102,14 +104,13 @@ export class PatientsService {
     return patient;
   }
 
-  async findByUserId(userId: string) {
+  async findByEmail(email: string) {
     const patient = await this.patientRepository.findOne({
-      where: { userId },
-      relations: ['user'],
+      where: { email },
     });
 
     if (!patient) {
-      throw new NotFoundException(`Patient with user ID ${userId} not found`);
+      throw new NotFoundException(`Patient with email ${email} not found`);
     }
 
     return patient;
@@ -120,24 +121,12 @@ export class PatientsService {
 
     const { fullName, phone, email, ...patientData } = updatePatientDto;
 
-    if (fullName || phone || email) {
-      const userUpdate: any = {};
-      if (fullName) userUpdate.fullName = fullName;
-      if (phone) userUpdate.phone = phone;
-      if (email) {
-        const existingUser = await this.userRepository.findOne({
-          where: { email },
-        });
-        if (existingUser && existingUser.id !== patient.userId) {
-          throw new ConflictException('Email already exists');
-        }
-        userUpdate.email = email;
-      }
-
-      await this.userRepository.update(patient.userId, userUpdate);
-    }
-
-    await this.patientRepository.update(id, patientData);
+    await this.patientRepository.update(id, {
+      fullName: fullName || patient.fullName,
+      phone: phone || patient.phone,
+      email: email || patient.email,
+      ...patientData,
+    });
 
     return this.findOne(id);
   }
@@ -145,7 +134,6 @@ export class PatientsService {
   async remove(id: string) {
     const patient = await this.findOne(id);
     await this.patientRepository.softDelete(id);
-    await this.userRepository.softDelete(patient.userId);
 
     return { message: 'Patient deleted successfully' };
   }
