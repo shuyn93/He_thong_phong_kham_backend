@@ -86,7 +86,7 @@ async function bootstrap() {
 
   console.log(`🚀 Application is running on: http://localhost:${port}/${apiPrefix}`);
   console.log(`📊 Environment: ${configService.get('NODE_ENV')}`);
-  console.log(`🗄️  PostgreSQL: ${configService.get('POSTGRES_HOST')}:${configService.get('POSTGRES_PORT')}`);
+  console.log(`🗄️  PostgreSQL: ${configService.get('DB_HOST')}:${configService.get('DB_PORT')}`);
   console.log(`🍃 MongoDB: ${configService.get('MONGODB_URI')?.split('@')[1]?.split('/')[0] || 'localhost:27017'}`);
 }
 
