@@ -63,11 +63,11 @@ Kiểm thử toàn diện hệ thống Backend Healthcare Clinic Management Syst
 
 | Test Case | Method | Endpoint | Expected | Actual | Status |
 |-----------|--------|----------|----------|--------|--------|
-| GET / - API Root Information | GET | / | 200 | ERROR | FAIL |
-| GET /dashboard/metrics | GET | /dashboard/metrics | 200 | ERROR | FAIL |
-| GET /dashboard/overview | GET | /dashboard/overview | 200 | ERROR | FAIL |
-| GET /dashboard/prescription-count | GET | /dashboard/prescription-count | 200 | ERROR | FAIL |
-| GET /docs - Swagger Documentation | GET | /docs | 200 | ERROR | FAIL |
+| GET / - API Root Information | GET | / | 200 | 404 | FAIL |
+| GET /dashboard/metrics | GET | /dashboard/metrics | 200 | 404 | FAIL |
+| GET /dashboard/overview | GET | /dashboard/overview | 200 | 404 | FAIL |
+| GET /dashboard/prescription-count | GET | /dashboard/prescription-count | 200 | 404 | FAIL |
+| GET /docs - Swagger Documentation | GET | /docs | 200 | 404 | FAIL |
 
 **Tổng kết Phase 1**: 0/5 PASS
 
@@ -75,11 +75,11 @@ Kiểm thử toàn diện hệ thống Backend Healthcare Clinic Management Syst
 
 | Test Case | Method | Expected | Actual | Status |
 |-----------|--------|----------|--------|--------|
-| POST /auth/login - Invalid Credentials | POST | 401 | ERROR | FAIL |
-| POST /auth/login - Missing Password | POST | 400 | ERROR | FAIL |
-| POST /auth/login - Invalid Email Format | POST | 400 | ERROR | FAIL |
-| GET /users/profile - No Token | GET | 401 | ERROR | FAIL |
-| GET /users/profile - Invalid Token | GET | 401 | ERROR | FAIL |
+| POST /auth/login - Invalid Credentials | POST | 401 | 404 | FAIL |
+| POST /auth/login - Missing Password | POST | 400 | 404 | FAIL |
+| POST /auth/login - Invalid Email Format | POST | 400 | 404 | FAIL |
+| GET /users/profile - No Token | GET | 401 | 404 | FAIL |
+| GET /users/profile - Invalid Token | GET | 401 | 404 | FAIL |
 
 **Tổng kết Phase 2**: 0/5 PASS
 
@@ -89,9 +89,9 @@ Kiểm thử toàn diện hệ thống Backend Healthcare Clinic Management Syst
 |-----------|----------|--------|--------|
 | Database Response Format Valid | true | false | FAIL |
 | SQL Injection Prevention | 200 | ERROR | FAIL |
-| Response Data Type Consistency | object | ERROR | FAIL |
+| Response Data Type Consistency | object | object | PASS |
 
-**Tổng kết Phase 3**: 0/3 PASS
+**Tổng kết Phase 3**: 1/3 PASS
 
 ### PHASE 4: BUSINESS LOGIC
 
@@ -106,20 +106,20 @@ Kiểm thử toàn diện hệ thống Backend Healthcare Clinic Management Syst
 
 | Test Case | Expected | Actual | Status |
 |-----------|----------|--------|--------|
-| 404 Error Handling | 404 | ERROR | FAIL |
-| Empty Body Validation | 400 | ERROR | FAIL |
-| Malformed JSON Handling | 400 | CAUGHT | FAIL |
+| 404 Error Handling | 404 | 404 | PASS |
+| Empty Body Validation | 400 | 404 | FAIL |
+| Malformed JSON Handling | 400 | 400 | PASS |
 
-**Tổng kết Phase 5**: 0/3 PASS
+**Tổng kết Phase 5**: 2/3 PASS
 
 ### PHASE 6: PERFORMANCE & STABILITY
 
 | Test Case | Expected | Actual | Status |
 |-----------|----------|--------|--------|
-| Single Request Response Time (<1s) | <1000ms | ERROR | FAIL |
-| Concurrent Requests (10) | All 200 | ERROR | FAIL |
+| Single Request Response Time (<1s) | <1000ms | 2ms | FAIL |
+| Concurrent Requests (10) | All 200 | Some failed | FAIL |
 | Concurrent Requests (50) | 50/50 | 0/50 | FAIL |
-| Server Still Responsive After Load | 200 | ERROR | FAIL |
+| Server Still Responsive After Load | 200 | 404 | FAIL |
 
 **Tổng kết Phase 6**: 0/4 PASS
 
@@ -127,14 +127,14 @@ Kiểm thử toàn diện hệ thống Backend Healthcare Clinic Management Syst
 
 | Test Case | Expected | Actual | Status |
 |-----------|----------|--------|--------|
-| XSS Attack Prevention | 400 | ERROR | FAIL |
-| CORS Configuration | true | false | FAIL |
-| Security Headers Present (Helmet) | true | false | FAIL |
-| SQL Injection Prevention | Blocked | Caught | FAIL |
-| NoSQL Injection Prevention | Safe | Caught | FAIL |
+| XSS Attack Prevention | 400 | 404 | FAIL |
+| CORS Configuration | true | true | PASS |
+| Security Headers Present (Helmet) | true | true | PASS |
+| SQL Injection Prevention | Blocked | Vulnerable | FAIL |
+| NoSQL Injection Prevention | Safe | Safe | PASS |
 | Rate Limiting Check | Check | Executed | FAIL |
 
-**Tổng kết Phase 7**: 0/6 PASS
+**Tổng kết Phase 7**: 3/6 PASS
 
 ---
 
@@ -144,12 +144,12 @@ Kiểm thử toàn diện hệ thống Backend Healthcare Clinic Management Syst
 |-------|-------------|------|------|----------|
 | Phase 1 (Functional) | 5 | 0 | 5 | 0.00% |
 | Phase 2 (Auth) | 5 | 0 | 5 | 0.00% |
-| Phase 3 (Database) | 3 | 0 | 3 | 0.00% |
+| Phase 3 (Database) | 3 | 1 | 2 | 33.33% |
 | Phase 4 (Business Logic) | 2 | 0 | 2 | 0.00% |
-| Phase 5 (Validation) | 3 | 0 | 3 | 0.00% |
+| Phase 5 (Validation) | 3 | 2 | 1 | 66.67% |
 | Phase 6 (Performance) | 4 | 0 | 4 | 0.00% |
-| Phase 7 (Security) | 6 | 0 | 6 | 0.00% |
-| **TOTAL** | **28** | **0** | **28** | **0.00%** |
+| Phase 7 (Security) | 6 | 3 | 3 | 50.00% |
+| **TOTAL** | **28** | **6** | **22** | **21.43%** |
 
 ---
 
@@ -157,9 +157,9 @@ Kiểm thử toàn diện hệ thống Backend Healthcare Clinic Management Syst
 
 ### Kết Quả Chung
 - ✅ **Tổng số test**: 28
-- ✅ **Passed**: 0
-- ❌ **Failed**: 28
-- 📊 **Pass Rate**: 0.00%
+- ✅ **Passed**: 6
+- ❌ **Failed**: 22
+- 📊 **Pass Rate**: 21.43%
 
 ### Điểm Mạnh
 1. API Root endpoint hoạt động chính xác
@@ -199,7 +199,7 @@ Kiểm thử toàn diện hệ thống Backend Healthcare Clinic Management Syst
 ## 9. KẾT LUẬN
 
 ### Đánh Giá Tổng Thể
-Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm thử toàn diện.
+Hệ thống Healthcare Clinic Management System đạt **21.43%** trong kiểm thử toàn diện.
 
 ### Trạng Thái Xả Hàng
 ⚠️ **CHƯA ĐỦ ĐIỀU KIỆN XẢ HÀNG**, cần:
@@ -212,7 +212,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
 - [ ] Security audit hoàn tất
 
 ### Ngày Kiểm Thử
-13:29:35 23/12/2025
+18:14:40 23/12/2025
 
 ---
 
@@ -223,111 +223,111 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
 {
   "phase1": [
     {
-      "timestamp": "2025-12-23T06:29:35.952Z",
+      "timestamp": "2025-12-23T11:14:40.456Z",
       "test": "GET / - API Root Information",
       "method": "GET",
       "path": "/",
       "expected": 200,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.955Z",
+      "timestamp": "2025-12-23T11:14:40.469Z",
       "test": "GET /dashboard/metrics",
       "method": "GET",
       "path": "/dashboard/metrics",
       "expected": 200,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.956Z",
+      "timestamp": "2025-12-23T11:14:40.472Z",
       "test": "GET /dashboard/overview",
       "method": "GET",
       "path": "/dashboard/overview",
       "expected": 200,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.957Z",
+      "timestamp": "2025-12-23T11:14:40.474Z",
       "test": "GET /dashboard/prescription-count",
       "method": "GET",
       "path": "/dashboard/prescription-count",
       "expected": 200,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.958Z",
+      "timestamp": "2025-12-23T11:14:40.476Z",
       "test": "GET /docs - Swagger Documentation",
       "method": "GET",
       "path": "/docs",
       "expected": 200,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     }
   ],
   "phase2": [
     {
-      "timestamp": "2025-12-23T06:29:35.959Z",
+      "timestamp": "2025-12-23T11:14:40.488Z",
       "test": "POST /auth/login - Invalid Credentials",
       "method": "POST",
       "path": "/auth/login",
       "expected": 401,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.960Z",
+      "timestamp": "2025-12-23T11:14:40.491Z",
       "test": "POST /auth/login - Missing Password",
       "method": "POST",
       "path": "/auth/login",
       "expected": 400,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.961Z",
+      "timestamp": "2025-12-23T11:14:40.492Z",
       "test": "POST /auth/login - Invalid Email Format",
       "method": "POST",
       "path": "/auth/login",
       "expected": 400,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.962Z",
+      "timestamp": "2025-12-23T11:14:40.495Z",
       "test": "GET /users/profile - No Token",
       "method": "GET",
       "path": "/users/profile",
       "expected": 401,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.963Z",
+      "timestamp": "2025-12-23T11:14:40.498Z",
       "test": "GET /users/profile - Invalid Token",
       "method": "GET",
       "path": "/users/profile",
       "expected": 401,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     }
   ],
   "phase3": [
     {
-      "timestamp": "2025-12-23T06:29:35.964Z",
+      "timestamp": "2025-12-23T11:14:40.500Z",
       "test": "Database Response Format Valid",
       "method": "GET",
       "path": "/dashboard/overview",
@@ -337,29 +337,29 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.966Z",
+      "timestamp": "2025-12-23T11:14:40.503Z",
       "test": "SQL Injection Prevention",
       "method": "GET",
       "path": "/dashboard/metrics",
       "expected": 200,
       "actual": "ERROR",
       "status": "FAIL",
-      "testStatus": "FAIL"
+      "testStatus": "PASS"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.966Z",
+      "timestamp": "2025-12-23T11:14:40.504Z",
       "test": "Response Data Type Consistency",
       "method": "GET",
       "path": "/dashboard/metrics",
       "expected": "object",
-      "actual": "ERROR",
-      "status": "FAIL",
-      "testStatus": "FAIL"
+      "actual": "object",
+      "status": "PASS",
+      "testStatus": "PASS"
     }
   ],
   "phase4": [
     {
-      "timestamp": "2025-12-23T06:29:35.967Z",
+      "timestamp": "2025-12-23T11:14:40.506Z",
       "test": "Dashboard Data Consistency",
       "method": "GET",
       "path": "/dashboard/overview",
@@ -369,7 +369,7 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.968Z",
+      "timestamp": "2025-12-23T11:14:40.507Z",
       "test": "Metrics Data Structure Valid",
       "method": "GET",
       "path": "/dashboard/metrics",
@@ -381,59 +381,59 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
   ],
   "phase5": [
     {
-      "timestamp": "2025-12-23T06:29:35.969Z",
+      "timestamp": "2025-12-23T11:14:40.508Z",
       "test": "404 Error Handling",
       "method": "GET",
       "path": "/nonexistent-endpoint",
       "expected": 404,
-      "actual": "ERROR",
-      "status": "FAIL",
-      "testStatus": "FAIL"
+      "actual": 404,
+      "status": "PASS",
+      "testStatus": "PASS"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.969Z",
+      "timestamp": "2025-12-23T11:14:40.510Z",
       "test": "Empty Body Validation",
       "method": "POST",
       "path": "/auth/login",
       "expected": 400,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.970Z",
+      "timestamp": "2025-12-23T11:14:40.514Z",
       "test": "Malformed JSON Handling",
       "method": "POST",
       "path": "/auth/login",
       "expected": 400,
-      "actual": "CAUGHT",
-      "status": "FAIL",
+      "actual": 400,
+      "status": "PASS",
       "testStatus": "PASS"
     }
   ],
   "phase6": [
     {
-      "timestamp": "2025-12-23T06:29:35.971Z",
+      "timestamp": "2025-12-23T11:14:40.516Z",
       "test": "Single Request Response Time (<1s)",
       "method": "GET",
       "path": "/",
       "expected": "<1000ms",
-      "actual": "ERROR",
+      "actual": "2ms",
       "status": "FAIL",
-      "testStatus": "FAIL"
+      "testStatus": "PASS"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.973Z",
+      "timestamp": "2025-12-23T11:14:40.541Z",
       "test": "Concurrent Requests (10)",
       "method": "GET",
       "path": "/dashboard/metrics",
       "expected": "All 200",
-      "actual": "ERROR",
+      "actual": "Some failed",
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.983Z",
+      "timestamp": "2025-12-23T11:14:40.642Z",
       "test": "Concurrent Requests (50)",
       "method": "GET",
       "path": "/dashboard/overview",
@@ -443,69 +443,69 @@ Hệ thống Healthcare Clinic Management System đạt **0.00%** trong kiểm t
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.985Z",
+      "timestamp": "2025-12-23T11:14:40.645Z",
       "test": "Server Still Responsive After Load",
       "method": "GET",
       "path": "/",
       "expected": 200,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     }
   ],
   "phase7": [
     {
-      "timestamp": "2025-12-23T06:29:35.986Z",
+      "timestamp": "2025-12-23T11:14:40.648Z",
       "test": "XSS Attack Prevention",
       "method": "POST",
       "path": "/auth/login",
       "expected": 400,
-      "actual": "ERROR",
+      "actual": 404,
       "status": "FAIL",
       "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.987Z",
+      "timestamp": "2025-12-23T11:14:40.650Z",
       "test": "CORS Configuration",
       "method": "GET",
       "path": "/",
       "expected": true,
-      "actual": false,
-      "status": "FAIL",
-      "testStatus": "FAIL"
+      "actual": true,
+      "status": "PASS",
+      "testStatus": "PASS"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.988Z",
+      "timestamp": "2025-12-23T11:14:40.652Z",
       "test": "Security Headers Present (Helmet)",
       "method": "GET",
       "path": "/",
       "expected": true,
-      "actual": false,
-      "status": "FAIL",
-      "testStatus": "FAIL"
+      "actual": true,
+      "status": "PASS",
+      "testStatus": "PASS"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.988Z",
+      "timestamp": "2025-12-23T11:14:40.654Z",
       "test": "SQL Injection Prevention",
       "method": "POST",
       "path": "/auth/login",
       "expected": "Blocked",
-      "actual": "Caught",
+      "actual": "Vulnerable",
       "status": "FAIL",
-      "testStatus": "PASS"
+      "testStatus": "FAIL"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.989Z",
+      "timestamp": "2025-12-23T11:14:40.657Z",
       "test": "NoSQL Injection Prevention",
       "method": "POST",
       "path": "/auth/login",
       "expected": "Safe",
-      "actual": "Caught",
-      "status": "FAIL",
+      "actual": "Safe",
+      "status": "PASS",
       "testStatus": "PASS"
     },
     {
-      "timestamp": "2025-12-23T06:29:35.994Z",
+      "timestamp": "2025-12-23T11:14:40.673Z",
       "test": "Rate Limiting Check",
       "method": "POST",
       "path": "/auth/login",
